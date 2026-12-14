@@ -264,3 +264,6 @@ h2 { font-size: clamp(26px, 3vw, 31px); }
 .m-about-marta figcaption strong { font-family: "Caveat", cursive; font-size: 30px; font-weight: 600; color: #1b2c54; line-height: 1; }
 .m-about-marta figcaption span { font-size: 14px; color: #55607a; }
 @media (max-width: 860px) { .m-about-marta { height: auto; max-width: 300px; } }
+/* Badge « Équipe basée au Portugal » abaissé */
+.m-hero-photos .m-badge { bottom: -22px; }
+@media (max-width: 860px) { .m-hero-photos .m-badge { bottom: -18px; } }
