@@ -1,17 +1,16 @@
 ---
 import { content, routes, type Lang } from "../i18n";
-import Wave from "./Wave.astro";
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const h = content[lang].pages.home;
 ---
-<section class="cta-band">
-  <div class="container cta-inner">
+<section class="m-cta">
+  <div class="m-cta-halo" aria-hidden="true"></div>
+  <div class="m-wrap m-cta-inner">
     <div>
-      <h2>{h.ctaTitle}</h2>
-      <p>{h.ctaText}</p>
+      <p class="m-cta-title">{h.ctaTitle}</p>
+      <p class="m-cta-text">{h.ctaText}</p>
     </div>
-    <a class="btn btn-gold btn-lg" href={routes[lang].quote}>{h.ctaBtn}</a>
+    <a class="m-btn m-btn-gold" href={routes[lang].quote}>{h.ctaBtn}</a>
   </div>
-  <Wave bars={28} class="cta-wave" />
 </section>
