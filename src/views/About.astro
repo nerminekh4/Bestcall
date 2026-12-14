@@ -19,7 +19,7 @@ const r = routes[lang];
 
 <section class="section">
   <div class="container split split-top">
-    <figure class="m-about-photo sticky"><div class="m-photo m-photo-full"><img src="/images/equipe-plateau.jpg" alt={a.photoAlt} width="924" height="849" loading="lazy" /></div></figure>
+    <figure class="m-about-photo m-about-marta sticky"><div class="m-photo m-photo-full"><img src="/images/marta.jpg" alt={`${a.signature}, ${a.signatureRole}`} width="400" height="400" loading="lazy" /></div><figcaption><strong>{a.signature}</strong><span>{a.signatureRole}</span></figcaption></figure>
     <div>
       <h2>{a.storyTitle}</h2>
       {a.story.map((p) => <p class="lead">{p}</p>)}

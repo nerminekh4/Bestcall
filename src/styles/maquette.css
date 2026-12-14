@@ -257,3 +257,10 @@ h2 { font-size: clamp(26px, 3vw, 31px); }
   .m-about-photos { height: 260px; }
   .m-about-photo { height: 260px; }
 }
+/* Qui sommes-nous : portrait de Marta */
+.m-about-marta { height: auto; max-width: 400px; }
+.m-about-marta .m-photo { position: relative; inset: auto; aspect-ratio: 1 / 1; height: auto; }
+.m-about-marta figcaption { margin-top: 16px; display: flex; flex-direction: column; }
+.m-about-marta figcaption strong { font-family: "Caveat", cursive; font-size: 30px; font-weight: 600; color: #1b2c54; line-height: 1; }
+.m-about-marta figcaption span { font-size: 14px; color: #55607a; }
+@media (max-width: 860px) { .m-about-marta { height: auto; max-width: 300px; } }
