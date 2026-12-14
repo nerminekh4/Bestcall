@@ -1,0 +1,69 @@
+---
+import { content, routes, type Lang } from "../i18n";
+import Icon from "../components/Icon.astro";
+import Wave from "../components/Wave.astro";
+import Founder from "../components/Founder.astro";
+import CtaBand from "../components/CtaBand.astro";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const a = content[lang].pages.about;
+const r = routes[lang];
+---
+<section class="page-hero" style="--bg:url(/images/equipe-plateau.jpg)">
+  <div class="container">
+    <p class="eyebrow eyebrow-light">{a.eyebrow}</p>
+    <h1 class="h1-quote">{a.h1}</h1>
+    <p class="lead">{a.sub}</p>
+  </div>
+  <Wave bars={22} class="page-hero-wave" />
+</section>
+
+<section class="section">
+  <div class="container split split-top">
+    <Founder name={a.signature} role={a.signatureRole} alt={a.photoAlt} class="sticky" />
+    <div>
+      <h2>{a.storyTitle}</h2>
+      {a.story.map((p) => <p class="lead">{p}</p>)}
+      <blockquote class="big-quote big-quote-light">{a.storyQuote}<cite>— {a.signature}</cite></blockquote>
+      <h2 class="h3 mt">{a.originsTitle}</h2>
+      {a.origins.map((p) => <p>{p}</p>)}
+    </div>
+  </div>
+</section>
+
+<section class="section section-paper">
+  <div class="container">
+    <div class="section-head">
+      <h2>{a.wordsTitle}</h2>
+      <p class="lead">{a.wordsLead}</p>
+    </div>
+    <ul class="words">
+      {a.words.map((w) => (
+        <li class="lift"><p class="word-swap"><s>{w.no}</s><Icon name="arrow" size={20} /><strong>{w.yes}</strong></p><p>{w.why}</p></li>
+      ))}
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container split split-top">
+    <div>
+      <h2>{a.teamTitle}</h2>
+      {a.team.map((p) => <p class="lead">{p}</p>)}
+      <aside class="story-box">
+        <h3>{a.teamStoryTitle}</h3>
+        <p>{a.teamStory}</p>
+      </aside>
+    </div>
+    <div>
+      <div class="refuse-card">
+        <h2 class="h3">{a.refuseTitle}</h2>
+        <ul class="checks checks-no">{a.refuse.map((x) => <li><Icon name="close" size={18} />{x}</li>)}</ul>
+      </div>
+      <p class="script quote-script">« {a.teamQuote} »</p>
+      <p><a class="btn btn-navy" href={r.quote}>{a.ctaBtn} <Icon name="arrow" size={18} /></a></p>
+    </div>
+  </div>
+</section>
+
+<CtaBand lang={lang} />

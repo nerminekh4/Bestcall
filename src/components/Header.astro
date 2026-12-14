@@ -6,7 +6,7 @@ interface Props { lang: Lang; page: PageKey }
 const { lang, page } = Astro.props;
 const t = content[lang].nav;
 const r = routes[lang];
-const items: PageKey[] = ["home", "services", "why", "compare", "jobs"];
+const items: PageKey[] = ["services", "about", "method", "why", "compare", "jobs"];
 ---
 <a class="skip" href="#contenu">{t.skip}</a>
 <header class="site-header">

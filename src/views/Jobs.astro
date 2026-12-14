@@ -14,8 +14,22 @@ const condIcons = ["laptop", "clock", "laptop", "file"];
   <div class="container">
     <h1>{j.h1a}<br />{j.h1b}</h1>
     <p class="lead">{j.sub}</p>
+    <p class="script script-light">— {j.signature}</p>
   </div>
   <Wave bars={22} class="page-hero-wave" />
+</section>
+
+<section class="section section-paper">
+  <div class="container split split-top">
+    <div>
+      <h2>{j.lookTitle}</h2>
+      {j.look.map((p) => <p class="lead">{p}</p>)}
+    </div>
+    <div class="refuse-card">
+      <h2 class="h3">{j.perksTitle}</h2>
+      <ul class="checks">{j.perks.map((x) => <li><Icon name="check" size={18} />{x}</li>)}</ul>
+    </div>
+  </div>
 </section>
 
 <section class="section">

@@ -3,11 +3,14 @@ import { content, routes, linkify, type Lang } from "../i18n";
 import Icon from "../components/Icon.astro";
 import Faq from "../components/Faq.astro";
 import Wave from "../components/Wave.astro";
+import Flag from "../components/Flag.astro";
 interface Props { lang: Lang }
 const { lang } = Astro.props;
-const s = content[lang].pages.services;
+const t = content[lang];
+const s = t.pages.services;
 const r = routes[lang];
-const icons = ["growth", "handshake", "headset", "target"];
+const icons = ["headset", "target", "handshake", "heart"];
+const flags = ["fr", "pt", "en", "es", "it", "de", "tr"];
 ---
 <section class="page-hero" style="--bg:url(/images/hero-services.jpg)">
   <div class="container">
@@ -28,7 +31,20 @@ const icons = ["growth", "handshake", "headset", "target"];
           <li><span class="ico"><Icon name={icons[i]} /></span><div><h3>{it.title}</h3><p>{it.text}</p></div></li>
         ))}
       </ol>
+      <p class="note mt">{s.refuse}</p>
+      <ul class="flag-list" aria-label={t.pages.home.languagesTitle}>
+        {flags.map((f, i) => <li><Flag code={f} />{t.languages[i]}</li>)}
+      </ul>
     </div>
+  </div>
+</section>
+
+<section class="section section-paper">
+  <div class="container">
+    <h2 class="center">{s.stepsTitle}</h2>
+    <ol class="step-grid">
+      {s.steps.map((st, i) => <li class="lift"><span class="step-num">{i + 1}</span><h3>{st.title}</h3><p>{st.text}</p></li>)}
+    </ol>
   </div>
 </section>
 

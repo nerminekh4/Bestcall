@@ -1,0 +1,21 @@
+---
+// Portrait de Marta. Dès qu'une photo est déposée dans public/images/marta.jpg,
+// elle remplace automatiquement le monogramme.
+import fs from "node:fs";
+import path from "node:path";
+import Wave from "./Wave.astro";
+interface Props { name: string; role: string; alt: string; class?: string }
+const { name, role, alt, class: cls } = Astro.props;
+const hasPhoto = fs.existsSync(path.join(process.cwd(), "public/images/marta.jpg"));
+---
+<figure class:list={["founder", cls]}>
+  {hasPhoto ? (
+    <img src="/images/marta.jpg" alt={alt} width="800" height="1000" loading="lazy" />
+  ) : (
+    <div class="founder-mono" role="img" aria-label={alt}>
+      <span>MA</span>
+      <Wave bars={16} class="founder-wave" />
+    </div>
+  )}
+  <figcaption><strong>{name}</strong><span>{role}</span></figcaption>
+</figure>

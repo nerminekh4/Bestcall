@@ -1,12 +1,14 @@
-// Textes FR — repris mot pour mot de bestcall.pt (novembre 2026).
-// Temporaires : seront remplacés par les textes définitifs rédigés avec Marta.
-// Dans les chaînes HTML, {services} {why} {compare} {jobs} {quote} {legal}
+// Textes FR — référence. Réécrits en décembre 2026 à partir des vidéos de Marta
+// (voir les documents « memoire-site » du projet). Ne rien inventer : chiffres, clients, promesses.
+// Dans les chaînes HTML, {services} {about} {method} {why} {compare} {jobs} {quote} {legal}
 // sont remplacés automatiquement par l'URL de la page dans la bonne langue.
 
 const fr = {
   nav: {
     home: "Accueil",
-    services: "Services & Solutions",
+    services: "Services",
+    about: "Qui sommes-nous",
+    method: "Notre méthode",
     why: "Pourquoi nous ?",
     compare: "Ressources",
     jobs: "Recrutement",
@@ -21,7 +23,7 @@ const fr = {
     company: "Unipessoal, Lda. Portugal",
     legal: "Mentions légales",
   },
-  languages: ["Français", "Español", "English", "Deutsch", "Türkçe", "Português"],
+  languages: ["Français", "Português", "English", "Español", "Italiano", "Deutsch", "Türkçe"],
   form: {
     name: "Votre nom et prénom",
     email: "Votre e-mail",
@@ -40,158 +42,327 @@ const fr = {
   },
   pages: {
     home: {
-      title: "BestCall | centre d'appel francophone au Portugal",
+      title: "BestCall | Centre d'appel francophone au Portugal, à taille humaine",
       description:
-        "BestCall, centre d'appel francophone au Portugal : votre partenaire pour booster votre service client, en 7 langues.",
-      welcome: "Bienvenue chez BestCall !",
+        "BestCall porte la voix de votre entreprise au téléphone, depuis le Portugal : des conseillers dédiés, formés à votre marque, en 7 langues. Dès un conseiller, avec un essai de 30 jours.",
+      welcome: "Bienvenue chez BestCall",
       h1: "BestCall, centre d'appel francophone au Portugal",
-      partner: "Votre partenaire pour booster votre service client, en 7 langues.",
-      pill: "7 langues · disponible 24h/24",
-      heroA: "Faites vibrer",
-      heroB: "votre relation client.",
-      script: "Des voix qui comptent, dans 7 langues",
+      pill: "7 langues · conseillers dédiés · dès 1 conseiller",
+      heroA: "Votre voix,",
+      heroB: "portée par BestCall.",
+      script: "à taille humaine, depuis le Portugal",
       intro:
-        "Derrière chaque appel, une personne formée à votre marque. Une équipe hybride, multilingue et disponible, qui transforme vos conversations en croissance.",
+        "Quand vos clients appellent, ils ne doivent pas se rendre compte qu'ils parlent à un prestataire. Nos conseillers apprennent votre marque, vos procédures et votre façon de parler. Et ils restent sur votre projet.",
+      partner: "Pour les PME qui veulent grandir, sans centre d'appel à l'esprit d'usine.",
       ctaWho: "Qui sommes-nous ?",
-      ctaQuote: "Devis gratuit",
+      ctaQuote: "Parler de mon projet",
       languagesTitle: "Nos conseillers parlent votre langue",
-      techTitle: "Notre technologie",
-      graamTagline: ", le centre d’appels nouvelle génération",
-      graamText: [
-        "Chez BestCall, notre mission est de révolutionner l'expérience client grâce à Graam, <strong>une solution de téléphonie cloud de référence.</strong>",
-        "Reconnue pour sa fiabilité, sa sécurité et son efficacité exceptionnelle, Graam nous permet d'assurer une qualité de service inégalée, facilitant une communication fluide et de haute qualité.",
-      ],
-      graamLink: "En savoir plus sur Graam",
-      whoEyebrow: "Qui sommes-nous ?",
-      whoTitle: "Une équipe humaine, un modèle hybride",
-      whoText:
-        "BestCall Unipessoal, Lda accompagne des entreprises de toutes tailles depuis le Portugal, avec des conseillers natifs dans 7 langues. Notre modèle hybride nous permet de recruter les meilleurs talents où qu’ils soient et d’assurer une continuité de service 24h/24.",
       stats: [
-        { value: "+7", label: "langues maîtrisées" },
-        { value: "24/7", label: "continuité de service" },
-        { value: "Hybride", label: "plateau & télétravail" },
+        { value: "7", label: "langues couvertes" },
+        { value: "16", label: "conseillers dans l'équipe" },
+        { value: "1", label: "conseiller suffit pour commencer" },
       ],
-      servicesEyebrow: "Nos services",
-      servicesTitle: "Ce qu'on fait, on le fait à fond",
-      services: [
-        { title: "Restructuration commerciale", text: "Une équipe qui s'adapte vite à vos besoins." },
-        { title: "Recouvrement amiable", text: "Écoute active, résolution constructive." },
-        { title: "Support client", text: "Réactif, fluide, disponible en continu." },
-        { title: "Prospection multilingue", text: "Des leads qualifiés, dans 7+ langues." },
+      painEyebrow: "Pourquoi BestCall existe",
+      painTitle: "Ce que j'ai vu ailleurs, et que je refuse de faire",
+      painLead:
+        "J'ai passé près de 25 ans en centre d'appel. J'ai aussi été de l'autre côté, à piloter des prestataires pour un client. Voici ce que je ne voulais pas reproduire.",
+      pains: [
+        {
+          title: "Une formation au départ, puis plus rien",
+          text: "Un script, des objectifs, et le conseiller se débrouille. Chez nous, on investit plus dans la formation continue que dans la formation initiale.",
+        },
+        {
+          title: "Un conseiller qui change tous les trois mois",
+          text: "Et un client qui doit répéter son histoire à chaque appel. Vos conseillers restent sur votre projet, aux mêmes horaires.",
+        },
+        {
+          title: "La faute rejetée sur les conseillers",
+          text: "La faute n'est pas aux conseillers, elle est à celui qui leur donne les clés. Si quelque chose ne va pas, je le reconnais et j'arrive avec une solution.",
+        },
+        {
+          title: "Un client réduit à un chiffre",
+          text: "« Objectif atteint, point. » Derrière les chiffres, il y a une qualité qui se joue au quotidien, dans l'accompagnement et la communication.",
+        },
       ],
-      testimonialsTitle: "Ce qu'en disent nos clients",
+      originEyebrow: "Notre histoire",
+      originTitle: "« Pourquoi pas moi ? »",
+      origin: [
+        "BestCall est né d'un vrai besoin. J'étais pilote du service client chez Wengo, pour les marchés portugais et turc. Le prestataire de l'époque n'arrivait pas à trouver des conseillers lusophones pour les nuits et les week-ends.",
+        "J'en ai parlé autour d'un café avec la dirigeante de Wengo, qui m'a fait confiance. Conseillère, superviseure, manager, pilote : j'avais occupé tous les postes d'un centre d'appel. Il ne me restait qu'à passer de l'autre côté.",
+      ],
+      signature: "Marta Alves",
+      signatureRole: "Fondatrice de BestCall",
+      originLink: "Lire notre histoire",
+      methodEyebrow: "Comment on travaille",
+      methodTitle: "Ce n'est pas ce qu'on dit, c'est la façon de le dire",
+      steps: [
+        { title: "Je recrute pour votre projet", text: "Je cherche d'abord l'aisance à communiquer. Le test de langue se fait avec vous." },
+        { title: "Je forme moi-même l'équipe", text: "De deux heures à cinq jours selon la mission, puis une double écoute dès le premier jour." },
+        { title: "On accompagne chaque jour", text: "Écoutes, retours de vive voix, modules mis à jour : la qualité se construit au quotidien." },
+        { title: "J'analyse pour agir", text: "Les chiffres servent à faire évoluer l'équipe, pas seulement à remplir un rapport." },
+      ],
+      methodNote: "Une nouvelle équipe est en place en deux semaines à un mois.",
+      methodLink: "Découvrir notre méthode",
+      proofEyebrow: "Notre premier client",
+      proofTitle: "Avec Wengo, on a grandi grâce aux résultats",
+      proofBeforeLabel: "Au départ, il y a trois ans",
+      proofBefore: ["2 conseillers", "1 langue", "le service client"],
+      proofAfterLabel: "Aujourd'hui",
+      proofAfter: ["3 langues", "appels entrants et sortants", "e-mails"],
+      proofQuote:
+        "Au téléphone, les clients de Wengo parlent à notre équipe comme s'ils parlaient à Wengo. C'est l'une de mes plus grandes fiertés.",
+      testimonial:
+        "Le service client c'est un levier de développement de chiffre d'affaires ! Chez BestCall vous aurez des profils passionnés, curieux et agiles.",
+      testimonialAuthor: "Anne-Fleur, directrice, MyBestPro (Wengo)",
+      offerEyebrow: "Commencer simplement",
+      offerTitle: "Pas besoin de vous engager pour des années",
+      offers: [
+        {
+          title: "Dès un conseiller",
+          text: "Les grands centres d'appel ont besoin d'une vingtaine de postes pour qu'un projet soit rentable. Chez nous, vous êtes le bienvenu dès un conseiller.",
+        },
+        {
+          title: "Un essai de 30 jours",
+          text: "Sans engagement. À la fin, on fait le bilan ensemble, et vous décidez.",
+        },
+        {
+          title: "Une facturation claire",
+          text: "À l'heure de production, ou à l'acte quand la mission s'y prête. Le prix reste très avantageux face au marché portugais.",
+        },
+      ],
+      offerQuote: "Un appel mal pris vous coûtera bien plus que la différence de prix.",
+      aiEyebrow: "Ma conviction",
+      aiTitle: "L'humain, là où l'IA ne peut pas aller",
+      ai: [
+        "Un robot donne très bien un horaire, un suivi de colis ou un rendez-vous simple. Mais face à quelqu'un en colère, inquiet, ou mal à l'aise avec internet, il faut une personne qui écoute vraiment.",
+        "Chez BestCall, l'IA nous aide à planifier, à analyser et à tenir nos formations à jour. Elle ne remplace pas la conversation.",
+      ],
+      aiQuote: "Plus l'IA avancera, plus l'humain sera là au moment qui compte.",
       trustTitle: "Ils nous font confiance",
-      quote: "« On ne parle plus à un prestataire, mais à une extension de notre propre équipe. »",
       ctaTitle: "Parlons de votre projet.",
-      ctaText: "Un devis gratuit, une réponse sous 48h — par une vraie personne.",
-      ctaBtn: "Obtenir un devis gratuit",
+      ctaText: "C'est moi qui vous réponds, sous 48 h. — Marta",
+      ctaBtn: "Demander un devis",
     },
 
     services: {
-      title: "Externalisation service client multilingue | BestCall",
+      title: "Externalisation du service client en 7 langues | BestCall",
       description:
-        "BestCall externalise votre service client, prospection et recouvrement en 7 langues. Modèle hybride, facturation transparente à l'heure de production.",
-      h1: "Externalisation du service client multilingue",
-      sub: "Des expertises humaines et technologiques pour renforcer votre relation client et faire de chaque contact une opportunité.",
-      btn: "Explorer nos solutions",
-      servicesTitle: "Nos services",
+        "Service client, appels sortants, prise de rendez-vous, recouvrement amiable : BestCall met à votre disposition des conseillers dédiés depuis le Portugal, dès un conseiller, avec un essai de 30 jours.",
+      h1: "Externalisation du service client, en 7 langues",
+      sub: "Des conseillers dédiés à votre entreprise, formés à votre façon de faire. Vos clients ne doivent pas sentir la différence.",
+      btn: "Parler de mon projet",
+      servicesTitle: "Ce que nous faisons pour vous",
       items: [
         {
-          title: "Restructuration & optimisation commerciale",
-          text: "Optimisez vos processus et redéfinissez votre organisation pour booster votre performance commerciale. Nous savons que chaque entreprise est unique. Avec notre modèle flexible, nous adaptons rapidement notre équipe pour répondre à vos besoins en constante évolution.",
+          title: "Service client",
+          text: "Appels entrants et e-mails, traités comme vous le feriez. Un accueil de base, puis personnalisé : pas de phrase récitée, et pas d'appel chronométré à trois minutes si le client n'a pas sa solution.",
         },
         {
-          title: "Recouvrement",
-          text: "Privilégiez la résolution constructive avec notre service de recouvrement amiable. Notre approche repose sur une écoute active et une médiation professionnelle, visant à régulariser vos impayés sans rompre le lien de confiance avec vos clients.",
+          title: "Appels sortants et prise de rendez-vous",
+          text: "Relancer un client, l'aider à finir une inscription, prendre un rendez-vous. Des appels pertinents, sur une base de contacts que vous connaissez bien, et pour un produit auquel nous croyons.",
         },
         {
-          title: "Support client & gestion des opérations",
-          text: "Offrez un service réactif et fluide à vos clients, tout en libérant du temps pour votre entreprise. Que ce soit pour augmenter ou réduire votre équipe rapidement, nous avons la capacité de nous adapter en fonction des périodes de forte ou faible demande.",
+          title: "Recouvrement amiable",
+          text: "On ouvre toujours la porte par l'amiable. Si ça ne suffit pas, le discours devient ferme, mais il reste professionnel et cohérent d'une semaine à l'autre.",
         },
         {
-          title: "Prospection & télévente multilingue",
-          text: "Générez des leads qualifiés grâce à notre réseau d’opérateurs multilingues (portugais, anglais, espagnol, italien, allemand, turc). Grâce au télétravail, nous recrutons des talents où qu'ils soient. Cela nous permet de vous offrir un service multilingue de haute qualité avec des conseillers natifs pour chaque marché.",
+          title: "Rétention et fidélisation",
+          text: "Écouter, identifier le vrai besoin, proposer la bonne solution : c'est la base d'un bon appel, et c'est ce qui fait rester un client.",
         },
       ],
-      whyTitle: "Pourquoi nous sommes efficace ?",
+      refuse:
+        "Ce que je ne fais pas : de la vente forcée, des appels sur des fichiers achetés, ou des promesses de résultats que je ne peux pas garantir.",
+      stepsTitle: "Comment ça se passe",
+      steps: [
+        { title: "On parle de votre besoin", text: "Je vous réponds sous 48 h. Volumes, langues, horaires, objectifs : on cadre ensemble." },
+        { title: "Je recrute votre équipe", text: "Entretiens, puis un test de langue que vous validez vous-même." },
+        { title: "Je la forme à votre marque", text: "Votre équipe est en place en deux semaines à un mois." },
+        { title: "Vous testez 30 jours", text: "Sans engagement. On fait le bilan ensemble à la fin." },
+      ],
+      whyTitle: "En bref",
       why: [
-        { value: "+7", title: "7 langues, un seul interlocuteur", text: "Nous accompagnons vos clients de la bonne manière et dans leur propre langue." },
-        { value: "Agilité", title: "Un modèle hybride et agile", text: "Grâce à notre modèle hybride, nous adaptons nos solutions à vos besoins." },
-        { value: "24h/7j", title: "Une continuité de service 24h/7j", text: "Nos collaborateurs assurent une continuité de service, même en situation de crise" },
+        { value: "7", title: "langues", text: "Français, portugais, anglais, espagnol, italien, allemand, turc." },
+        { value: "1", title: "conseiller pour commencer", text: "Un petit volume est le bienvenu. Votre équipe grandit avec vos résultats." },
+        { value: "30", title: "jours d'essai", text: "Sans engagement, avec un bilan à la fin de l'essai." },
       ],
       compareText:
-        "Vous hésitez encore entre une équipe interne et l’externalisation ? <a href=\"{compare}\">Comparez les deux modèles de centre d’appel</a>.",
-      quoteBtn: "Obtenir un devis gratuit",
+        "Vous hésitez entre une équipe interne et l'externalisation ? <a href=\"{compare}\">Comparez les deux modèles</a>.",
+      quoteBtn: "Demander un devis",
       faqTitle: "Vous vous demandez peut-être…",
       faq: [
         {
           q: "Comment démarrer avec BestCall ?",
           a: [
-            "C’est simple et rapide. Nous commençons par comprendre vos besoins : volume d’appels, langues nécessaires, horaires, outils utilisés et objectifs de performance. Ensuite, nous mettons en place une équipe dédiée, formée à vos produits, à votre ton de marque et à vos procédures internes. En quelques jours, votre service client ou votre cellule de prospection est opérationnelle — prête à représenter votre entreprise avec excellence.",
+            "Vous m'écrivez, je vous réponds sous 48 h. On parle de votre besoin : volumes, langues, horaires, objectifs. Je recrute, je forme moi-même l'équipe, et elle est en place en deux semaines à un mois.",
           ],
         },
         {
-          q: "Quels types d’entreprises accompagnons-nous ?",
-          a: [
-            "BestCall collabore avec des entreprises de toutes tailles, des startups en croissance rapide aux groupes internationaux. Nos clients évoluent dans des secteurs variés :",
-          ],
-          list: ["E-commerce et retail", "Tourisme et hôtellerie", "Services financiers", "Technologies et logiciels", "Énergie et télécoms", "Santé et bien-être"],
-          after: "Notre force : adapter notre approche à la culture et aux exigences de chaque marque.",
+          q: "Faut-il s'engager sur une longue durée ?",
+          a: ["Non. Vous pouvez commencer par un essai de 30 jours, sans engagement. À la fin, on fait le bilan ensemble."],
         },
         {
-          q: "Nos collaborateurs travaillent-ils à distance ou en centre physique ?",
+          q: "Mes conseillers travailleront-ils aussi pour d'autres clients ?",
           a: [
-            "Les deux ! Nous adoptons un modèle hybride qui allie performance et flexibilité. Nos agents peuvent travailler depuis nos centres situés au Portugal, un hub multilingue reconnu pour la qualité de son service client ou à distance, selon le projet et les besoins du client. Dans tous les cas, nous garantissons un suivi de qualité et un encadrement quotidien.",
+            "Les heures qui vous sont réservées ne sont qu'à vous. Un conseiller peut partager sa journée entre deux projets, mais pendant vos heures, il porte votre casquette, et seulement la vôtre. Ce sont toujours les mêmes conseillers, aux mêmes horaires.",
           ],
         },
         {
-          q: "Peut-on gérer plusieurs marchés en même temps ?",
+          q: "Où travaillent vos conseillers ?",
           a: [
-            "Absolument. Notre équipe est composée de conseillers natifs ou parfaitement bilingues dans plus de 10 langues (français, anglais, espagnol, italien, allemand, portugais, néerlandais, etc.). Cela nous permet de gérer vos opérations sur plusieurs pays et fuseaux horaires, depuis une seule plateforme, avec des indicateurs unifiés et une coordination fluide.",
+            "En télétravail. BestCall leur fournit l'ordinateur, pour des raisons de sécurité. Le suivi se fait chaque jour, à distance : double écoute au démarrage, écoutes régulières, retours de vive voix.",
           ],
         },
         {
-          q: "Peut-on intégrer vos solutions à nos systèmes internes ? (ERP, helpdesk, etc.)",
+          q: "Comment le service est-il facturé ?",
           a: [
-            "Oui, sans difficulté. Nos solutions sont compatibles avec la plupart des outils du marché : Salesforce, Zendesk, HubSpot, Freshdesk, Odoo, Zoho CRM, et bien d’autres. Nous adaptons nos flux de travail à vos processus internes, pour que vos équipes et les nôtres travaillent comme un seul service intégré.",
+            "À l'heure de production, ou à l'acte quand la mission s'y prête. Je cherche toujours l'équilibre entre ce que vous payez, ce que gagne le conseiller et le temps qu'il y consacre. Votre devis est personnalisé.",
           ],
+        },
+        {
+          q: "Dans quelles langues travaillez-vous ?",
+          a: ["En sept langues : français, portugais, anglais, espagnol, italien, allemand et turc."],
         },
       ],
-      moreBtn: "Vous avez d’autres question ?",
+      moreBtn: "Une autre question ? Écrivez-moi",
+    },
+
+    about: {
+      title: "Qui sommes-nous ? | BestCall, fondé par Marta Alves",
+      description:
+        "BestCall a été créé par Marta Alves après près de 25 ans en centre d'appel, au Portugal et en France. Une équipe de 16 conseillers, à taille humaine.",
+      eyebrow: "Qui sommes-nous",
+      h1: "« Je suis petite, mais je veux être qualitative. »",
+      sub: "BestCall a été créé par Marta Alves, après près de 25 ans en centre d'appel, au Portugal et en France.",
+      storyTitle: "D'où je viens",
+      story: [
+        "Je suis née au Portugal, et c'est là que j'ai appris ce métier. Banque, assurances, télécoms : en près de 25 ans, j'ai été conseillère, superviseure, manager, puis pilote. Quand j'étais conseillère, je recevais presque chaque mois le diplôme de la qualité de service, sur des écoutes surprises.",
+        "Je vis en France depuis 16 ans. Chez Wengo, je pilotais le service client des marchés portugais et turc, et je gérais aussi des prestataires. Quand ils n'ont plus suivi la croissance, j'ai créé BestCall pour répondre à ce besoin. Puis BestCall a eu ses propres besoins : grandir, structurer, transmettre.",
+        "Aujourd'hui, je garde volontairement certaines choses pour moi : la formation initiale de chaque nouveau conseiller, l'analyse des résultats, et la santé de l'entreprise. Je veux savoir où on en est, à tout moment.",
+      ],
+      storyQuote: "Je dirige mes conseillères comme j'aurais toujours aimé être dirigée.",
+      signature: "Marta Alves",
+      signatureRole: "Fondatrice de BestCall",
+      photoAlt: "Marta Alves, fondatrice de BestCall",
+      originsTitle: "Pourquoi le Portugal, et pourquoi le français",
+      origins: [
+        "Le Portugal est mon pays, la France mon deuxième pays. Beaucoup de Portugais sont revenus de France, de Suisse ou du Luxembourg : on trouve au Portugal des conseillers francophones d'une grande qualité, souvent bilingues ou trilingues.",
+        "Deux heures d'avion, une heure de décalage : je suis vite sur place, et je connais les deux côtés.",
+      ],
+      wordsTitle: "Mes mots",
+      wordsLead: "Il y a des mots du métier que je ne veux pas utiliser. Voici ce que je dis à la place.",
+      words: [
+        { no: "Téléopérateur", yes: "Conseiller", why: "Un conseiller oriente et aide. Téléopérateur, ça me fait penser à une machine." },
+        { no: "Plateau", yes: "Équipe", why: "Mes conseillers travaillent de chez eux. Je ne gère pas un plateau, je gère une équipe." },
+        { no: "Prestataire", yes: "Partenaire", why: "Je vous aide à construire votre service, et je vous fais remonter la voix de vos clients." },
+      ],
+      refuseTitle: "Ce que je refuse, même si ça rapporte",
+      refuse: [
+        "La vente forcée et les appels sur des fichiers achetés",
+        "Promettre des résultats que je ne peux pas garantir",
+        "Demander à mes conseillers de faire ce qu'ils détesteraient faire",
+        "Accepter un client juste pour grossir, à un prix cassé",
+      ],
+      teamTitle: "Une équipe de 16 conseillers",
+      team: [
+        "Nos conseillers travaillent depuis chez eux, mais ils forment une vraie équipe. Sur notre groupe, on se dit bonjour, on s'entraide, et il y a toujours quelqu'un qui a la réponse, sinon la superviseure.",
+        "Chez BestCall, demander de l'aide est une règle : aucun conseiller n'est passé ici sans le faire. Et si une erreur arrive, on la règle d'abord pour le client, puis on en parle en privé avec le collègue. Jamais devant tout le monde.",
+      ],
+      teamStoryTitle: "Le conseiller de la brasserie",
+      teamStory:
+        "L'un de nos meilleurs conseillers n'avait jamais travaillé en centre d'appel. Il venait d'une brasserie au Portugal, où il discutait toute la journée avec les clients. Je l'ai senti dès l'entretien. Il a fait une intégration excellente, avec une satisfaction unanime de l'équipe.",
+      teamQuote: "La qualité ne part pas quand un conseiller part. Elle est à BestCall.",
+      ctaBtn: "Parler de mon projet",
+    },
+
+    method: {
+      title: "Notre méthode et notre technologie | BestCall",
+      description:
+        "Recrutement, formation par la fondatrice, double écoute, formation continue, analyse avec Graam : comment les conseillers BestCall deviennent la voix de votre entreprise.",
+      eyebrow: "Notre méthode",
+      h1: "Ce n'est pas ce qu'on dit, c'est la façon de le dire",
+      sub: "Recruter, former, accompagner, analyser : voici comment nos conseillers deviennent la voix de votre entreprise.",
+      stepsTitle: "Six étapes, toujours les mêmes",
+      steps: [
+        {
+          title: "Recruter sur la communication",
+          text: "Je publie l'annonce, puis je fais les entretiens en visio. Je cherche quelqu'un à l'aise, qui répond avec des exemples vécus. Je préfère une personne qui communique bien et n'a jamais travaillé en centre d'appel à quelqu'un qui croit déjà tout savoir.",
+        },
+        {
+          title: "Un test de langue avec vous",
+          text: "Le test de langue se fait avec le client, et c'est vous qui le validez. Ensuite viennent le contrat et le matériel : l'ordinateur est fourni par BestCall, pour des raisons de sécurité.",
+        },
+        {
+          title: "La formation initiale, par moi",
+          text: "De deux heures pour une mission simple à cinq jours pour une mission complexe. Je privilégie la vidéo, parce qu'elle permet d'expliquer le pourquoi, pas seulement le comment.",
+        },
+        {
+          title: "La double écoute dès le premier jour",
+          text: "Le premier jour de production, j'écoute les appels en même temps que le conseiller. Ses premières difficultés sont accompagnées tout de suite.",
+        },
+        {
+          title: "La formation continue",
+          text: "Quand quelque chose change chez vous, l'équipe le sait vite : l'information est transmise, comprise, pratiquée. Après les écoutes, les retours se font de vive voix. Le ton, le sourire, ça change tout.",
+        },
+        {
+          title: "Analyser pour agir",
+          text: "Je regarde les résultats pour savoir ce qu'il faut changer dans l'équipe, ou pour vérifier qu'une stratégie a marché. Et quand une décision est à prendre, on la prend, on l'assume, et on vous explique pourquoi.",
+        },
+      ],
+      timeline: [
+        { value: "2 à 4 sem.", label: "pour mettre une nouvelle équipe en place" },
+        { value: "3 mois", label: "pour qu'un conseiller parle comme vous" },
+        { value: "6 mois", label: "pour qu'il soit tout à fait à l'aise" },
+      ],
+      dedicatedTitle: "Une équipe dédiée, vraiment",
+      dedicated: [
+        "Vos conseillers sont toujours les mêmes, aux mêmes horaires. Ils gèrent votre service de A à Z et sont formés à votre façon de faire : vos procédures, votre pitch, vos valeurs.",
+        "Un conseiller peut partager sa journée entre deux clients. Mais les heures qui vous sont réservées ne sont qu'à vous.",
+      ],
+      toolsEyebrow: "Notre technologie",
+      toolsTitle: "Des outils au service de l'humain",
+      tools: [
+        "Nos appels passent par <strong>Graam</strong>, une solution de téléphonie cloud. Elle enregistre les actions de chaque conseiller, ce qui me permet d'analyser les appels rapidement et d'aider l'équipe à progresser.",
+        "Ce n'est pas l'outil seul qui fait la différence : c'est l'humain et l'outil ensemble. L'IA, elle, nous aide à planifier, à analyser et à tenir à jour les modules de la BestCall Académie.",
+      ],
+      graamLink: "En savoir plus sur Graam",
+      graamAlt: "Interface de la solution de téléphonie cloud Graam",
+      quote: "Un conseiller frustré perd vite sa motivation. C'est pour ça qu'on investit autant dans la formation continue.",
+      ctaBtn: "Parler de mon projet",
     },
 
     why: {
       title: "Pourquoi choisir BestCall pour votre centre d'appel ?",
       description:
-        "Pourquoi choisir BestCall : conseillers natifs en 7 langues, équipes ajustées à vos pics d’activité et facturation à l’heure de production.",
-      h1: "Un service flexible, réactif et sur mesure",
-      sub: "Une alliance unique entre talents multilingues, technologie avancée et service humain",
-      btn: "Découvrez nos atouts",
+        "Conseillers dédiés, fondatrice joignable, dès un conseiller, essai de 30 jours : ce qui distingue BestCall d'un grand centre d'appel.",
+      h1: "Pourquoi choisir BestCall ?",
+      sub: "« Vous avez raison de comparer. Demandez simplement à l'autre qui répondra à vos clients dans six mois. »",
+      btn: "Ce qui nous distingue",
       cards: [
-        { title: "Approche sur mesure humaine & technologique", text: "Nous combinons l’humain expert et la technologie pour des solutions efficaces et adaptées." },
-        { title: "Accès au meilleur talent, partout", text: "Le télétravail nous permet de recruter des conseillers multilingues natifs, n’importe où. Il favorise aussi un meilleur équilibre, et donc des conseillers plus engagés." },
-        { title: "Flexibilité & Réactivité", text: "Nous ajustons nos équipes selon vos pics d’activité : nous pouvons faire évoluer rapidement nos équipes dédiées." },
-        { title: "Économie, efficacité & continuité de services", text: "Pas d’infrastructure lourde, des coûts optimisés que nous répercutons sur vous. Nous assurons une continuité de services à tout moment, même en cas d’imprévu." },
-        { title: "Service client de qualité", text: "On ne se contente pas de répondre : on écoute, on comprend, on fidélise !" },
+        { title: "Des conseillers dédiés", text: "Les mêmes personnes, aux mêmes horaires, qui connaissent votre maison. Certains sont sur le même projet depuis le premier jour." },
+        { title: "La fondatrice au bout du fil", text: "Vous pouvez m'appeler directement. Pas de gestionnaire de compte entre nous." },
+        { title: "Dès un conseiller", text: "Un petit volume, un petit budget : vous êtes le bienvenu. Un grand acteur n'est pas organisé pour ça." },
+        { title: "Un partenaire, pas un prestataire", text: "Je vous fais remonter ce que disent vos clients : les problèmes, les améliorations, leurs attentes." },
+        { title: "La formation continue", text: "On investit plus dans le quotidien que dans le démarrage. C'est là que se fait la qualité." },
+        { title: "Un essai de 30 jours", text: "Sans engagement. On fait le bilan ensemble à la fin." },
       ],
       philoTitle: "Notre philosophie",
-      philoLead: "Chaque interaction avec vos clients est une opportunité de créer de la confiance et renforcer la loyauté envers votre marque.",
+      philoLead: "Le service client doit être la priorité de toute entreprise : ce sont les clients qui la font grandir.",
       philo: [
-        "Un service client de qualité fait partie intégrante du succès d’une entreprise. Il repose sur la capacité à <strong>surprendre positivement les clients</strong> grâce à une combinaison d’efficacité, d’empathie et de savoir‑faire.",
-        "Aller au delà de la résolution de problèmes : notre objectif est d’anticiper et de dépasser les besoins de nos clients.",
-        "Comprendre et répondre avec sincérité permet de tisser une relation personnelle avec chaque client, pour mettre nos facultés d’écoute et d’empathie à votre service.",
+        "Les attentes ont changé en vingt ans. Un client mécontent laisse un avis sur les réseaux sociaux en quelques secondes. Aucune entreprise ne peut se permettre de laisser son service client de côté.",
+        "Ce qu'une entreprise croit acheter, ce sont des bras et un volume d'appels. Ce qu'elle achète vraiment, c'est sa propre voix, portée par quelqu'un d'autre. Un client qui appelle doit avoir l'impression d'appeler l'entreprise, pas un centre d'appel.",
+        "<strong>Si BestCall disparaissait demain</strong>, le service, on pourrait le confier ailleurs. Mais vous perdriez tout ce que nous savons de vous et de vos clients, et il faudrait tout réexpliquer.",
       ],
       compareText:
-        "Vous hésitez encore entre une équipe interne et l’externalisation ? <a href=\"{compare}\">Comparez les deux modèles de centre d’appel</a>.",
-      quoteBtn: "Obtenir un devis gratuit",
-      testiTitle: "Ils témoignent leur confiance",
-      testiSub: "Ces marques utilisent nos services pour leur relation client et gestion commerciale",
+        "Vous hésitez entre une équipe interne et l'externalisation ? <a href=\"{compare}\">Comparez les deux modèles</a>.",
+      quoteBtn: "Demander un devis",
+      testiTitle: "Ils nous font confiance",
+      testiSub: "Wengo est notre premier client. En trois ans, nous sommes passés de 2 conseillers sur une langue à une équipe sur trois langues.",
       testimonial: [
         "“Marta et son équipe travaillent pour nous depuis 2 ans, sur tous les métiers de la relation client - acquisition, rétention, service, recouvrement.",
         "Le service client c'est un levier de développement de chiffre d'affaires ! Chez BestCall vous aurez des profils passionnés, curieux et agiles. Vous voulez plus d'info ? N'hésitez pas !”",
       ],
-      author: "@Anne-Fleur - Directrice MyBestPro",
-      finalBtn: "Obtenir un devis gratuit",
+      author: "Anne-Fleur, directrice, MyBestPro (Wengo)",
+      finalBtn: "Demander un devis",
     },
 
     compare: {
@@ -202,7 +373,7 @@ const fr = {
       h1: "BestCall face au centre d’appel traditionnel : quel modèle choisir ?",
       summaryLabel: "En résumé",
       summary:
-        "Un centre d’appel traditionnel repose sur une équipe interne : contrôle direct, mais coûts fixes élevés et mise en route longue. Le modèle nearshore de BestCall externalise la relation client depuis le Portugal, avec une facturation horaire, un démarrage en quelques jours, sept langues et une couverture 24h/7j. Le bon choix dépend surtout de vos volumes d’appels, de vos besoins linguistiques et de votre tolérance aux coûts fixes.",
+        "Un centre d’appel traditionnel repose sur une équipe interne : contrôle direct, mais coûts fixes élevés et mise en route longue. Le modèle nearshore de BestCall externalise la relation client depuis le Portugal, avec une facturation horaire, une équipe en place en deux semaines à un mois, sept langues et une couverture 24h/7j. Le bon choix dépend surtout de vos volumes d’appels, de vos besoins linguistiques et de votre tolérance aux coûts fixes.",
       tocTitle: "Sommaire",
       toc: [
         "Deux modèles pour une même mission",
@@ -227,7 +398,7 @@ const fr = {
         {
           title: "L’externalisation nearshore",
           text: [
-            "Confier la relation client à un prestataire proche géographiquement et culturellement. BestCall opère depuis le Portugal (Amora, Seixal), sur un modèle hybride. Plus de coûts fixes d’équipe interne : un tarif horaire indexé sur l’activité réelle, sur une infrastructure et un encadrement déjà en place.",
+            "Confier la relation client à un prestataire proche géographiquement et culturellement. BestCall opère depuis le Portugal (Amora, Seixal), avec des conseillers en télétravail. Plus de coûts fixes d’équipe interne : un tarif horaire indexé sur l’activité réelle, sur une infrastructure et un encadrement déjà en place.",
             "Le nearshore se situe entre deux extrêmes : le centre d’appel national, proche mais coûteux, et l’offshore lointain, économique mais éloigné culturellement et hors UE. Le Portugal réunit proximité européenne et un coût de main-d’œuvre (coût employeur) inférieur à celui de la France dans les services administratifs et de soutien, dont relèvent notamment les centres d’appels (Eurostat, 2025).",
             "Pour comprendre notre philosophie, consultez <a href=\"{why}\">pourquoi choisir BestCall</a>.",
           ],
@@ -238,7 +409,7 @@ const fr = {
       tableHead: ["Critère", "Centre d’appel traditionnel", "Externalisation nearshore (BestCall)"],
       rows: [
         ["Modèle de coût", "Coûts fixes élevés : recrutement, formation, locaux, encadrement, technologie, charges sociales", "Facturation horaire, coûts variables indexés sur l’activité réelle"],
-        ["Délai de mise en route", "Plusieurs semaines à plusieurs mois", "Opérationnel en quelques jours"],
+        ["Délai de mise en route", "Plusieurs semaines à plusieurs mois", "Une équipe en place en deux semaines à un mois"],
         ["Scalabilité", "Lente : chaque montée en charge suppose un nouveau cycle de recrutement", "Rapide, à la hausse comme à la baisse, sans réorganisation interne"],
         ["Langues couvertes", "Généralement 1 à 2 langues, limitées au bassin d’emploi local", "7 langues : français, portugais, anglais, espagnol, italien, allemand, turc"],
         ["Canaux", "Souvent centrés sur la voix", "Téléphone (entrant / sortant), e-mail, chat en direct et réseaux sociaux"],
@@ -246,7 +417,7 @@ const fr = {
         ["Technologie", "À financer et maintenir en interne (téléphonie, supervision, reporting)", "Infrastructure cloud incluse, avec le standard téléphonique cloud Graam"],
         ["Intégration aux outils", "Dépend du système d’information interne ; projets d’intégration souvent lourds", "Compatible avec la plupart des CRM du marché : Salesforce, Zendesk, HubSpot, Freshdesk, Odoo, Zoho CRM ; flux de travail adaptés aux processus du client"],
         ["Cadre juridique", "Sous la responsabilité pleine et entière de l’entreprise", "Prestataire établi dans l’UE (Portugal)"],
-        ["Localisation", "Dans les locaux de l’entreprise, sur le territoire national", "Au Portugal (Amora, Seixal), modèle hybride"],
+        ["Localisation", "Dans les locaux de l’entreprise, sur le territoire national", "Siège au Portugal (Amora, Seixal), conseillers en télétravail"],
         ["Engagement contractuel", "Structure durable : CDI, baux, matériel amortis sur plusieurs années", "Modèle flexible, sans engagement long terme imposé"],
         ["Pilotage et contrôle", "Contrôle direct, supervision de proximité", "Encadrement assuré par le prestataire, avec reporting et adaptation des process au client"],
         ["Expérience", "Variable selon l’entreprise", "Équipe dirigée par des professionnels cumulant plus de 25 ans d’expérience en relation client"],
@@ -265,7 +436,7 @@ const fr = {
         {
           title: "Délai de mise en route",
           text: [
-            "Monter une équipe interne demande de recruter, former, équiper et roder les conseillers : un cycle qui se compte en semaines, souvent en mois. Un prestataire disposant déjà des équipes, de la technologie et des procédures rend un service opérationnel en quelques jours. Cette rapidité compte lors d’un lancement de produit, d’un pic d’activité imprévu ou d’une reprise d’un service défaillant.",
+            "Monter une équipe interne demande de recruter, former, équiper et roder les conseillers : un cycle qui se compte en semaines, souvent en mois. Un prestataire disposant déjà des équipes, de la technologie et des procédures met une équipe en place bien plus vite : chez BestCall, en deux semaines à un mois. Cette rapidité compte lors d’un lancement de produit, d’un pic d’activité imprévu ou d’une reprise d’un service défaillant.",
           ],
         },
         {
@@ -317,7 +488,7 @@ const fr = {
         { q: "Mes volumes sont-ils stables ou variables ?", a: "Plus ils varient, plus le modèle horaire est avantageux." },
         { q: "Ai-je besoin de plusieurs langues ?", a: "Au-delà de deux langues, l’interne devient vite difficile à staffer." },
         { q: "Quelle part de coûts fixes suis-je prêt à porter ?", a: "L’externalisation les réduit, au prix d’un contrôle moins direct." },
-        { q: "Dans quel délai dois-je être opérationnel ?", a: "Quelques jours en externalisé, plusieurs semaines en interne." },
+        { q: "Dans quel délai dois-je être opérationnel ?", a: "Deux semaines à un mois en externalisé chez BestCall, souvent plusieurs mois en interne." },
         { q: "L’infrastructure téléphonique fait-elle partie de mon cœur de métier ?", a: "Si non, la maintenir en interne est rarement rentable." },
       ],
       methodOutro:
@@ -330,7 +501,7 @@ const fr = {
       faq: [
         { q: "Quelle est la différence entre un centre d’appel traditionnel et un centre d’appel externalisé ?", a: "Un centre d’appel traditionnel est géré en interne : l’entreprise recrute, forme et encadre ses conseillers et finance son infrastructure. Un centre d’appel externalisé confie cette activité à un prestataire, avec une facturation indexée sur l’activité réelle plutôt que sur des coûts fixes." },
         { q: "L’externalisation d’un centre d’appel est-elle conforme au RGPD ?", a: "Elle peut l’être : l’entreprise qui externalise reste responsable du traitement et doit encadrer son prestataire par un contrat de sous-traitance conforme au RGPD. Un prestataire établi dans l’Union européenne, comme au Portugal, relève directement du RGPD ; avec un prestataire hors UE, tout transfert de données doit en plus être encadré." },
-        { q: "Combien de temps faut-il pour lancer un service externalisé ?", a: "En quelques jours. Le prestataire dispose déjà des équipes, de la technologie et des procédures ; il n’y a pas de cycle de recrutement ni de mise en place technique à la charge du client." },
+        { q: "Combien de temps faut-il pour lancer un service externalisé ?", a: "Chez BestCall, en deux semaines à un mois. Le prestataire dispose déjà des équipes, de la technologie et des procédures ; il n’y a pas de cycle de recrutement ni de mise en place technique à la charge du client." },
         { q: "Peut-on intégrer un centre d’appel externalisé à son CRM ?", a: "Oui, sans difficulté. Les solutions BestCall sont compatibles avec la plupart des outils du marché : Salesforce, Zendesk, HubSpot, Freshdesk, Odoo, Zoho CRM, et bien d’autres. Les flux de travail sont adaptés aux processus internes du client." },
         { q: "Dans quelles langues BestCall assure-t-il la relation client ?", a: "En sept langues : français, portugais, anglais, espagnol, italien, allemand et turc." },
         { q: "Qu’est-ce que l’externalisation nearshore ?", a: "C’est le fait de confier la relation client à un prestataire situé dans un pays proche géographiquement et culturellement. BestCall opère depuis le Portugal, au sein de l’Union européenne. Dans les services administratifs et de soutien, dont relèvent notamment les centres d’appels, le coût de main-d’œuvre (coût employeur) au Portugal est inférieur à celui de la France (Eurostat, 2025)." },
@@ -339,14 +510,27 @@ const fr = {
     },
 
     jobs: {
-      title: "Recrutement centre d'appel Portugal | Rejoignez BestCall",
+      title: "Recrutement centre d'appel en télétravail au Portugal | BestCall",
       description:
-        "Rejoignez BestCall : centre d'appel externalisé humain et flexible. Découvrez nos offres d'emploi et postulez dès aujourd'hui pour intégrer notre équipe.",
-      h1a: "Hey !",
-      h1b: "Vous tombez bien",
-      sub: "BestCall est toujours à la recherche de talents motivés pour renforcer notre équipe.",
+        "Rejoignez BestCall : conseiller ou conseillère en télétravail, dédié à un projet, dans une vraie équipe. Découvrez nos offres et postulez.",
+      h1a: "Rejoins",
+      h1b: "une vraie équipe",
+      sub: "Tu travailles depuis chez toi, pour nos clients, dédié à un projet. Ton temps n'est pas chronométré : on travaille sur la confiance.",
+      lookTitle: "Ce que je cherche chez toi",
+      look: [
+        "La facilité à communiquer compte plus que l'expérience. L'un de nos meilleurs conseillers n'avait jamais travaillé en centre d'appel : il venait d'une brasserie.",
+        "Je n'impose pas une façon d'être. Je te donne les outils et les conseils, puis je t'accompagne. Ici, tu peux apporter ton expérience, et même un peu plus.",
+      ],
+      perksTitle: "Ce que tu trouveras chez BestCall",
+      perks: [
+        "Un projet dédié, aux mêmes horaires",
+        "Une formation au départ, puis un accompagnement au quotidien",
+        "Une équipe qui s'entraide : demander de l'aide, ici, c'est la règle",
+        "Une fondatrice toujours disponible si tu en as besoin",
+      ],
+      signature: "Marta, fondatrice",
       count: "1",
-      countLabel: "offre(s) d’emploi à pourvoir",
+      countLabel: "offre d'emploi à pourvoir",
       offer: {
         date: "Publié le 13 octobre 2025",
         title: "Opérateur/opératrice de centre d'appels (entrants/sortants)",
@@ -379,27 +563,28 @@ const fr = {
       },
       formTitle: "Postuler dès maintenant",
       spontTitle: "Candidature spontanée",
-      spontSub: "Tu veux rejoindre une équipe dynamique ?",
-      spontBtn: "Envoyez votre CV",
+      spontSub: "Aucune offre ne te correspond ? Envoie-nous ton CV, on te recontacte quand un projet s'ouvre dans ta langue.",
+      spontBtn: "Envoyer mon CV",
     },
 
     quote: {
       title: "Demander un devis centre d'appel | BestCall",
       description:
-        "Obtenez un devis personnalisé pour l'externalisation de votre service client : facturation à l'heure de production, sans engagement de longue durée.",
-      h1: "Demandez un devis pour votre centre d'appel",
-      sub: "Besoin de réponse ou d’un devis pour votre entreprise ? Nous sommes à votre écoute.",
+        "Décrivez votre projet en quelques mots : Marta, la fondatrice de BestCall, vous répond sous 48 h. Devis personnalisé, essai de 30 jours sans engagement.",
+      h1: "Parlons de votre projet",
+      sub: "C'est moi qui lis votre demande et qui vous réponds, sous 48 h. — Marta",
       intro:
-        "Chaque devis BestCall est personnalisé et sans engagement de longue durée : la facturation se fait à l’heure de production réelle, ajustée à votre volume et à vos langues. Après réception de votre demande, notre équipe vous contacte rapidement pour clarifier vos besoins et vous proposer une offre chiffrée.",
-      nextTitle: "Comment se passe la suite ?",
+        "Dites-moi en quelques mots ce dont vous avez besoin. Pas besoin de cahier des charges : une idée de vos volumes, de vos langues et de vos horaires suffit pour commencer.",
+      nextTitle: "Et ensuite ?",
       next: [
-        "Après l’envoi du formulaire, notre équipe revient vers vous pour préciser votre volume d’appels, vos langues de travail, vos horaires et vos outils, puis construit une offre adaptée. Une idée approximative de votre volume mensuel et des langues concernées aide à aller plus vite, sans être indispensable.",
-        "Vos clients sont ensuite pris en charge par des conseillers formés à vos langues de travail.",
+        "Je vous réponds sous 48 h pour bien comprendre votre besoin.",
+        "Je vous propose une organisation et un devis personnalisé.",
+        "Vous pouvez commencer par un essai de 30 jours, sans engagement.",
       ],
-      recruitTitle: "Nous recrutons aussi !",
-      recruitText: "BestCall est toujours à la recherche de talents motivés pour renforcer notre équipe.",
-      recruitSub: "Tu veux rejoindre une équipe dynamique ?",
-      recruitBtn: "Déposer votre candidature",
+      recruitTitle: "Vous cherchez un emploi ?",
+      recruitText: "BestCall recrute régulièrement des conseillers en télétravail.",
+      recruitSub: "Découvrez nos offres et notre façon de travailler.",
+      recruitBtn: "Voir le recrutement",
     },
 
     legal: {

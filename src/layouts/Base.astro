@@ -41,5 +41,15 @@ const canonical = new URL(routes[lang][page], site).href;
     <Header lang={lang} page={page} />
     <main id="contenu"><slot /></main>
     <Footer lang={lang} />
+    <script>
+      // Apparition douce des blocs au défilement (désactivée si l'utilisateur réduit les animations).
+      const els = document.querySelectorAll("main .section .container, main .section-tight .container");
+      if (!matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); } });
+        }, { rootMargin: "0px 0px -8% 0px" });
+        els.forEach((el) => { el.classList.add("reveal"); io.observe(el); });
+      }
+    </script>
   </body>
 </html>

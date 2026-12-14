@@ -4,6 +4,8 @@ import Base from "../layouts/Base.astro";
 import Home from "../views/Home.astro";
 import Services from "../views/Services.astro";
 import Why from "../views/Why.astro";
+import About from "../views/About.astro";
+import Method from "../views/Method.astro";
 import Compare from "../views/Compare.astro";
 import Jobs from "../views/Jobs.astro";
 import Quote from "../views/Quote.astro";
@@ -20,7 +22,7 @@ export function getStaticPaths() {
 }
 const { lang, page } = Astro.props as { lang: Lang; page: PageKey };
 const meta = content[lang].pages[page];
-const views = { home: Home, services: Services, why: Why, compare: Compare, jobs: Jobs, quote: Quote, legal: Legal };
+const views = { home: Home, services: Services, about: About, method: Method, why: Why, compare: Compare, jobs: Jobs, quote: Quote, legal: Legal };
 const View = views[page];
 ---
 <Base lang={lang} page={page} title={meta.title} description={meta.description} ogImage={page === "compare" ? "/images/og-comparatif.jpg" : undefined}>

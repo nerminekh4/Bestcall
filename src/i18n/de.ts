@@ -1,10 +1,12 @@
-// DE-Texte — aus der aktuellen französischen Website übersetzt. Vorläufig.
+// DE-Texte — aus der französischen Referenz übersetzt (Martas Worte, Dezember 2026).
 import type { Content } from "./fr";
 
 const de: Content = {
   nav: {
     home: "Startseite",
-    services: "Leistungen & Lösungen",
+    services: "Leistungen",
+    about: "Über uns",
+    method: "Unsere Methode",
     why: "Warum wir?",
     compare: "Ressourcen",
     jobs: "Karriere",
@@ -19,7 +21,7 @@ const de: Content = {
     company: "Unipessoal, Lda. Portugal",
     legal: "Impressum",
   },
-  languages: ["Français", "Español", "English", "Deutsch", "Türkçe", "Português"],
+  languages: ["Français", "Português", "English", "Español", "Italiano", "Deutsch", "Türkçe"],
   form: {
     name: "Ihr Vor- und Nachname",
     email: "Ihre E-Mail-Adresse",
@@ -38,157 +40,327 @@ const de: Content = {
   },
   pages: {
     home: {
-      title: "BestCall | französischsprachiges Callcenter in Portugal",
-      description: "BestCall, französischsprachiges Callcenter in Portugal: Ihr Partner für einen stärkeren Kundenservice, in 7 Sprachen.",
-      welcome: "Willkommen bei BestCall!",
+      title: "BestCall | Französischsprachiges Callcenter in Portugal, mit menschlichem Maß",
+      description:
+        "BestCall trägt die Stimme Ihres Unternehmens ans Telefon, von Portugal aus: feste Berater, geschult auf Ihre Marke, in 7 Sprachen. Ab einem Berater, mit 30 Tagen Testphase.",
+      welcome: "Willkommen bei BestCall",
       h1: "BestCall, französischsprachiges Callcenter in Portugal",
-      partner: "Ihr Partner für einen stärkeren Kundenservice, in 7 Sprachen.",
-      pill: "7 Sprachen · rund um die Uhr erreichbar",
-      heroA: "Bringen Sie Ihre",
-      heroB: "Kundenbeziehung zum Klingen.",
-      script: "Stimmen, die zählen, in 7 Sprachen",
+      pill: "7 Sprachen · feste Berater · ab 1 Berater",
+      heroA: "Ihre Stimme,",
+      heroB: "getragen von BestCall.",
+      script: "mit menschlichem Maß, aus Portugal",
       intro:
-        "Hinter jedem Anruf steht ein Mensch, der auf Ihre Marke geschult ist. Ein hybrides, mehrsprachiges und verfügbares Team, das Ihre Gespräche in Wachstum verwandelt.",
-      ctaWho: "Wer sind wir?",
-      ctaQuote: "Kostenloses Angebot",
+        "Wenn Ihre Kunden anrufen, sollen sie nicht merken, dass sie mit einem externen Dienstleister sprechen. Unsere Berater lernen Ihre Marke, Ihre Abläufe und Ihre Art zu sprechen. Und sie bleiben in Ihrem Projekt.",
+      partner: "Für kleine und mittlere Unternehmen, die wachsen wollen, ohne Callcenter im Fabrikstil.",
+      ctaWho: "Über uns",
+      ctaQuote: "Über mein Projekt sprechen",
       languagesTitle: "Unsere Berater sprechen Ihre Sprache",
-      techTitle: "Unsere Technologie",
-      graamTagline: ", das Callcenter der neuen Generation",
-      graamText: [
-        "Bei BestCall ist es unsere Mission, das Kundenerlebnis mit Graam zu revolutionieren, <strong>einer führenden Cloud-Telefonielösung.</strong>",
-        "Graam ist für seine Zuverlässigkeit, Sicherheit und außergewöhnliche Effizienz bekannt und ermöglicht uns eine unvergleichliche Servicequalität mit reibungsloser, hochwertiger Kommunikation.",
-      ],
-      graamLink: "Mehr über Graam erfahren",
-      whoEyebrow: "Wer sind wir?",
-      whoTitle: "Ein menschliches Team, ein hybrides Modell",
-      whoText:
-        "BestCall Unipessoal, Lda begleitet Unternehmen jeder Größe von Portugal aus, mit muttersprachlichen Beratern in 7 Sprachen. Dank unseres hybriden Modells können wir die besten Talente gewinnen, wo auch immer sie sind, und einen Service rund um die Uhr sicherstellen.",
       stats: [
-        { value: "+7", label: "Sprachen" },
-        { value: "24/7", label: "Servicekontinuität" },
-        { value: "Hybrid", label: "vor Ort & remote" },
+        { value: "7", label: "Sprachen" },
+        { value: "16", label: "Berater im Team" },
+        { value: "1", label: "Berater genügt für den Start" },
       ],
-      servicesEyebrow: "Unsere Leistungen",
-      servicesTitle: "Was wir machen, machen wir richtig",
-      services: [
-        { title: "Vertriebsrestrukturierung", text: "Ein Team, das sich schnell an Ihre Bedürfnisse anpasst." },
-        { title: "Außergerichtliches Inkasso", text: "Aktives Zuhören, konstruktive Lösungen." },
-        { title: "Kundensupport", text: "Reaktionsschnell, reibungslos, durchgehend erreichbar." },
-        { title: "Mehrsprachige Akquise", text: "Qualifizierte Leads, in mehr als 7 Sprachen." },
+      painEyebrow: "Warum es BestCall gibt",
+      painTitle: "Was ich anderswo gesehen habe und ablehne",
+      painLead:
+        "Ich habe fast 25 Jahre in Callcentern gearbeitet. Ich war auch auf der anderen Seite und habe Dienstleister für einen Auftraggeber gesteuert. Das wollte ich nicht wiederholen.",
+      pains: [
+        {
+          title: "Eine Schulung am Anfang, dann nichts mehr",
+          text: "Ein Skript, ein paar Ziele, und der Berater soll sehen, wie er zurechtkommt. Wir investieren mehr in die laufende Schulung als in die Einarbeitung.",
+        },
+        {
+          title: "Ein Berater, der alle drei Monate wechselt",
+          text: "Und ein Kunde, der bei jedem Anruf seine Geschichte wiederholen muss. Ihre Berater bleiben in Ihrem Projekt, zu denselben Zeiten.",
+        },
+        {
+          title: "Die Schuld bei den Beratern suchen",
+          text: "Schuld sind nicht die Berater, sondern wer ihnen die Schlüssel gibt. Wenn etwas nicht klappt, gebe ich es zu und komme mit einer Lösung.",
+        },
+        {
+          title: "Ein Kunde als bloße Zahl",
+          text: "„Ziel erreicht, Punkt.“ Hinter den Zahlen steckt eine Qualität, die sich im Alltag zeigt, in der Begleitung und in der Kommunikation.",
+        },
       ],
-      testimonialsTitle: "Was unsere Kunden sagen",
+      originEyebrow: "Unsere Geschichte",
+      originTitle: "„Warum eigentlich nicht ich?“",
+      origin: [
+        "BestCall entstand aus einem echten Bedarf. Ich leitete bei Wengo den Kundenservice für den portugiesischen und den türkischen Markt. Der damalige Dienstleister fand keine portugiesischsprachigen Berater für Nächte und Wochenenden.",
+        "Ich habe bei einem Kaffee mit der Geschäftsführerin von Wengo darüber gesprochen, und sie hat mir vertraut. Beraterin, Supervisorin, Managerin, Teamleitung: Ich hatte jede Rolle in einem Callcenter innegehabt. Es fehlte nur noch der Schritt auf die andere Seite.",
+      ],
+      signature: "Marta Alves",
+      signatureRole: "Gründerin von BestCall",
+      originLink: "Unsere Geschichte lesen",
+      methodEyebrow: "So arbeiten wir",
+      methodTitle: "Nicht was man sagt, sondern wie man es sagt",
+      steps: [
+        { title: "Ich rekrutiere für Ihr Projekt", text: "Zuerst achte ich auf Kommunikationsstärke. Den Sprachtest machen wir mit Ihnen." },
+        { title: "Ich schule das Team selbst", text: "Zwei Stunden bis fünf Tage je nach Auftrag, dann Mithören ab dem ersten Tag." },
+        { title: "Wir begleiten jeden Tag", text: "Gesprächsanalysen, mündliches Feedback, aktuelle Module: Qualität entsteht im Alltag." },
+        { title: "Ich analysiere, um zu handeln", text: "Zahlen helfen dem Team, besser zu werden, nicht nur einen Bericht zu füllen." },
+      ],
+      methodNote: "Ein neues Team steht in zwei Wochen bis einem Monat.",
+      methodLink: "Unsere Methode entdecken",
+      proofEyebrow: "Unser erster Kunde",
+      proofTitle: "Mit Wengo sind wir durch Ergebnisse gewachsen",
+      proofBeforeLabel: "Am Anfang, vor drei Jahren",
+      proofBefore: ["2 Berater", "1 Sprache", "der Kundenservice"],
+      proofAfterLabel: "Heute",
+      proofAfter: ["3 Sprachen", "eingehende und ausgehende Anrufe", "E-Mails"],
+      proofQuote:
+        "Am Telefon sprechen die Kunden von Wengo mit unserem Team, als würden sie direkt mit Wengo sprechen. Darauf bin ich besonders stolz.",
+      testimonial:
+        "Kundenservice ist ein Hebel für Umsatzwachstum! Bei BestCall finden Sie leidenschaftliche, neugierige und agile Profile.",
+      testimonialAuthor: "Anne-Fleur, Direktorin, MyBestPro (Wengo)",
+      offerEyebrow: "Einfach anfangen",
+      offerTitle: "Keine Bindung über Jahre",
+      offers: [
+        {
+          title: "Ab einem Berater",
+          text: "Große Callcenter brauchen rund zwanzig Arbeitsplätze, damit sich ein Projekt lohnt. Bei uns sind Sie ab einem Berater willkommen.",
+        },
+        {
+          title: "30 Tage Testphase",
+          text: "Ohne Verpflichtung. Am Ende ziehen wir gemeinsam Bilanz, und Sie entscheiden.",
+        },
+        {
+          title: "Klare Abrechnung",
+          text: "Nach Produktionsstunde, oder pro Vorgang, wenn der Auftrag es erlaubt. Der Preis ist im Vergleich zum portugiesischen Markt sehr günstig.",
+        },
+      ],
+      offerQuote: "Ein schlecht geführter Anruf kostet Sie viel mehr als der Preisunterschied.",
+      aiEyebrow: "Meine Überzeugung",
+      aiTitle: "Der Mensch, wo KI nicht hinkommt",
+      ai: [
+        "Ein Bot nennt sehr gut Öffnungszeiten, den Stand einer Sendung oder einen einfachen Termin. Aber bei jemandem, der verärgert, besorgt oder mit dem Internet nicht vertraut ist, braucht es einen Menschen, der wirklich zuhört.",
+        "Bei BestCall hilft uns KI beim Planen, beim Analysieren und dabei, unsere Schulungen aktuell zu halten. Sie ersetzt das Gespräch nicht.",
+      ],
+      aiQuote: "Je weiter die KI kommt, desto mehr wird der Mensch im entscheidenden Moment da sein.",
       trustTitle: "Sie vertrauen uns",
-      quote: "„Wir sprechen nicht mehr mit einem Dienstleister, sondern mit einer Erweiterung unseres eigenen Teams.“",
       ctaTitle: "Sprechen wir über Ihr Projekt.",
-      ctaText: "Ein kostenloses Angebot, eine Antwort innerhalb von 48 Stunden — von einem echten Menschen.",
-      ctaBtn: "Kostenloses Angebot erhalten",
+      ctaText: "Ich antworte Ihnen persönlich innerhalb von 48 Stunden. — Marta",
+      ctaBtn: "Angebot anfordern",
     },
 
     services: {
-      title: "Mehrsprachiger Kundenservice im Outsourcing | BestCall",
+      title: "Ausgelagerter Kundenservice in 7 Sprachen | BestCall",
       description:
-        "BestCall übernimmt Ihren Kundenservice, Ihre Akquise und Ihr Inkasso in 7 Sprachen. Hybrides Modell, transparente Abrechnung nach Produktionsstunden.",
-      h1: "Outsourcing des mehrsprachigen Kundenservice",
-      sub: "Menschliche und technologische Kompetenz, um Ihre Kundenbeziehung zu stärken und jeden Kontakt zu einer Chance zu machen.",
-      btn: "Unsere Lösungen entdecken",
-      servicesTitle: "Unsere Leistungen",
+        "Kundenservice, ausgehende Anrufe, Terminvereinbarung, außergerichtliches Inkasso: BestCall stellt feste Berater aus Portugal bereit, ab einem Berater, mit 30 Tagen Testphase.",
+      h1: "Ausgelagerter Kundenservice, in 7 Sprachen",
+      sub: "Berater, die nur für Ihr Unternehmen da sind und auf Ihre Arbeitsweise geschult werden. Ihre Kunden sollen keinen Unterschied merken.",
+      btn: "Über mein Projekt sprechen",
+      servicesTitle: "Was wir für Sie tun",
       items: [
         {
-          title: "Vertriebsrestrukturierung & -optimierung",
-          text: "Optimieren Sie Ihre Prozesse und gestalten Sie Ihre Organisation neu, um Ihre Vertriebsleistung zu steigern. Wir wissen, dass jedes Unternehmen einzigartig ist. Mit unserem flexiblen Modell passen wir unser Team schnell an Ihre sich ständig ändernden Bedürfnisse an.",
+          title: "Kundenservice",
+          text: "Eingehende Anrufe und E-Mails, so bearbeitet, wie Sie es tun würden. Eine Standardbegrüßung, dann persönlich: keine auswendig gelernten Sätze und keine Gespräche, die nach drei Minuten abgewürgt werden, wenn der Kunde keine Lösung hat.",
         },
         {
-          title: "Inkasso",
-          text: "Setzen Sie mit unserem außergerichtlichen Inkassoservice auf konstruktive Lösungen. Unser Ansatz beruht auf aktivem Zuhören und professioneller Vermittlung, um offene Forderungen zu begleichen, ohne das Vertrauensverhältnis zu Ihren Kunden zu gefährden.",
+          title: "Ausgehende Anrufe und Terminvereinbarung",
+          text: "Einen Kunden nachfassen, ihm bei einer Anmeldung helfen, einen Termin vereinbaren. Sinnvolle Anrufe, auf Basis von Kontakten, die Sie gut kennen, für ein Produkt, an das wir glauben.",
         },
         {
-          title: "Kundensupport & Betriebsmanagement",
-          text: "Bieten Sie Ihren Kunden einen reaktionsschnellen, reibungslosen Service und gewinnen Sie Zeit für Ihr Unternehmen. Ob Sie Ihr Team schnell vergrößern oder verkleinern möchten: Wir passen uns an Phasen mit hoher oder geringer Nachfrage an.",
+          title: "Außergerichtliches Inkasso",
+          text: "Wir öffnen die Tür immer zuerst gütlich. Reicht das nicht, wird der Ton bestimmt, bleibt aber professionell und von Woche zu Woche konsistent.",
         },
         {
-          title: "Mehrsprachige Akquise & Telesales",
-          text: "Generieren Sie qualifizierte Leads dank unseres Netzwerks mehrsprachiger Mitarbeitender (Portugiesisch, Englisch, Spanisch, Italienisch, Deutsch, Türkisch). Dank Remote-Arbeit gewinnen wir Talente, wo auch immer sie sind. So bieten wir Ihnen einen hochwertigen mehrsprachigen Service mit muttersprachlichen Beratern für jeden Markt.",
+          title: "Kundenbindung",
+          text: "Zuhören, den echten Bedarf erkennen, die richtige Lösung vorschlagen: Das ist die Grundlage eines guten Gesprächs, und deshalb bleibt ein Kunde.",
         },
       ],
-      whyTitle: "Warum sind wir effektiv?",
+      refuse:
+        "Was ich nicht mache: Druckverkauf, Anrufe auf gekaufte Adresslisten oder Ergebnisversprechen, die ich nicht garantieren kann.",
+      stepsTitle: "So läuft es ab",
+      steps: [
+        { title: "Wir besprechen Ihren Bedarf", text: "Ich antworte innerhalb von 48 Stunden. Volumen, Sprachen, Zeiten, Ziele: Wir legen den Rahmen gemeinsam fest." },
+        { title: "Ich stelle Ihr Team zusammen", text: "Gespräche, dann ein Sprachtest, den Sie selbst abnehmen." },
+        { title: "Ich schule es auf Ihre Marke", text: "Ihr Team steht in zwei Wochen bis einem Monat." },
+        { title: "Sie testen 30 Tage", text: "Ohne Verpflichtung. Am Ende ziehen wir gemeinsam Bilanz." },
+      ],
+      whyTitle: "Kurz gesagt",
       why: [
-        { value: "+7", title: "7 Sprachen, ein einziger Ansprechpartner", text: "Wir begleiten Ihre Kunden auf die richtige Weise und in ihrer eigenen Sprache." },
-        { value: "Agilität", title: "Ein hybrides, agiles Modell", text: "Dank unseres hybriden Modells passen wir unsere Lösungen an Ihre Bedürfnisse an." },
-        { value: "24/7", title: "Servicekontinuität rund um die Uhr", text: "Unser Team sichert die Kontinuität des Service, auch in Krisensituationen." },
+        { value: "7", title: "Sprachen", text: "Französisch, Portugiesisch, Englisch, Spanisch, Italienisch, Deutsch, Türkisch." },
+        { value: "1", title: "Berater für den Start", text: "Kleine Volumen sind willkommen. Ihr Team wächst mit Ihren Ergebnissen." },
+        { value: "30", title: "Tage Testphase", text: "Ohne Verpflichtung, mit einer Bilanz am Ende." },
       ],
       compareText:
-        "Sie schwanken noch zwischen einem internen Team und Outsourcing? <a href=\"{compare}\">Vergleichen Sie die beiden Callcenter-Modelle</a>.",
-      quoteBtn: "Kostenloses Angebot erhalten",
+        "Sie schwanken zwischen einem internen Team und Outsourcing? <a href=\"{compare}\">Vergleichen Sie beide Modelle</a>.",
+      quoteBtn: "Angebot anfordern",
       faqTitle: "Vielleicht fragen Sie sich…",
       faq: [
         {
           q: "Wie starte ich mit BestCall?",
           a: [
-            "Einfach und schnell. Zuerst verstehen wir Ihre Bedürfnisse: Anrufvolumen, benötigte Sprachen, Zeiten, eingesetzte Tools und Leistungsziele. Danach stellen wir ein dediziertes Team zusammen, das auf Ihre Produkte, die Tonalität Ihrer Marke und Ihre internen Abläufe geschult ist. Innerhalb weniger Tage ist Ihr Kundenservice oder Ihr Akquiseteam einsatzbereit und bereit, Ihr Unternehmen exzellent zu vertreten.",
+            "Sie schreiben mir, und ich antworte innerhalb von 48 Stunden. Wir sprechen über Ihren Bedarf: Volumen, Sprachen, Zeiten, Ziele. Ich rekrutiere, schule das Team selbst, und es steht in zwei Wochen bis einem Monat.",
           ],
         },
         {
-          q: "Mit welchen Unternehmen arbeiten wir zusammen?",
-          a: [
-            "BestCall arbeitet mit Unternehmen jeder Größe zusammen, von schnell wachsenden Start-ups bis zu internationalen Konzernen. Unsere Kunden sind in ganz unterschiedlichen Branchen tätig:",
-          ],
-          list: ["E-Commerce und Einzelhandel", "Tourismus und Hotellerie", "Finanzdienstleistungen", "Technologie und Software", "Energie und Telekommunikation", "Gesundheit und Wellness"],
-          after: "Unsere Stärke: Wir passen unseren Ansatz an die Kultur und die Anforderungen jeder Marke an.",
+          q: "Muss ich mich lange binden?",
+          a: ["Nein. Sie können mit einer 30-tägigen Testphase ohne Verpflichtung beginnen. Am Ende ziehen wir gemeinsam Bilanz."],
         },
         {
-          q: "Arbeitet unser Team remote oder in einem physischen Center?",
+          q: "Arbeiten meine Berater auch für andere Kunden?",
           a: [
-            "Beides! Wir setzen auf ein hybrides Modell, das Leistung und Flexibilität verbindet. Unsere Mitarbeitenden arbeiten je nach Projekt und Kundenbedarf in unseren Centern in Portugal, einem mehrsprachigen Hub, der für die Qualität seines Kundenservice bekannt ist, oder remote. In jedem Fall garantieren wir eine hochwertige Betreuung und tägliche Supervision.",
+            "Die für Sie reservierten Stunden gehören nur Ihnen. Ein Berater kann seinen Tag zwischen zwei Projekten aufteilen, aber in Ihren Stunden arbeitet er nur für Sie. Es sind immer dieselben Berater, zu denselben Zeiten.",
           ],
         },
         {
-          q: "Können mehrere Märkte gleichzeitig betreut werden?",
+          q: "Wo arbeiten Ihre Berater?",
           a: [
-            "Auf jeden Fall. Unser Team besteht aus muttersprachlichen oder perfekt zweisprachigen Beratern in mehr als 10 Sprachen (Französisch, Englisch, Spanisch, Italienisch, Deutsch, Portugiesisch, Niederländisch usw.). So können wir Ihre Aktivitäten in mehreren Ländern und Zeitzonen über eine einzige Plattform steuern, mit einheitlichen Kennzahlen und reibungsloser Koordination.",
+            "Im Homeoffice. BestCall stellt den Computer, aus Sicherheitsgründen. Die Begleitung erfolgt täglich aus der Ferne: Mithören zum Start, regelmäßige Gesprächsanalysen, mündliches Feedback.",
           ],
         },
         {
-          q: "Lassen sich Ihre Lösungen in unsere internen Systeme integrieren? (ERP, Helpdesk usw.)",
+          q: "Wie wird abgerechnet?",
           a: [
-            "Ja, problemlos. Unsere Lösungen sind mit den meisten Tools auf dem Markt kompatibel: Salesforce, Zendesk, HubSpot, Freshdesk, Odoo, Zoho CRM und vielen weiteren. Wir passen unsere Arbeitsabläufe an Ihre internen Prozesse an, damit Ihre und unsere Teams wie ein einziger integrierter Service arbeiten.",
+            "Nach Produktionsstunde, oder pro Vorgang, wenn der Auftrag es erlaubt. Ich suche immer das Gleichgewicht zwischen dem, was Sie zahlen, dem, was der Berater verdient, und der Zeit, die er investiert. Ihr Angebot ist individuell.",
           ],
+        },
+        {
+          q: "In welchen Sprachen arbeiten Sie?",
+          a: ["In sieben Sprachen: Französisch, Portugiesisch, Englisch, Spanisch, Italienisch, Deutsch und Türkisch."],
         },
       ],
-      moreBtn: "Haben Sie weitere Fragen?",
+      moreBtn: "Noch eine Frage? Schreiben Sie mir",
+    },
+
+    about: {
+      title: "Über uns | BestCall, gegründet von Marta Alves",
+      description:
+        "BestCall wurde von Marta Alves nach fast 25 Jahren in Callcentern in Portugal und Frankreich gegründet. Ein Team von 16 Beratern, mit menschlichem Maß.",
+      eyebrow: "Über uns",
+      h1: "„Ich bin klein, aber ich will Qualität liefern.“",
+      sub: "BestCall wurde von Marta Alves gegründet, nach fast 25 Jahren in Callcentern, in Portugal und Frankreich.",
+      storyTitle: "Woher ich komme",
+      story: [
+        "Ich bin in Portugal geboren und habe diesen Beruf dort gelernt. Banken, Versicherungen, Telekommunikation: In fast 25 Jahren war ich Beraterin, Supervisorin, Managerin und dann Teamleitung. Als Beraterin erhielt ich fast jeden Monat die Auszeichnung für Servicequalität, vergeben nach unangekündigtem Mithören.",
+        "Ich lebe seit 16 Jahren in Frankreich. Bei Wengo leitete ich den Kundenservice für den portugiesischen und türkischen Markt und steuerte auch externe Dienstleister. Als der Dienstleister mit dem Wachstum nicht mehr Schritt hielt, gründete ich BestCall. Danach hatte BestCall eigene Bedürfnisse: wachsen, sich strukturieren, Wissen weitergeben.",
+        "Einige Dinge behalte ich heute bewusst bei mir: die Einarbeitung jedes neuen Beraters, die Analyse der Ergebnisse und die Gesundheit des Unternehmens. Ich will jederzeit wissen, wo wir stehen.",
+      ],
+      storyQuote: "Ich führe mein Team so, wie ich selbst immer gern geführt worden wäre.",
+      signature: "Marta Alves",
+      signatureRole: "Gründerin von BestCall",
+      photoAlt: "Marta Alves, Gründerin von BestCall",
+      originsTitle: "Warum Portugal, und warum Französisch",
+      origins: [
+        "Portugal ist mein Heimatland, Frankreich mein zweites Land. Viele Portugiesen sind aus Frankreich, der Schweiz oder Luxemburg zurückgekehrt: In Portugal findet man französischsprachige Berater von großer Qualität, oft zwei- oder dreisprachig.",
+        "Zwei Stunden Flug, eine Stunde Zeitunterschied: Ich bin schnell vor Ort und kenne beide Seiten.",
+      ],
+      wordsTitle: "Meine Worte",
+      wordsLead: "Es gibt Begriffe aus der Branche, die ich nicht verwenden will. Das sage ich stattdessen.",
+      words: [
+        { no: "Telefonist", yes: "Berater", why: "Ein Berater orientiert und hilft. Bei „Telefonist“ denke ich an eine Maschine." },
+        { no: "Callcenter-Halle", yes: "Team", why: "Meine Berater arbeiten von zu Hause. Ich führe keine Halle, ich führe ein Team." },
+        { no: "Dienstleister", yes: "Partner", why: "Ich helfe Ihnen, Ihren Service aufzubauen, und bringe Ihnen die Stimme Ihrer Kunden zurück." },
+      ],
+      refuseTitle: "Was ich ablehne, auch wenn es sich lohnt",
+      refuse: [
+        "Druckverkauf und Anrufe auf gekaufte Adresslisten",
+        "Ergebnisse versprechen, die ich nicht garantieren kann",
+        "Meine Berater um etwas bitten, das sie hassen würden",
+        "Einen Kunden zum Dumpingpreis annehmen, nur um zu wachsen",
+      ],
+      teamTitle: "Ein Team von 16 Beratern",
+      team: [
+        "Unsere Berater arbeiten von zu Hause, aber sie sind ein echtes Team. In unserer Gruppe sagen wir uns guten Morgen, helfen uns gegenseitig, und es gibt immer jemanden mit der Antwort, sonst die Supervisorin.",
+        "Bei BestCall ist um Hilfe bitten eine Regel: Kein Berater war hier, ohne es zu tun. Und wenn ein Fehler passiert, lösen wir ihn zuerst für den Kunden und sprechen dann unter vier Augen mit dem Kollegen. Nie vor allen.",
+      ],
+      teamStoryTitle: "Der Berater aus der Brasserie",
+      teamStory:
+        "Einer unserer besten Berater hatte nie in einem Callcenter gearbeitet. Er kam aus einer Brasserie in Portugal, wo er den ganzen Tag mit den Gästen plauderte. Ich habe es schon im Gespräch gespürt. Seine Einarbeitung war hervorragend, und das ganze Team war begeistert.",
+      teamQuote: "Qualität geht nicht, wenn ein Berater geht. Sie gehört BestCall.",
+      ctaBtn: "Über mein Projekt sprechen",
+    },
+
+    method: {
+      title: "Unsere Methode und Technologie | BestCall",
+      description:
+        "Rekrutierung, Schulung durch die Gründerin, Mithören, laufende Schulung, Analyse mit Graam: So werden BestCall-Berater zur Stimme Ihres Unternehmens.",
+      eyebrow: "Unsere Methode",
+      h1: "Nicht was man sagt, sondern wie man es sagt",
+      sub: "Rekrutieren, schulen, begleiten, analysieren: So werden unsere Berater zur Stimme Ihres Unternehmens.",
+      stepsTitle: "Sechs Schritte, immer dieselben",
+      steps: [
+        {
+          title: "Rekrutieren nach Kommunikation",
+          text: "Ich veröffentliche die Anzeige und führe die Gespräche per Video. Ich suche jemanden, der sich wohlfühlt und mit eigenen Erfahrungen antwortet. Lieber jemand, der gut kommuniziert und nie in einem Callcenter war, als jemand, der glaubt, schon alles zu wissen.",
+        },
+        {
+          title: "Ein Sprachtest mit Ihnen",
+          text: "Der Sprachtest findet mit dem Kunden statt, und Sie nehmen ihn ab. Danach folgen Vertrag und Ausstattung: Den Computer stellt BestCall, aus Sicherheitsgründen.",
+        },
+        {
+          title: "Die Einarbeitung, durch mich",
+          text: "Zwei Stunden für einen einfachen Auftrag bis fünf Tage für einen komplexen. Ich setze auf Video, weil man damit das Warum erklären kann, nicht nur das Wie.",
+        },
+        {
+          title: "Mithören ab dem ersten Tag",
+          text: "Am ersten Produktionstag höre ich die Gespräche gleichzeitig mit dem Berater. Erste Schwierigkeiten werden sofort begleitet.",
+        },
+        {
+          title: "Laufende Schulung",
+          text: "Wenn sich bei Ihnen etwas ändert, weiß das Team es schnell: Die Information wird weitergegeben, verstanden und geübt. Nach dem Mithören gibt es mündliches Feedback. Der Ton, das Lächeln, das ändert alles.",
+        },
+        {
+          title: "Analysieren, um zu handeln",
+          text: "Ich schaue mir die Ergebnisse an, um zu wissen, was im Team zu ändern ist, oder um zu prüfen, ob eine Strategie funktioniert hat. Und wenn eine Entscheidung ansteht, treffen wir sie, stehen dazu und erklären Ihnen warum.",
+        },
+      ],
+      timeline: [
+        { value: "2–4 Wochen", label: "bis ein neues Team steht" },
+        { value: "3 Monate", label: "bis ein Berater wie Sie spricht" },
+        { value: "6 Monate", label: "bis er sich ganz sicher fühlt" },
+      ],
+      dedicatedTitle: "Ein festes Team, wirklich",
+      dedicated: [
+        "Ihre Berater sind immer dieselben, zu denselben Zeiten. Sie betreuen Ihren Service von A bis Z und sind auf Ihre Arbeitsweise geschult: Ihre Abläufe, Ihren Pitch, Ihre Werte.",
+        "Ein Berater kann seinen Tag zwischen zwei Kunden aufteilen. Aber die für Sie reservierten Stunden gehören nur Ihnen.",
+      ],
+      toolsEyebrow: "Unsere Technologie",
+      toolsTitle: "Werkzeuge im Dienst des Menschen",
+      tools: [
+        "Unsere Anrufe laufen über <strong>Graam</strong>, eine Cloud-Telefonielösung. Sie zeichnet die Aktionen jedes Beraters auf, sodass ich Gespräche schnell analysieren und dem Team helfen kann, besser zu werden.",
+        "Nicht das Werkzeug allein macht den Unterschied, sondern Mensch und Werkzeug zusammen. KI hilft uns beim Planen, Analysieren und Aktualisieren der Module der BestCall-Akademie.",
+      ],
+      graamLink: "Mehr über Graam",
+      graamAlt: "Oberfläche der Cloud-Telefonielösung Graam",
+      quote: "Ein frustrierter Berater verliert schnell die Motivation. Deshalb investieren wir so viel in die laufende Schulung.",
+      ctaBtn: "Über mein Projekt sprechen",
     },
 
     why: {
       title: "Warum BestCall für Ihr Callcenter wählen?",
       description:
-        "Warum BestCall: muttersprachliche Berater in 7 Sprachen, Teams, die sich an Ihre Spitzenzeiten anpassen, und Abrechnung nach Produktionsstunden.",
-      h1: "Ein flexibler, reaktionsschneller und maßgeschneiderter Service",
-      sub: "Eine einzigartige Verbindung aus mehrsprachigen Talenten, moderner Technologie und menschlichem Service",
-      btn: "Unsere Stärken entdecken",
+        "Feste Berater, eine erreichbare Gründerin, ab einem Berater, 30 Tage Testphase: was BestCall von einem großen Callcenter unterscheidet.",
+      h1: "Warum BestCall?",
+      sub: "„Sie haben recht zu vergleichen. Fragen Sie den anderen einfach, wer Ihre Kunden in sechs Monaten betreuen wird.“",
+      btn: "Was uns unterscheidet",
       cards: [
-        { title: "Maßgeschneidert, menschlich & technologisch", text: "Wir verbinden menschliche Expertise und Technologie für wirksame, passende Lösungen." },
-        { title: "Zugang zu den besten Talenten, überall", text: "Dank Remote-Arbeit können wir muttersprachliche, mehrsprachige Berater überall gewinnen. Das fördert auch eine bessere Work-Life-Balance und damit engagiertere Berater." },
-        { title: "Flexibilität & Reaktionsschnelligkeit", text: "Wir passen unsere Teams an Ihre Spitzenzeiten an: Unsere dedizierten Teams lassen sich schnell erweitern." },
-        { title: "Wirtschaftlichkeit, Effizienz & Servicekontinuität", text: "Keine schwere Infrastruktur, optimierte Kosten, die wir an Sie weitergeben. Wir sichern die Kontinuität des Service jederzeit, auch bei Unvorhergesehenem." },
-        { title: "Kundenservice mit Qualität", text: "Wir antworten nicht nur: Wir hören zu, verstehen und binden Kunden!" },
+        { title: "Feste Berater", text: "Dieselben Menschen, zu denselben Zeiten, die Ihr Haus kennen. Manche sind seit dem ersten Tag im selben Projekt." },
+        { title: "Die Gründerin am Telefon", text: "Sie können mich direkt anrufen. Kein Account-Manager dazwischen." },
+        { title: "Ab einem Berater", text: "Kleines Volumen, kleines Budget: Sie sind willkommen. Ein großer Anbieter ist dafür nicht aufgestellt." },
+        { title: "Partner statt Dienstleister", text: "Ich bringe Ihnen zurück, was Ihre Kunden sagen: Probleme, Verbesserungen, Erwartungen." },
+        { title: "Laufende Schulung", text: "Wir investieren mehr in den Alltag als in den Start. Dort entsteht Qualität." },
+        { title: "30 Tage Testphase", text: "Ohne Verpflichtung. Am Ende ziehen wir gemeinsam Bilanz." },
       ],
       philoTitle: "Unsere Philosophie",
-      philoLead: "Jede Interaktion mit Ihren Kunden ist eine Chance, Vertrauen aufzubauen und die Treue zu Ihrer Marke zu stärken.",
+      philoLead: "Kundenservice sollte für jedes Unternehmen Priorität haben: Es sind die Kunden, die ein Unternehmen wachsen lassen.",
       philo: [
-        "Ein guter Kundenservice ist ein fester Bestandteil des Unternehmenserfolgs. Er beruht auf der Fähigkeit, <strong>Kunden positiv zu überraschen</strong> — durch eine Verbindung aus Effizienz, Empathie und Know-how.",
-        "Über die reine Problemlösung hinausgehen: Unser Ziel ist es, die Bedürfnisse unserer Kunden vorauszusehen und zu übertreffen.",
-        "Wer aufrichtig versteht und antwortet, baut eine persönliche Beziehung zu jedem Kunden auf — dafür stellen wir unser Zuhören und unsere Empathie in Ihren Dienst.",
+        "Die Erwartungen haben sich in zwanzig Jahren verändert. Ein unzufriedener Kunde schreibt in Sekunden eine Bewertung in den sozialen Netzwerken. Kein Unternehmen kann es sich leisten, den Kundenservice zu vernachlässigen.",
+        "Ein Unternehmen glaubt, Arbeitskraft und Anrufvolumen zu kaufen. In Wahrheit kauft es seine eigene Stimme, getragen von jemand anderem. Wer anruft, soll das Gefühl haben, das Unternehmen anzurufen, nicht ein Callcenter.",
+        "<strong>Wenn BestCall morgen verschwände</strong>, könnte man den Service anderswo auslagern. Aber Sie würden alles verlieren, was wir über Sie und Ihre Kunden wissen, und müssten alles neu erklären.",
       ],
       compareText:
-        "Sie schwanken noch zwischen einem internen Team und Outsourcing? <a href=\"{compare}\">Vergleichen Sie die beiden Callcenter-Modelle</a>.",
-      quoteBtn: "Kostenloses Angebot erhalten",
+        "Sie schwanken zwischen einem internen Team und Outsourcing? <a href=\"{compare}\">Vergleichen Sie beide Modelle</a>.",
+      quoteBtn: "Angebot anfordern",
       testiTitle: "Sie vertrauen uns",
-      testiSub: "Diese Marken nutzen unsere Leistungen für ihre Kundenbeziehung und ihr Vertriebsmanagement",
+      testiSub: "Wengo ist unser erster Kunde. In drei Jahren sind wir von 2 Beratern in einer Sprache zu einem Team in drei Sprachen gewachsen.",
       testimonial: [
         "„Marta und ihr Team arbeiten seit 2 Jahren für uns, in allen Bereichen der Kundenbeziehung — Akquise, Kundenbindung, Service, Inkasso.",
         "Kundenservice ist ein Hebel für Umsatzwachstum! Bei BestCall finden Sie leidenschaftliche, neugierige und agile Profile. Sie möchten mehr wissen? Zögern Sie nicht!“",
       ],
-      author: "@Anne-Fleur - Direktorin MyBestPro",
-      finalBtn: "Kostenloses Angebot erhalten",
+      author: "Anne-Fleur, Direktorin, MyBestPro (Wengo)",
+      finalBtn: "Angebot anfordern",
     },
 
     compare: {
@@ -199,7 +371,7 @@ const de: Content = {
       h1: "BestCall im Vergleich zum klassischen Callcenter: Welches Modell passt?",
       summaryLabel: "Kurz gesagt",
       summary:
-        "Ein klassisches Callcenter beruht auf einem internen Team: direkte Kontrolle, aber hohe Fixkosten und eine lange Anlaufphase. Das Nearshore-Modell von BestCall lagert die Kundenbeziehung nach Portugal aus, mit Abrechnung nach Stunden, Start innerhalb weniger Tage, sieben Sprachen und Erreichbarkeit rund um die Uhr. Die richtige Wahl hängt vor allem von Ihrem Anrufvolumen, Ihrem Sprachbedarf und Ihrer Bereitschaft zu Fixkosten ab.",
+        "Ein klassisches Callcenter beruht auf einem internen Team: direkte Kontrolle, aber hohe Fixkosten und eine lange Anlaufphase. Das Nearshore-Modell von BestCall lagert die Kundenbeziehung nach Portugal aus, mit Abrechnung nach Stunden, einem einsatzbereiten Team in zwei Wochen bis einem Monat, sieben Sprachen und Erreichbarkeit rund um die Uhr. Die richtige Wahl hängt vor allem von Ihrem Anrufvolumen, Ihrem Sprachbedarf und Ihrer Bereitschaft zu Fixkosten ab.",
       tocTitle: "Inhalt",
       toc: [
         "Zwei Modelle für dieselbe Aufgabe",
@@ -224,7 +396,7 @@ const de: Content = {
         {
           title: "Nearshore-Outsourcing",
           text: [
-            "Die Kundenbeziehung einem geografisch und kulturell nahen Dienstleister anvertrauen. BestCall arbeitet von Portugal aus (Amora, Seixal), mit einem hybriden Modell. Keine Fixkosten für ein internes Team mehr: ein Stundensatz, der an die tatsächliche Aktivität gekoppelt ist, auf Basis bereits vorhandener Infrastruktur und Führung.",
+            "Die Kundenbeziehung einem geografisch und kulturell nahen Dienstleister anvertrauen. BestCall arbeitet von Portugal aus (Amora, Seixal), mit Beratern im Homeoffice. Keine Fixkosten für ein internes Team mehr: ein Stundensatz, der an die tatsächliche Aktivität gekoppelt ist, auf Basis bereits vorhandener Infrastruktur und Führung.",
             "Nearshore liegt zwischen zwei Extremen: dem inländischen Callcenter, nah, aber teuer, und dem fernen Offshore, günstig, aber kulturell entfernt und außerhalb der EU. Portugal verbindet europäische Nähe mit Arbeitskosten (Arbeitgeberkosten), die in den administrativen und unterstützenden Dienstleistungen, zu denen Callcenter gehören, niedriger sind als in Frankreich (Eurostat, 2025).",
             "Um unsere Philosophie zu verstehen, lesen Sie <a href=\"{why}\">warum BestCall</a>.",
           ],
@@ -235,7 +407,7 @@ const de: Content = {
       tableHead: ["Kriterium", "Klassisches Callcenter", "Nearshore-Outsourcing (BestCall)"],
       rows: [
         ["Kostenmodell", "Hohe Fixkosten: Rekrutierung, Schulung, Räume, Führung, Technologie, Sozialabgaben", "Abrechnung nach Stunden, variable Kosten gekoppelt an die tatsächliche Aktivität"],
-        ["Anlaufzeit", "Mehrere Wochen bis mehrere Monate", "Einsatzbereit in wenigen Tagen"],
+        ["Anlaufzeit", "Mehrere Wochen bis mehrere Monate", "Ein Team in zwei Wochen bis einem Monat"],
         ["Skalierbarkeit", "Langsam: Jede Lastspitze erfordert einen neuen Rekrutierungszyklus", "Schnell, nach oben wie nach unten, ohne interne Umstrukturierung"],
         ["Abgedeckte Sprachen", "Meist 1 bis 2 Sprachen, begrenzt auf den lokalen Arbeitsmarkt", "7 Sprachen: Französisch, Portugiesisch, Englisch, Spanisch, Italienisch, Deutsch, Türkisch"],
         ["Kanäle", "Oft auf Telefonie ausgerichtet", "Telefon (Inbound / Outbound), E-Mail, Live-Chat und soziale Netzwerke"],
@@ -243,7 +415,7 @@ const de: Content = {
         ["Technologie", "Intern zu finanzieren und zu warten (Telefonie, Supervision, Reporting)", "Cloud-Infrastruktur inklusive, mit der Cloud-Telefonanlage Graam"],
         ["Integration in Tools", "Abhängig vom internen IT-System; Integrationsprojekte oft aufwendig", "Kompatibel mit den meisten CRM-Systemen: Salesforce, Zendesk, HubSpot, Freshdesk, Odoo, Zoho CRM; Abläufe an die Prozesse des Kunden angepasst"],
         ["Rechtlicher Rahmen", "Volle und alleinige Verantwortung des Unternehmens", "Dienstleister mit Sitz in der EU (Portugal)"],
-        ["Standort", "In den Räumen des Unternehmens, im Inland", "In Portugal (Amora, Seixal), hybrides Modell"],
+        ["Standort", "In den Räumen des Unternehmens, im Inland", "Sitz in Portugal (Amora, Seixal), Berater im Homeoffice"],
         ["Vertragliche Bindung", "Dauerhafte Struktur: unbefristete Verträge, Mietverträge, über Jahre abgeschriebene Ausstattung", "Flexibles Modell, keine langfristige Bindung vorgeschrieben"],
         ["Steuerung und Kontrolle", "Direkte Kontrolle, Führung vor Ort", "Führung durch den Dienstleister, mit Reporting und an den Kunden angepassten Prozessen"],
         ["Erfahrung", "Je nach Unternehmen unterschiedlich", "Team unter der Leitung von Fachleuten mit zusammen mehr als 25 Jahren Erfahrung in der Kundenbeziehung"],
@@ -262,7 +434,7 @@ const de: Content = {
         {
           title: "Anlaufzeit",
           text: [
-            "Ein internes Team aufzubauen bedeutet, Berater zu rekrutieren, zu schulen, auszustatten und einzuarbeiten: ein Zyklus, der in Wochen, oft in Monaten gemessen wird. Ein Dienstleister, der Teams, Technologie und Abläufe bereits hat, macht einen Service in wenigen Tagen einsatzbereit. Diese Schnelligkeit zählt bei einer Produkteinführung, einer unerwarteten Lastspitze oder der Übernahme eines mangelhaften Service.",
+            "Ein internes Team aufzubauen bedeutet, Berater zu rekrutieren, zu schulen, auszustatten und einzuarbeiten: ein Zyklus, der in Wochen, oft in Monaten gemessen wird. Ein Dienstleister, der Teams, Technologie und Abläufe bereits hat, stellt ein Team deutlich schneller auf: bei BestCall in zwei Wochen bis einem Monat. Diese Schnelligkeit zählt bei einer Produkteinführung, einer unerwarteten Lastspitze oder der Übernahme eines mangelhaften Service.",
           ],
         },
         {
@@ -314,7 +486,7 @@ const de: Content = {
         { q: "Ist mein Volumen stabil oder schwankend?", a: "Je stärker es schwankt, desto vorteilhafter ist das Stundenmodell." },
         { q: "Brauche ich mehrere Sprachen?", a: "Ab zwei Sprachen wird es intern schnell schwierig, das Team zu besetzen." },
         { q: "Welchen Anteil an Fixkosten bin ich bereit zu tragen?", a: "Outsourcing reduziert sie, um den Preis einer weniger direkten Kontrolle." },
-        { q: "Wie schnell muss ich einsatzbereit sein?", a: "Wenige Tage beim Outsourcing, mehrere Wochen intern." },
+        { q: "Wie schnell muss ich einsatzbereit sein?", a: "Zwei Wochen bis ein Monat mit BestCall, intern oft mehrere Monate." },
         { q: "Gehört die Telefonieinfrastruktur zu meinem Kerngeschäft?", a: "Wenn nicht, lohnt es sich selten, sie intern zu betreiben." },
       ],
       methodOutro:
@@ -327,7 +499,7 @@ const de: Content = {
       faq: [
         { q: "Was ist der Unterschied zwischen einem klassischen und einem ausgelagerten Callcenter?", a: "Ein klassisches Callcenter wird intern betrieben: Das Unternehmen rekrutiert, schult und führt seine Berater und finanziert seine Infrastruktur. Ein ausgelagertes Callcenter überträgt diese Tätigkeit einem Dienstleister, mit einer Abrechnung, die sich an der tatsächlichen Aktivität statt an Fixkosten orientiert." },
         { q: "Ist das Outsourcing eines Callcenters DSGVO-konform?", a: "Das kann es sein: Das auslagernde Unternehmen bleibt Verantwortlicher und muss seinen Dienstleister über einen DSGVO-konformen Auftragsverarbeitungsvertrag binden. Ein Dienstleister mit Sitz in der Europäischen Union, etwa in Portugal, unterliegt direkt der DSGVO; bei einem Dienstleister außerhalb der EU muss jede Datenübermittlung zusätzlich abgesichert werden." },
-        { q: "Wie lange dauert es, einen ausgelagerten Service zu starten?", a: "Wenige Tage. Der Dienstleister verfügt bereits über Teams, Technologie und Abläufe; der Kunde muss weder einen Rekrutierungszyklus noch eine technische Einrichtung übernehmen." },
+        { q: "Wie lange dauert es, einen ausgelagerten Service zu starten?", a: "Bei BestCall zwei Wochen bis ein Monat. Der Dienstleister verfügt bereits über Teams, Technologie und Abläufe; der Kunde muss weder einen Rekrutierungszyklus noch eine technische Einrichtung übernehmen." },
         { q: "Lässt sich ein ausgelagertes Callcenter in unser CRM integrieren?", a: "Ja, problemlos. Die Lösungen von BestCall sind mit den meisten Tools auf dem Markt kompatibel: Salesforce, Zendesk, HubSpot, Freshdesk, Odoo, Zoho CRM und vielen weiteren. Die Arbeitsabläufe werden an die internen Prozesse des Kunden angepasst." },
         { q: "In welchen Sprachen betreut BestCall Kunden?", a: "In sieben Sprachen: Französisch, Portugiesisch, Englisch, Spanisch, Italienisch, Deutsch und Türkisch." },
         { q: "Was ist Nearshore-Outsourcing?", a: "Dabei wird die Kundenbeziehung einem Dienstleister in einem geografisch und kulturell nahen Land anvertraut. BestCall arbeitet von Portugal aus, innerhalb der Europäischen Union. In den administrativen und unterstützenden Dienstleistungen, zu denen Callcenter gehören, sind die Arbeitskosten (Arbeitgeberkosten) in Portugal niedriger als in Frankreich (Eurostat, 2025)." },
@@ -336,14 +508,27 @@ const de: Content = {
     },
 
     jobs: {
-      title: "Callcenter-Jobs in Portugal | Werden Sie Teil von BestCall",
+      title: "Callcenter-Jobs im Homeoffice in Portugal | BestCall",
       description:
-        "Werden Sie Teil von BestCall: ein menschliches und flexibles Outsourcing-Callcenter. Entdecken Sie unsere Stellenangebote und bewerben Sie sich noch heute.",
-      h1a: "Hey!",
-      h1b: "Sie kommen genau richtig",
-      sub: "BestCall sucht immer motivierte Talente, um unser Team zu verstärken.",
+        "Werden Sie Teil von BestCall: als Beraterin oder Berater im Homeoffice, fest in einem Projekt, in einem echten Team. Entdecken Sie unsere Stellen und bewerben Sie sich.",
+      h1a: "Werde Teil",
+      h1b: "eines echten Teams",
+      sub: "Du arbeitest von zu Hause, für unsere Kunden, fest in einem Projekt. Deine Zeit wird nicht gestoppt: Wir arbeiten auf Vertrauensbasis.",
+      lookTitle: "Was ich bei dir suche",
+      look: [
+        "Kommunikationsstärke zählt mehr als Erfahrung. Einer unserer besten Berater hatte nie in einem Callcenter gearbeitet: Er kam aus einer Brasserie.",
+        "Ich schreibe dir nicht vor, wie du sein sollst. Ich gebe dir Werkzeuge und Ratschläge und begleite dich. Hier kannst du deine Erfahrung einbringen, und sogar noch etwas mehr.",
+      ],
+      perksTitle: "Was dich bei BestCall erwartet",
+      perks: [
+        "Ein festes Projekt, zu denselben Zeiten",
+        "Eine Einarbeitung zum Start, dann tägliche Begleitung",
+        "Ein Team, das sich hilft: Um Hilfe bitten ist hier die Regel",
+        "Eine Gründerin, die immer erreichbar ist, wenn du sie brauchst",
+      ],
+      signature: "Marta, Gründerin",
       count: "1",
-      countLabel: "offene Stelle(n)",
+      countLabel: "offene Stelle",
       offer: {
         date: "Veröffentlicht am 13. Oktober 2025",
         title: "Callcenter-Agent (m/w/d) (Inbound/Outbound)",
@@ -376,27 +561,28 @@ const de: Content = {
       },
       formTitle: "Jetzt bewerben",
       spontTitle: "Initiativbewerbung",
-      spontSub: "Du möchtest Teil eines dynamischen Teams werden?",
+      spontSub: "Keine passende Stelle? Schick uns deinen Lebenslauf, wir melden uns, wenn ein Projekt in deiner Sprache startet.",
       spontBtn: "Lebenslauf senden",
     },
 
     quote: {
       title: "Callcenter-Angebot anfordern | BestCall",
       description:
-        "Erhalten Sie ein individuelles Angebot für die Auslagerung Ihres Kundenservice: Abrechnung nach Produktionsstunden, ohne langfristige Bindung.",
-      h1: "Fordern Sie ein Angebot für Ihr Callcenter an",
-      sub: "Sie brauchen eine Antwort oder ein Angebot für Ihr Unternehmen? Wir sind für Sie da.",
+        "Beschreiben Sie Ihr Projekt in wenigen Worten: Marta, die Gründerin von BestCall, antwortet innerhalb von 48 Stunden. Individuelles Angebot, 30 Tage Testphase ohne Verpflichtung.",
+      h1: "Sprechen wir über Ihr Projekt",
+      sub: "Ich lese Ihre Anfrage selbst und antworte Ihnen innerhalb von 48 Stunden. — Marta",
       intro:
-        "Jedes Angebot von BestCall ist individuell und ohne langfristige Bindung: Abgerechnet wird nach tatsächlichen Produktionsstunden, angepasst an Ihr Volumen und Ihre Sprachen. Nach Eingang Ihrer Anfrage meldet sich unser Team schnell bei Ihnen, um Ihren Bedarf zu klären und Ihnen ein konkretes Angebot zu machen.",
-      nextTitle: "Wie geht es weiter?",
+        "Sagen Sie mir in wenigen Worten, was Sie brauchen. Kein Lastenheft nötig: Eine Vorstellung von Volumen, Sprachen und Zeiten genügt für den Anfang.",
+      nextTitle: "Und dann?",
       next: [
-        "Nach dem Absenden des Formulars meldet sich unser Team bei Ihnen, um Ihr Anrufvolumen, Ihre Arbeitssprachen, Ihre Servicezeiten und Ihre Tools zu klären, und erstellt dann ein passendes Angebot. Eine ungefähre Vorstellung von Ihrem monatlichen Volumen und den betroffenen Sprachen hilft, schneller voranzukommen, ist aber nicht zwingend nötig.",
-        "Ihre Kunden werden anschließend von Beratern betreut, die in Ihren Arbeitssprachen geschult sind.",
+        "Ich antworte innerhalb von 48 Stunden, um Ihren Bedarf genau zu verstehen.",
+        "Ich schlage Ihnen eine Organisation und ein individuelles Angebot vor.",
+        "Sie können mit einer 30-tägigen Testphase ohne Verpflichtung beginnen.",
       ],
-      recruitTitle: "Wir stellen auch ein!",
-      recruitText: "BestCall sucht immer motivierte Talente, um unser Team zu verstärken.",
-      recruitSub: "Du möchtest Teil eines dynamischen Teams werden?",
-      recruitBtn: "Bewerbung einreichen",
+      recruitTitle: "Sie suchen einen Job?",
+      recruitText: "BestCall stellt regelmäßig Berater im Homeoffice ein.",
+      recruitSub: "Entdecken Sie unsere Stellen und unsere Arbeitsweise.",
+      recruitBtn: "Zu den Stellen",
     },
 
     legal: {

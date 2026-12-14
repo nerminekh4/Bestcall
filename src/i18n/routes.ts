@@ -2,7 +2,7 @@
 // reprennent celles du site actuel pour conserver le référencement.
 export const langs = ["fr", "pt", "en", "es", "de"] as const;
 export type Lang = (typeof langs)[number];
-export const pageKeys = ["home", "services", "why", "compare", "jobs", "quote", "legal"] as const;
+export const pageKeys = ["home", "services", "about", "method", "why", "compare", "jobs", "quote", "legal"] as const;
 export type PageKey = (typeof pageKeys)[number];
 
 export const langMeta: Record<Lang, { label: string; html: string; og: string }> = {
@@ -17,6 +17,8 @@ export const routes: Record<Lang, Record<PageKey, string>> = {
   fr: {
     home: "/",
     services: "/nos-services-solutions/",
+    about: "/qui-sommes-nous/",
+    method: "/notre-methode/",
     why: "/pourquoi-nous/",
     compare: "/bestcall-vs-centre-dappel-traditionnel/",
     jobs: "/recrutement/",
@@ -26,6 +28,8 @@ export const routes: Record<Lang, Record<PageKey, string>> = {
   pt: {
     home: "/pt/inicio/",
     services: "/pt/os-nossos-servicos-e-solucoes/",
+    about: "/pt/quem-somos/",
+    method: "/pt/o-nosso-metodo/",
     why: "/pt/porque-nos/",
     compare: "/pt/bestcall-vs-call-center-tradicional/",
     jobs: "/pt/recrutamento/",
@@ -35,6 +39,8 @@ export const routes: Record<Lang, Record<PageKey, string>> = {
   en: {
     home: "/en/home/",
     services: "/en/services-solutions/",
+    about: "/en/about-us/",
+    method: "/en/our-method/",
     why: "/en/why-us/",
     compare: "/en/bestcall-vs-traditional-call-centre/",
     jobs: "/en/careers/",
@@ -44,6 +50,8 @@ export const routes: Record<Lang, Record<PageKey, string>> = {
   es: {
     home: "/es/inicio-es/",
     services: "/es/servicios-soluciones/",
+    about: "/es/quienes-somos/",
+    method: "/es/nuestro-metodo/",
     why: "/es/por-que-nosotros/",
     compare: "/es/bestcall-vs-call-center-tradicional/",
     jobs: "/es/empleo/",
@@ -53,6 +61,8 @@ export const routes: Record<Lang, Record<PageKey, string>> = {
   de: {
     home: "/de/startseite/",
     services: "/de/leistungen-loesungen/",
+    about: "/de/ueber-uns/",
+    method: "/de/unsere-methode/",
     why: "/de/warum-wir/",
     compare: "/de/bestcall-vs-klassisches-callcenter/",
     jobs: "/de/karriere/",
@@ -63,5 +73,5 @@ export const routes: Record<Lang, Record<PageKey, string>> = {
 
 /** Remplace {services}, {quote}… par les URLs de la langue. */
 export function linkify(html: string, lang: Lang): string {
-  return html.replace(/\{(home|services|why|compare|jobs|quote|legal)\}/g, (_, k: PageKey) => routes[lang][k]);
+  return html.replace(/\{(home|services|about|method|why|compare|jobs|quote|legal)\}/g, (_, k: PageKey) => routes[lang][k]);
 }

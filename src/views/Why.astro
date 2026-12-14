@@ -6,12 +6,12 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const w = content[lang].pages.why;
 const r = routes[lang];
-const icons = ["people", "globe", "bolt", "shield", "heart"];
+const icons = ["people", "headset", "growth", "handshake", "spark", "clock"];
 ---
 <section class="page-hero" style="--bg:url(/images/equipe-bestcall.jpg)">
   <div class="container">
     <h1>{w.h1}</h1>
-    <p class="lead">{w.sub}</p>
+    <p class="lead lead-quote">{w.sub}</p>
     <a class="btn btn-gold" href="#atouts">{w.btn}</a>
   </div>
   <Wave bars={22} class="page-hero-wave" />
@@ -19,8 +19,8 @@ const icons = ["people", "globe", "bolt", "shield", "heart"];
 
 <section class="section" id="atouts">
   <div class="container">
-    <ul class="card-row">
-      {w.cards.map((c, i) => <li><span class="ico"><Icon name={icons[i]} /></span><h3>{c.title}</h3><p>{c.text}</p></li>)}
+    <ul class="card-row card-row-3">
+      {w.cards.map((c, i) => <li class="lift"><span class="ico"><Icon name={icons[i]} /></span><h3>{c.title}</h3><p>{c.text}</p></li>)}
     </ul>
   </div>
 </section>
