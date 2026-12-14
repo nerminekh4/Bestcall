@@ -374,7 +374,7 @@ const en: Content = {
           text: [
             "This website, available at bestcall.pt (the “Site”), is published by BestCall Unipessoal, located at Rua 1º de Maio, nº 101 – 1º C, 2845-125 Amora – Seixal – Setúbal, Portugal.",
             "Portuguese registration number (NIPC): PT517355817",
-            "Hosting: GANDI SAS, a simplified joint-stock company with a share capital of €630,000, whose registered office is at 63-65 boulevard Masséna, 75013 Paris, France, registered with the Paris Trade and Companies Register under number 423 093 459.",
+            "Hosting: Netlify, Inc., 101 2nd Street, San Francisco, CA 94105, United States — www.netlify.com. Domain name registered with GANDI SAS, 63-65 boulevard Masséna, 75013 Paris, France.",
             "Phone: (+33)6 20 17 54 31<br>Email: <a href=\"mailto:contacto@bestcall.pt\">contacto@bestcall.pt</a>",
           ],
         },

@@ -1,0 +1,16 @@
+# Redirections depuis l'ancien site WordPress (301 = définitive, conserve le référencement)
+/pt                      /pt/inicio/              301
+/pt/                     /pt/inicio/              301
+/en                      /en/home/                301
+/en/                     /en/home/                301
+/es                      /es/inicio-es/           301
+/es/                     /es/inicio-es/           301
+/de                      /de/startseite/          301
+/de/                     /de/startseite/          301
+/accueil/                /                        301
+/contact/                /demander-un-devis/      301
+/devis/                  /demander-un-devis/      301
+/feed/*                  /                        301
+/wp-admin/*              /                        301
+/wp-login.php            /                        301
+/blog/*                  /bestcall-vs-centre-dappel-traditionnel/  301

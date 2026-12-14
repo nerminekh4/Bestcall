@@ -43,7 +43,7 @@ npm run build    # génère le site dans dist/
 1. Netlify → Add new site → Import from GitHub → choisir ce repo (réglages lus dans `netlify.toml`).
 2. Activer la détection des formulaires (Forms) et ajouter une notification e-mail vers contacto@bestcall.pt.
 3. Brancher le domaine bestcall.pt.
-4. Mettre à jour l'hébergeur dans les mentions légales (actuellement GANDI).
+4. Mentions légales : hébergeur Netlify (déjà à jour).
 
 ## Photo de Marta
 
@@ -55,4 +55,4 @@ elle remplace automatiquement le monogramme « MA » sur l'accueil et la page Qu
 - Photo de Marta (`public/images/marta.jpg`) et vraies photos de l'équipe, avec leur accord (les images actuelles sont provisoires)
 - Validation des textes par Marta, en les lisant à voix haute
 - Accord de Wengo pour les chiffres publiés (2 conseillers il y a trois ans, 3 langues aujourd'hui)
-- Mentions légales : nouvel hébergeur après la mise en ligne
+

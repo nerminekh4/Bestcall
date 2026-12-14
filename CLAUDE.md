@@ -10,4 +10,4 @@ Objectif : site moderne, dynamique et authentique ; tout ce qui est affiché doi
 - Design : bleu nuit #1B2C54, or #D4A017, crème #FAF7F1 ; Manrope (titres), Inter (texte), Caveat (accent). Signature : onde sonore + bande des langues.
 - Pousser chaque modification sur `main` du repo nerminekh4/Bestcall.
 
-Points ouverts : photos HD/authentiques, hébergeur des mentions légales à mettre à jour, liens vers les articles de blog du comparatif (non repris).
+Points ouverts : photos HD/authentiques. Hébergement : Netlify ; domaine chez Gandi (DNS : A @ → 75.2.60.5, CNAME www → site Netlify ; ne jamais toucher aux MX).

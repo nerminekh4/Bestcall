@@ -374,7 +374,7 @@ const pt: Content = {
           text: [
             "O presente site, acessível no endereço bestcall.pt (o «Site»), é editado pela BestCall Unipessoal, com sede na Rua 1º de Maio, nº 101 – 1º C, 2845-125 Amora – Seixal – Setúbal, Portugal.",
             "NIPC: PT517355817",
-            "Alojamento do site: GANDI SAS, sociedade por ações simplificada com capital de 630 000 €, com sede em 63-65 boulevard Masséna, 75013 Paris, França, registada no RCS de Paris sob o número 423 093 459.",
+            "Alojamento do site: Netlify, Inc., 101 2nd Street, San Francisco, CA 94105, Estados Unidos — www.netlify.com. Nome de domínio registado na GANDI SAS, 63-65 boulevard Masséna, 75013 Paris, França.",
             "Telefone: (+33)6 20 17 54 31<br>E-mail: <a href=\"mailto:contacto@bestcall.pt\">contacto@bestcall.pt</a>",
           ],
         },
