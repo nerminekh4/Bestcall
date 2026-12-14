@@ -18,7 +18,9 @@ const social = [
     <div class="footer-meta">
       <p>{t.footer.rights}</p>
       <p>{t.footer.company} · <a href="mailto:contacto@bestcall.pt">contacto@bestcall.pt</a></p>
-      <p><a href={r.legal}>{t.footer.legal}</a></p>
+      <p class="footer-links">
+        {(["services", "about", "method", "why", "jobs", "legal"] as const).map((k) => <a href={r[k]}>{k === "legal" ? t.footer.legal : t.nav[k]}</a>)}
+      </p>
     </div>
     <ul class="social">
       {social.map((s) => <li><a href={s.href} aria-label={s.label} target={s.name === "mail" ? undefined : "_blank"} rel="noopener"><Icon name={s.name} /></a></li>)}

@@ -26,7 +26,7 @@ const q = content[lang].pages.quote;
       <div class="recruit">
         <h2 class="h3">{q.recruitTitle}</h2>
         <p>{q.recruitText}</p>
-        <p>{q.recruitSub}</p>
+        {q.recruitSub && <p>{q.recruitSub}</p>}
         <a class="btn btn-ghost" href={routes[lang].jobs}>{q.recruitBtn}</a>
       </div>
     </aside>

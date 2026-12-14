@@ -1,0 +1,13 @@
+---
+// Logos des clients (fichiers SVG fournis par les clients).
+interface Props { class?: string }
+const { class: cls } = Astro.props;
+const logos = [
+  { src: "/logos/client-wengo.svg", alt: "Wengo", w: 160, h: 50 },
+  { src: "/logos/client-pausado.svg", alt: "Pausado", w: 102, h: 60 },
+  { src: "/logos/client-clotere.svg", alt: "Clotere", w: 171, h: 36 },
+];
+---
+<ul class:list={["logos", cls]}>
+  {logos.map((l) => <li><img src={l.src} alt={l.alt} width={l.w} height={l.h} loading="lazy" /></li>)}
+</ul>

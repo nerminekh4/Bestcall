@@ -2,6 +2,7 @@
 import { content, routes, linkify, type Lang } from "../i18n";
 import Icon from "../components/Icon.astro";
 import Wave from "../components/Wave.astro";
+import LogoWall from "../components/LogoWall.astro";
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const w = content[lang].pages.why;
@@ -41,17 +42,13 @@ const icons = ["people", "headset", "growth", "handshake", "spark", "clock"];
 <section class="section">
   <div class="container narrow center">
     <h2>{w.testiTitle}</h2>
-    <p>{w.testiSub}</p>
+    {w.testiSub && <p>{w.testiSub}</p>}
     <figure class="testimonial-card">
       <span class="quote-mark" aria-hidden="true">“</span>
       <blockquote>{w.testimonial.map((p) => <p>{p}</p>)}</blockquote>
       <figcaption>{w.author}</figcaption>
     </figure>
-    <ul class="logos logos-center">
-      <li><img src="/logos/client-pausado.png" alt="Pausado" width="153" height="90" loading="lazy" /></li>
-      <li><img src="/logos/client-wengo.png" alt="Wengo" width="200" height="63" loading="lazy" /></li>
-      <li><img src="/logos/client-clotere.svg" alt="Clotere" width="160" height="50" loading="lazy" /></li>
-    </ul>
+    <LogoWall class="logos-center" />
     <p><a class="btn btn-navy" href={r.quote}>{w.finalBtn} <Icon name="arrow" size={18} /></a></p>
   </div>
 </section>

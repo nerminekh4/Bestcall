@@ -20,7 +20,7 @@ const r = routes[lang];
 
 <section class="section">
   <div class="container split split-top">
-    <Founder name={a.signature} role={a.signatureRole} alt={a.photoAlt} class="sticky" />
+    <Founder name={a.signature} role={a.signatureRole} alt={a.photoAlt} class="sticky founder-sm" />
     <div>
       <h2>{a.storyTitle}</h2>
       {a.story.map((p) => <p class="lead">{p}</p>)}
@@ -35,7 +35,7 @@ const r = routes[lang];
   <div class="container">
     <div class="section-head">
       <h2>{a.wordsTitle}</h2>
-      <p class="lead">{a.wordsLead}</p>
+      {a.wordsLead && <p class="lead">{a.wordsLead}</p>}
     </div>
     <ul class="words">
       {a.words.map((w) => (
@@ -50,17 +50,14 @@ const r = routes[lang];
     <div>
       <h2>{a.teamTitle}</h2>
       {a.team.map((p) => <p class="lead">{p}</p>)}
-      <aside class="story-box">
-        <h3>{a.teamStoryTitle}</h3>
-        <p>{a.teamStory}</p>
-      </aside>
+      {a.teamStory && <aside class="story-box"><h3>{a.teamStoryTitle}</h3><p>{a.teamStory}</p></aside>}
     </div>
     <div>
       <div class="refuse-card">
         <h2 class="h3">{a.refuseTitle}</h2>
         <ul class="checks checks-no">{a.refuse.map((x) => <li><Icon name="close" size={18} />{x}</li>)}</ul>
       </div>
-      <p class="script quote-script">« {a.teamQuote} »</p>
+      <p class="script quote-script">{a.teamQuote}</p>
       <p><a class="btn btn-navy" href={r.quote}>{a.ctaBtn} <Icon name="arrow" size={18} /></a></p>
     </div>
   </div>
