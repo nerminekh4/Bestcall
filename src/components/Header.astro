@@ -7,8 +7,8 @@ const { lang, page } = Astro.props;
 const t = content[lang].nav;
 const r = routes[lang];
 // Menu de la maquette : Accueil, Services & solutions, Qui sommes-nous, Recrutement
-const items: PageKey[] = ["home", "services", "about", "jobs"];
-const more: PageKey[] = ["method", "why", "compare"];
+const items: PageKey[] = ["home", "services", "about", "compare", "jobs"];
+const more: PageKey[] = ["method", "why"];
 ---
 <a class="skip" href="#contenu">{t.skip}</a>
 <header class="m-nav">
