@@ -47,8 +47,10 @@ const pt: Content = {
       pill: "Call center francófono · Portugal",
       heroA: "A sua voz,",
       heroB: "levada pela BestCall.",
-      intro: "Conselheiros dedicados à sua empresa. Os seus clientes não sentem a diferença.",
-      ctaQuote: "Pedir um orçamento",
+      script: "Conselheiros dedicados, em 7 idiomas",
+      intro: "Aprendem a sua marca e ficam no seu projeto. Os seus clientes não sentem a diferença.",
+      languagesTitle: "Os nossos conselheiros falam a sua língua",
+      ctaQuote: "Orçamento gratuito",
       ctaWho: "Conhecer a BestCall",
       stats: [
         { value: "7", label: "idiomas" },

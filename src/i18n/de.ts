@@ -47,8 +47,10 @@ const de: Content = {
       pill: "Französischsprachiges Callcenter · Portugal",
       heroA: "Ihre Stimme,",
       heroB: "getragen von BestCall.",
-      intro: "Feste Berater für Ihr Unternehmen. Ihre Kunden merken keinen Unterschied.",
-      ctaQuote: "Angebot anfordern",
+      script: "Feste Berater, in 7 Sprachen",
+      intro: "Sie lernen Ihre Marke und bleiben in Ihrem Projekt. Ihre Kunden merken keinen Unterschied.",
+      languagesTitle: "Unsere Berater sprechen Ihre Sprache",
+      ctaQuote: "Kostenloses Angebot",
       ctaWho: "BestCall entdecken",
       stats: [
         { value: "7", label: "Sprachen" },

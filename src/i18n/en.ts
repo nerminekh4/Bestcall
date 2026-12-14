@@ -47,8 +47,10 @@ const en: Content = {
       pill: "French-speaking call centre · Portugal",
       heroA: "Your voice,",
       heroB: "carried by BestCall.",
-      intro: "Advisors dedicated to your company. Your customers won't feel the difference.",
-      ctaQuote: "Request a quote",
+      script: "Dedicated advisors, in 7 languages",
+      intro: "They learn your brand and stay on your project. Your customers won't feel the difference.",
+      languagesTitle: "Our advisors speak your language",
+      ctaQuote: "Free quote",
       ctaWho: "Discover BestCall",
       stats: [
         { value: "7", label: "languages" },

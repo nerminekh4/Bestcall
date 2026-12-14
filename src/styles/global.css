@@ -560,3 +560,67 @@ details > summary::-webkit-details-marker { display: none; }
   .stats-inline > div { padding-right: 16px; }
   .stats-inline > div + div { padding-left: 16px; }
 }
+
+/* ——— Version claire (retours du 14 décembre) ——— */
+/* Accroche : réglages de la maquette (titre sur 2 lignes, phrase manuscrite dorée) */
+.hero-home { background: linear-gradient(180deg, #f3efe6 0%, var(--cream) 100%); }
+.hero-home h1.display { font-size: clamp(2.3rem, 4.4vw, 3.4rem); line-height: 1.06; letter-spacing: -0.02em; margin: 0.6em 0 0.18em; }
+.hero-script { font-size: clamp(1.5rem, 2.4vw, 1.7rem); color: #7d5c0b; margin: 0 0 0.7em; }
+.hero-copy .lead { font-size: 1.12rem; max-width: 40ch; color: var(--muted); }
+.halo-b { width: 300px; height: 300px; left: 38%; bottom: -140px; top: auto; right: auto; background: rgba(27, 44, 84, 0.08); animation-duration: 18s; }
+.hero-wave { display: none; }
+
+/* Bande des langues : claire et en tête de page */
+.lang-band { background: #fbf3df; color: var(--navy); border-block: 1px solid #f0e2bb; padding: 18px 0 22px; }
+.lang-band-title { color: #7d5c0b; font-size: 0.95rem; margin-bottom: 10px; }
+.marquee li { font-size: 1.15rem; }
+
+/* Logos clients en couleur */
+.logos img, .logos img:hover { filter: none; opacity: 1; mix-blend-mode: normal; }
+
+/* Sections « marine » passées en clair */
+.section-navy { background: var(--paper); color: var(--ink); }
+.section-navy a:not(.btn) { color: var(--ink); }
+.section-navy .lead { color: var(--muted); }
+.section-navy .eyebrow { color: var(--gold-ink); }
+.section-navy .ico { background: var(--cream); color: var(--navy); }
+.big-stats li { background: var(--white); border-color: var(--line); }
+.big-stats strong { color: var(--gold-ink); }
+.big-stats p, .section-navy .big-stats p { color: var(--muted); }
+.big-quote cite { color: var(--gold-ink); }
+
+/* Wengo : cartes claires */
+.growth-col { background: var(--white); border-color: var(--line); }
+.growth-now { background: #fbf3df; border-color: var(--gold); }
+.growth-label { color: var(--gold-ink); }
+.growth li { color: var(--navy); }
+.growth-arrow { color: var(--gold-ink); }
+.testimonial-card { box-shadow: var(--shadow); }
+
+/* En-têtes des pages intérieures : fond clair, photo à droite */
+.page-hero { color: var(--ink); background: linear-gradient(180deg, #f3efe6 0%, var(--cream) 100%); padding: clamp(56px, 8vw, 100px) 0; }
+.page-hero::after {
+  content: ""; position: absolute; top: 28px; right: max(var(--gutter), calc((100% - var(--container)) / 2)); bottom: 28px; width: min(38%, 440px);
+  background: var(--bg) center / cover no-repeat; border-radius: var(--radius-lg) var(--radius-lg) var(--radius-lg) 96px; box-shadow: var(--shadow);
+}
+.page-hero .container { position: relative; z-index: 1; }
+.page-hero h1, .page-hero .lead { max-width: min(56%, 30ch); }
+.page-hero .lead { color: var(--muted); max-width: min(56%, 46ch); }
+.page-hero .eyebrow-light { color: var(--gold-ink); }
+.page-hero-wave { display: none; }
+.script-light { color: #7d5c0b; }
+
+/* Comparatif : en-tête clair */
+.compare-hero { background: linear-gradient(180deg, #f3efe6 0%, var(--cream) 100%); color: var(--ink); }
+.compare-hero .eyebrow-light, .summary .eyebrow-light { color: var(--gold-ink); }
+.summary { background: var(--white); border: 1px solid var(--line); }
+.summary p:last-child { color: var(--muted); }
+.compare-wave { color: rgba(212, 160, 23, 0.4); }
+
+@media (max-width: 860px) {
+  .page-hero::after { display: none; }
+  .page-hero h1, .page-hero .lead { max-width: none; }
+}
+.page-hero h1 { font-size: clamp(2rem, 4vw, 3rem); }
+.page-hero h1.h1-quote { max-width: min(56%, 20ch) !important; }
+@media (max-width: 860px) { .page-hero h1.h1-quote { max-width: none !important; } }

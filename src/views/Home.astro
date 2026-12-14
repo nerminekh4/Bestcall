@@ -16,10 +16,12 @@ const pillarIcons = ["people", "headset", "growth"];
 ---
 <section class="hero-home">
   <div class="halo halo-a" aria-hidden="true"></div>
+  <div class="halo halo-b" aria-hidden="true"></div>
   <div class="container hero-grid">
     <div class="hero-copy">
       <p class="pill"><span class="dot"></span>{h.pill}</p>
       <h1 class="display"><span class="sr-only">{h.h1Seo} </span>{h.heroA}<br />{h.heroB}</h1>
+      <p class="script hero-script">{h.script}</p>
       <p class="lead">{h.intro}</p>
       <div class="actions">
         <a class="btn btn-navy" href={r.quote}>{h.ctaQuote} <Icon name="arrow" size={18} /></a>
@@ -31,8 +33,18 @@ const pillarIcons = ["people", "headset", "growth"];
     </div>
     <figure class="hero-visual">
       <img src="/images/equipe-bestcall.jpg" alt="" width="816" height="1069" fetchpriority="high" />
-      <Wave bars={14} class="hero-wave" />
     </figure>
+  </div>
+</section>
+
+<section class="lang-band" aria-label={h.languagesTitle}>
+  <p class="lang-band-title">{h.languagesTitle}</p>
+  <div class="marquee">
+    <ul>
+      {[0, 1].map((n) => flags.map((f, i) => (
+        <li aria-hidden={n === 1 ? "true" : undefined}><Flag code={f} /><span>{t.languages[i]}</span></li>
+      )))}
+    </ul>
   </div>
 </section>
 
@@ -67,7 +79,7 @@ const pillarIcons = ["people", "headset", "growth"];
   </div>
 </section>
 
-<section class="section section-navy">
+<section class="section">
   <div class="container">
     <div class="section-head">
       <p class="eyebrow">{h.proofEyebrow}</p>
@@ -84,7 +96,7 @@ const pillarIcons = ["people", "headset", "growth"];
         <ul>{h.proofAfter.map((x) => <li>{x}</li>)}</ul>
       </div>
     </div>
-    <figure class="testimonial-card testimonial-dark testimonial-wide">
+    <figure class="testimonial-card testimonial-wide">
       <span class="quote-mark" aria-hidden="true">“</span>
       <blockquote><p>{h.testimonial}</p></blockquote>
       <figcaption>{h.testimonialAuthor}</figcaption>
@@ -92,7 +104,7 @@ const pillarIcons = ["people", "headset", "growth"];
   </div>
 </section>
 
-<section class="section">
+<section class="section section-paper">
   <div class="container">
     <h2 class="center">{h.startTitle}</h2>
     <ol class="start-steps">
@@ -101,14 +113,6 @@ const pillarIcons = ["people", "headset", "growth"];
   </div>
 </section>
 
-<section class="lang-band" aria-label={t.languages.join(", ")}>
-  <div class="marquee">
-    <ul>
-      {[0, 1].map((n) => flags.map((f, i) => (
-        <li aria-hidden={n === 1 ? "true" : undefined}><Flag code={f} /><span>{t.languages[i]}</span></li>
-      )))}
-    </ul>
-  </div>
-</section>
+
 
 <CtaBand lang={lang} />

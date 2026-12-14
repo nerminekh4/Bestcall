@@ -49,8 +49,10 @@ const fr = {
       pill: "Centre d'appel francophone · Portugal",
       heroA: "Votre voix,",
       heroB: "portée par BestCall.",
-      intro: "Des conseillers dédiés à votre entreprise. Vos clients ne sentent pas la différence.",
-      ctaQuote: "Demander un devis",
+      script: "Des conseillers dédiés, dans 7 langues",
+      intro: "Ils apprennent votre marque et restent sur votre projet. Vos clients ne sentent pas la différence.",
+      languagesTitle: "Nos conseillers parlent votre langue",
+      ctaQuote: "Devis gratuit",
       ctaWho: "Découvrir BestCall",
       stats: [
         { value: "7", label: "langues" },
