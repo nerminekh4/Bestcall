@@ -261,7 +261,7 @@ const en: Content = {
         ["Minimum volume", "A full team", "From one advisor"],
         ["Flexibility", "Slow: every increase means recruiting", "Quick to scale up or down"],
         ["Commitment", "Contracts, leases, equipment", "30-day trial, no commitment"],
-        ["Data", "Your responsibility", "EU-based provider, GDPR-compliant"],
+        ["Data", "Your responsibility", "EU-based company, subject to the GDPR"],
       ],
       chooseTitle: "Which model suits you?",
       tradTitle: "An in-house team, if…",
@@ -280,7 +280,7 @@ const en: Content = {
       both: "The two models can also work together: your team keeps sensitive cases, while BestCall handles peaks in activity and other languages.",
       faqTitle: "Frequently asked questions",
       faq: [
-        { q: "Is outsourcing GDPR-compliant?", a: "Yes. BestCall is a Portuguese company, established in the European Union and subject to the GDPR. A data processing agreement governs how data is handled." },
+        { q: "Is outsourcing GDPR-compliant?", a: "BestCall is a Portuguese company, established in the European Union and subject to the GDPR." },
         { q: "How long does it take to start?", a: "A team is up and running in 2 to 4 weeks, including recruitment and training." },
         { q: "Can we start small?", a: "Yes, from a single advisor, with a 30-day trial and no commitment." },
         { q: "Which languages do you work in?", a: "French, Portuguese, English, Spanish, Italian, German and Turkish." },

@@ -1,6 +1,7 @@
 ---
 import { content, routes, type Lang } from "../i18n";
 import Icon from "./Icon.astro";
+import { resourcesHref } from "../i18n/resources";
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = content[lang];
@@ -24,7 +25,7 @@ const social = [
     </div>
     <div class="m-footer-right">
       <p>{t.footer.rights.replace(" • ", " · ")}</p>
-      <p class="m-footer-links">{links.map((k) => <a href={r[k]}>{k === "legal" ? t.footer.legal : t.nav[k]}</a>)}</p>
+      <p class="m-footer-links">{links.map((k) => <a href={k === "compare" ? resourcesHref(lang) : r[k]}>{k === "legal" ? t.footer.legal : t.nav[k]}</a>)}</p>
       <ul class="m-social">
         {social.map((x) => <li><a href={x.href} aria-label={x.label} target={x.name === "mail" ? undefined : "_blank"} rel="noopener"><Icon name={x.name} size={20} /></a></li>)}
       </ul>

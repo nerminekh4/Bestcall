@@ -11,10 +11,31 @@ import "../styles/maquette.css";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import { langs, langMeta, routes, type Lang, type PageKey } from "../i18n";
-interface Props { lang: Lang; page: PageKey; title: string; description: string; ogImage?: string }
-const { lang, page, title, description, ogImage = "/images/og-bestcall.jpg" } = Astro.props;
+// page : une des 9 pages traduites (hreflang vers les 5 langues).
+// path : page hors traduction (articles du blog, /ressources/), sans hreflang.
+interface Props { lang: Lang; page?: PageKey; path?: string; title: string; description: string; ogImage?: string; ogType?: string; jsonld?: object[] }
+const { lang, page, path, title, description, ogImage = "/images/og-bestcall.jpg", ogType = "website", jsonld = [] } = Astro.props;
 const site = Astro.site!;
-const canonical = new URL(routes[lang][page], site).href;
+const canonical = new URL(page ? routes[lang][page] : path!, site).href;
+// Données structurées présentes sur toutes les pages : l'entreprise.
+const organization = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": new URL("/#organization", site).href,
+  name: "BestCall",
+  legalName: "BestCall Unipessoal, Lda.",
+  url: new URL("/", site).href,
+  logo: new URL("/icon-512.png", site).href,
+  email: "contacto@bestcall.pt",
+  address: { "@type": "PostalAddress", addressLocality: "Amora", addressRegion: "Seixal", addressCountry: "PT" },
+  founder: { "@type": "Person", name: "Marta Alves" },
+  sameAs: [
+    "https://www.linkedin.com/company/bestcall-portugal/",
+    "https://www.facebook.com/BestcallPortugal/",
+    "https://www.instagram.com/bestcallpt/",
+  ],
+};
+const schemas = [organization, ...jsonld];
 ---
 <!doctype html>
 <html lang={langMeta[lang].html}>
@@ -24,9 +45,9 @@ const canonical = new URL(routes[lang][page], site).href;
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    {langs.map((l) => <link rel="alternate" hreflang={langMeta[l].html} href={new URL(routes[l][page], site).href} />)}
-    <link rel="alternate" hreflang="x-default" href={new URL(routes.fr[page], site).href} />
-    <meta property="og:type" content="website" />
+    {page && langs.map((l) => <link rel="alternate" hreflang={langMeta[l].html} href={new URL(routes[l][page], site).href} />)}
+    {page && <link rel="alternate" hreflang="x-default" href={new URL(routes.fr[page], site).href} />}
+    <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content="BestCall" />
     <meta property="og:locale" content={langMeta[lang].og} />
     <meta property="og:title" content={title} />
@@ -37,9 +58,10 @@ const canonical = new URL(routes[lang][page], site).href;
     <meta name="theme-color" content="#1B2C54" />
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    {schemas.map((x) => <script type="application/ld+json" set:html={JSON.stringify(x).replace(/</g, "\\u003c")} />)}
   </head>
   <body>
-    <Header lang={lang} page={page} />
+    <Header lang={lang} page={page} path={path} />
     <main id="contenu"><slot /></main>
     <Footer lang={lang} />
     <script>

@@ -261,7 +261,7 @@ const de: Content = {
         ["Mindestvolumen", "Ein komplettes Team", "Ab einem Berater"],
         ["Flexibilität", "Langsam: Jede Erhöhung erfordert Einstellungen", "Schnelle Anpassung nach oben und unten"],
         ["Bindung", "Verträge, Mieten, Ausstattung", "30 Tage Testphase ohne Verpflichtung"],
-        ["Daten", "In Ihrer Verantwortung", "Anbieter in der EU, DSGVO-konform"],
+        ["Daten", "In Ihrer Verantwortung", "Unternehmen mit Sitz in der EU, unterliegt der DSGVO"],
       ],
       chooseTitle: "Welches Modell passt zu Ihnen?",
       tradTitle: "Ein internes Team, wenn…",
@@ -280,7 +280,7 @@ const de: Content = {
       both: "Beide Modelle lassen sich auch kombinieren: Ihr Team behält sensible Fälle, BestCall übernimmt Spitzen und weitere Sprachen.",
       faqTitle: "Häufige Fragen",
       faq: [
-        { q: "Ist Outsourcing DSGVO-konform?", a: "Ja. BestCall ist ein portugiesisches Unternehmen mit Sitz in der Europäischen Union und unterliegt der DSGVO. Ein Auftragsverarbeitungsvertrag regelt den Umgang mit den Daten." },
+        { q: "Ist Outsourcing DSGVO-konform?", a: "BestCall ist ein portugiesisches Unternehmen mit Sitz in der Europäischen Union und unterliegt der DSGVO." },
         { q: "Wie lange dauert der Start?", a: "Ein Team ist in 2 bis 4 Wochen einsatzbereit, Rekrutierung und Schulung inklusive." },
         { q: "Können wir klein anfangen?", a: "Ja, ab einem Berater, mit einer 30-tägigen Testphase ohne Verpflichtung." },
         { q: "In welchen Sprachen arbeiten Sie?", a: "Französisch, Portugiesisch, Englisch, Spanisch, Italienisch, Deutsch und Türkisch." },

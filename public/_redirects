@@ -13,4 +13,17 @@
 /feed/*                  /                        301
 /wp-admin/*              /                        301
 /wp-login.php            /                        301
-/blog/*                  /bestcall-vs-centre-dappel-traditionnel/  301
+# Blog : les articles existent à /blog/<slug>/ (servis en priorité) ; le reste va vers /ressources/
+/blog/                                  /ressources/                    301
+/blog/cahier-des-charges-centre-appel/  /ressources/                    301
+/blog/*                                 /ressources/                    301
+/author/marta-alves/                    /qui-sommes-nous/               301
+# Anciennes adresses EN/ES/DE/PT de WordPress
+/es/nuestros-servicios-y-soluciones/    /es/servicios-soluciones/       301
+/de/unsere-dienstleistungen-loesungen/  /de/leistungen-loesungen/       301
+/en/our-services-solutions/             /en/services-solutions/         301
+/en/recruitment/                        /en/careers/                    301
+/de/rekrutierung/                       /de/karriere/                   301
+/es/reclutamiento/                      /es/empleo/                     301
+/es/solicitar-un-presupuesto/           /es/solicitar-presupuesto/      301
+/pt/informacoes-legais/                 /pt/aviso-legal/                301

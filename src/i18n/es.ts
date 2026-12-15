@@ -261,7 +261,7 @@ const es: Content = {
         ["Volumen mínimo", "Un equipo completo", "Desde un asesor"],
         ["Flexibilidad", "Lenta: cada aumento exige contratar", "Ajuste rápido, al alza o a la baja"],
         ["Compromiso", "Contratos, alquileres, equipos", "Prueba de 30 días sin compromiso"],
-        ["Datos", "Bajo su responsabilidad", "Proveedor en la UE, conforme al RGPD"],
+        ["Datos", "Bajo su responsabilidad", "Empresa establecida en la UE, sujeta al RGPD"],
       ],
       chooseTitle: "¿Qué modelo le conviene?",
       tradTitle: "El equipo interno, si…",
@@ -280,7 +280,7 @@ const es: Content = {
       both: "Ambos modelos también pueden complementarse: su equipo conserva los casos sensibles y BestCall asume los picos de actividad y los demás idiomas.",
       faqTitle: "Preguntas frecuentes",
       faq: [
-        { q: "¿La externalización cumple el RGPD?", a: "Sí. BestCall es una empresa portuguesa, establecida en la Unión Europea y sujeta al RGPD. Un contrato de encargo de tratamiento regula el uso de los datos." },
+        { q: "¿La externalización cumple el RGPD?", a: "BestCall es una empresa portuguesa, establecida en la Unión Europea y sujeta al RGPD." },
         { q: "¿Cuánto tiempo se tarda en empezar?", a: "Un equipo está operativo en 2 a 4 semanas, incluidas la selección y la formación." },
         { q: "¿Se puede empezar con poco?", a: "Sí, desde un solo asesor, con una prueba de 30 días sin compromiso." },
         { q: "¿En qué idiomas trabajan?", a: "Francés, portugués, inglés, español, italiano, alemán y turco." },
