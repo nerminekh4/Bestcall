@@ -652,3 +652,14 @@ details > summary::-webkit-details-marker { display: none; }
 @media (max-width: 560px) { .author-box { flex-direction: column; } }
 .article-body p > a[href="/demander-un-devis/"]:only-child { display: inline-block; background: var(--navy); color: var(--white); padding: 12px 24px; border-radius: 999px; font-weight: 600; text-decoration: none; }
 .article-body p > a[href="/demander-un-devis/"]:only-child:hover { background: var(--navy-soft); }
+
+/* Lisibilité des articles */
+.section.section-after-hero { padding-top: clamp(32px, 5vw, 56px); }
+.page-hero:has(+ .section-after-hero) { padding-bottom: clamp(40px, 6vw, 64px); }
+.article-body { font-size: 1.0625rem; line-height: 1.75; }
+.article-body p, .article-body li { color: #2e3a57; }
+.article-body h2 { font-size: clamp(1.5rem, 2.6vw, 1.9rem); line-height: 1.25; margin-top: 2.2em; }
+.article-body blockquote { margin: 1.8em 0; padding: 18px 22px; background: var(--white); border: 1px solid var(--line); border-left: 4px solid var(--gold); border-radius: var(--radius-sm); }
+.article-body blockquote p { margin: 0; color: var(--ink); }
+.article-body blockquote p + p { margin-top: 0.6em; }
+.article-body > blockquote:first-child { margin-top: 0; background: var(--paper); }
