@@ -98,6 +98,8 @@ const en: Content = {
       h1: "Services & solutions",
       sub: "A team trained in your way of working, speaking to your customers as you would.",
       btn: "Request a quote",
+      globeNote: "From here, we speak to all of Europe, in its own language.",
+      globeAlt: "Animated globe: from Portugal, BestCall speaks French, English, Spanish, Italian, German, Turkish and Portuguese.",
       servicesTitle: "Our services",
       items: [
         { title: "Customer service", text: "Inbound calls and e-mails. A personal welcome that reflects your brand." },

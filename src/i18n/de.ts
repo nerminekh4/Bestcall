@@ -98,6 +98,8 @@ const de: Content = {
       h1: "Leistungen & Lösungen",
       sub: "Ein Team, geschult auf Ihre Arbeitsweise, das mit Ihren Kunden spricht, wie Sie es tun würden.",
       btn: "Angebot anfordern",
+      globeNote: "Von hier aus sprechen wir mit ganz Europa, in seiner Sprache.",
+      globeAlt: "Animierter Globus: Von Portugal aus spricht BestCall Französisch, Englisch, Spanisch, Italienisch, Deutsch, Türkisch und Portugiesisch.",
       servicesTitle: "Unsere Leistungen",
       items: [
         { title: "Kundenservice", text: "Eingehende Anrufe und E-Mails. Persönliche Betreuung im Stil Ihrer Marke." },

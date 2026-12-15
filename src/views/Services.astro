@@ -2,28 +2,29 @@
 import { content, routes, linkify, type Lang } from "../i18n";
 import Icon from "../components/Icon.astro";
 import Faq from "../components/Faq.astro";
-import Wave from "../components/Wave.astro";
-import Flag from "../components/Flag.astro";
+import Globe from "../components/Globe.astro";
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = content[lang];
 const s = t.pages.services;
 const r = routes[lang];
 const icons = ["headset", "target", "handshake", "heart"];
-const flags = ["fr", "pt", "en", "es", "it", "de", "tr"];
 ---
-<section class="page-hero" style="--bg:url(/images/conseiller.jpg)">
-  <div class="container">
-    <h1>{s.h1}</h1>
-    <p class="lead">{s.sub}</p>
-    <a class="btn btn-gold" href={r.quote}>{s.btn}</a>
+<section class="svc-hero">
+  <div class="container svc-hero-grid">
+    <div class="svc-hero-text">
+      <h1>{s.h1}</h1>
+      <p class="lead">{s.sub}</p>
+      <p class="svc-hero-note">{s.globeNote}</p>
+      <a class="m-btn m-btn-gold" href={r.quote}>{s.btn}</a>
+    </div>
+    <Globe languages={t.languages} alt={s.globeAlt} />
   </div>
-  <Wave bars={22} class="page-hero-wave" />
 </section>
 
 <section class="section">
   <div class="container split split-top">
-    <figure class="photo photo-tall sticky"><img src="/images/conseillere-sourire.jpg" alt="Conseillère BestCall souriante" width="900" height="1268" loading="lazy" /></figure>
+    <figure class="photo photo-tall sticky svc-photo"><img src="/images/conseillere-sourire.jpg" alt="Conseillère BestCall souriante" width="900" height="1268" loading="lazy" /></figure>
     <div>
       <h2>{s.servicesTitle}</h2>
       <ol class="service-list">
@@ -32,9 +33,6 @@ const flags = ["fr", "pt", "en", "es", "it", "de", "tr"];
         ))}
       </ol>
       <p class="note mt">{s.refuse}</p>
-      <ul class="flag-list" aria-label={t.pages.home.languagesTitle}>
-        {flags.map((f, i) => <li><Flag code={f} />{t.languages[i]}</li>)}
-      </ul>
     </div>
   </div>
 </section>
