@@ -27,7 +27,6 @@ const logos = [
   <div class="m-halo m-halo-navy" aria-hidden="true"></div>
   <div class="m-wrap m-hero-grid">
     <div class="m-fade-up">
-      <p class="m-pill"><span class="m-dot"><span></span></span>{h.pill}</p>
       <h1 class="m-h1"><span class="sr-only">{h.h1Seo} </span>{h.heroA}<br />{h.heroB}</h1>
       <p class="m-script">{h.script}</p>
       <p class="m-lead">{h.intro}</p>
@@ -51,7 +50,7 @@ const logos = [
   <div class="m-langs-track">
     {[0, 1].map((n) => flags.map((f, i) => (
       <>
-        <span class="m-lang" aria-hidden={n === 1 ? "true" : undefined}><span class="m-flag"><Flag code={f} /></span><span>{langNames[i].toUpperCase()}</span></span>
+        <span class="m-lang" aria-hidden={n === 1 ? "true" : undefined}><span class="m-flag"><Flag code={f} /></span><span>{langNames[i]}</span></span>
         <span class="m-sep" aria-hidden="true"></span>
       </>
     )))}
