@@ -45,7 +45,7 @@ const jsonld = [
 <Base lang="fr" path={path} title={d.title} description={d.description} ogType="article" jsonld={jsonld}>
   <section class="page-hero page-hero-plain">
     <div class="container narrow-hero">
-      <nav class="crumbs" aria-label="Fil d'Ariane"><a href="/">Accueil</a> › <a href={RESOURCES_FR}>Ressources</a></nav>
+      <nav class="crumbs" aria-label="Fil d'Ariane"><a href="/">Accueil</a> / <a href={RESOURCES_FR}>Ressources</a></nav>
       <h1>{d.h1}</h1>
       <p class="article-meta">Par <a href="/qui-sommes-nous/">Marta Alves</a>, fondatrice de BestCall · Mis à jour le <time datetime={iso(d.dateModified)}>{fmt(d.dateModified)}</time></p>
     </div>
@@ -59,7 +59,7 @@ const jsonld = [
         <div>
           <p class="author-name">Marta Alves, fondatrice de BestCall</p>
           <p>Près de 25 ans d'expérience en centre d'appel, au Portugal et en France. BestCall est un centre d'appel francophone au Portugal, opéré depuis Amora (Seixal), au sein de l'Union européenne.</p>
-          <p><a href="/qui-sommes-nous/">En savoir plus sur Marta et BestCall →</a></p>
+          <p><a href="/qui-sommes-nous/">En savoir plus sur Marta et BestCall</a></p>
         </div>
       </aside>
     </article>

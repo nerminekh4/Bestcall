@@ -38,7 +38,7 @@ const r = routes[lang];
     </div>
     <ul class="words">
       {a.words.map((w) => (
-        <li class="lift"><p class="word-swap"><s>{w.no}</s><Icon name="arrow" size={20} /><strong>{w.yes}</strong></p><p>{w.why}</p></li>
+        <li class="lift"><p class="word-swap"><s>{w.no}</s><span class="swap-sep" aria-hidden="true"></span><strong>{w.yes}</strong></p><p>{w.why}</p></li>
       ))}
     </ul>
   </div>
@@ -57,7 +57,7 @@ const r = routes[lang];
         <ul class="checks checks-no">{a.refuse.map((x) => <li><Icon name="close" size={18} />{x}</li>)}</ul>
       </div>
       <p class="script quote-script">{a.teamQuote}</p>
-      <p><a class="btn btn-navy" href={r.quote}>{a.ctaBtn} <Icon name="arrow" size={18} /></a></p>
+      <p><a class="btn btn-navy" href={r.quote}>{a.ctaBtn}</a></p>
     </div>
   </div>
 </section>

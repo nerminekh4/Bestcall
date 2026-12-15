@@ -48,12 +48,12 @@ const r = routes[lang];
       <h2 class="graam-title"><img src="/logos/logo-graam.png" alt="Graam" width="143" height="35" /></h2>
       <h3>{m.toolsTitle}</h3>
       {m.tools.map((p) => <p set:html={p} />)}
-      <p><a class="text-link" href="https://www.graam.com/home" target="_blank" rel="noopener">{m.graamLink} <Icon name="arrow" size={16} /></a></p>
+      <p><a class="text-link" href="https://www.graam.com/home" target="_blank" rel="noopener">{m.graamLink}</a></p>
       <figure class="photo photo-soft"><img src="/images/graam-interface.jpg" alt={m.graamAlt} width="933" height="910" loading="lazy" /></figure>
     </div>
   </div>
   <div class="container center mt-lg">
-    <a class="btn btn-navy" href={r.quote}>{m.ctaBtn} <Icon name="arrow" size={18} /></a>
+    <a class="btn btn-navy" href={r.quote}>{m.ctaBtn}</a>
   </div>
 </section>
 
