@@ -24,7 +24,14 @@ const { lang, page } = Astro.props as { lang: Lang; page: PageKey };
 const meta = content[lang].pages[page];
 const views = { home: Home, services: Services, about: About, method: Method, why: Why, compare: Compare, jobs: Jobs, quote: Quote, legal: Legal };
 const View = views[page];
+// Page comparative : FAQPage reprenant exactement les questions affichées.
+const faq = page === "compare" ? content[lang].pages.compare.faq : [];
+const jsonld = faq.length ? [{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+}] : [];
 ---
-<Base lang={lang} page={page} title={meta.title} description={meta.description} ogImage={page === "compare" ? "/images/og-comparatif.jpg" : undefined}>
+<Base lang={lang} page={page} title={meta.title} description={meta.description} ogImage={page === "compare" ? "/images/og-comparatif.jpg" : undefined} jsonld={jsonld}>
   <View lang={lang} />
 </Base>

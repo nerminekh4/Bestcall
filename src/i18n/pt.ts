@@ -261,7 +261,7 @@ const pt: Content = {
         ["Volume mínimo", "Uma equipa completa", "A partir de um conselheiro"],
         ["Flexibilidade", "Lenta: cada aumento exige um recrutamento", "Ajuste rápido, para cima ou para baixo"],
         ["Compromisso", "Contratos, arrendamentos, equipamento", "Teste de 30 dias sem compromisso"],
-        ["Dados", "Sob a sua responsabilidade", "Prestador na UE, em conformidade com o RGPD"],
+        ["Dados", "Sob a sua responsabilidade", "Empresa estabelecida na UE, sujeita ao RGPD"],
       ],
       chooseTitle: "Que modelo é o seu?",
       tradTitle: "A equipa interna, se…",
@@ -280,7 +280,7 @@ const pt: Content = {
       both: "Os dois modelos também se podem complementar: a sua equipa fica com os processos sensíveis e a BestCall assume os picos de atividade e os outros idiomas.",
       faqTitle: "Perguntas frequentes",
       faq: [
-        { q: "A externalização cumpre o RGPD?", a: "Sim. A BestCall é uma empresa portuguesa, estabelecida na União Europeia e sujeita ao RGPD. Um contrato de subcontratação enquadra o tratamento dos dados." },
+        { q: "A externalização cumpre o RGPD?", a: "A BestCall é uma empresa portuguesa, estabelecida na União Europeia e sujeita ao RGPD." },
         { q: "Quanto tempo demora o arranque?", a: "Uma equipa fica operacional em 2 a 4 semanas, incluindo recrutamento e formação." },
         { q: "Podemos começar com pouco?", a: "Sim, a partir de um conselheiro, com um teste de 30 dias sem compromisso." },
         { q: "Em que idiomas trabalham?", a: "Francês, português, inglês, espanhol, italiano, alemão e turco." },

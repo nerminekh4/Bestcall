@@ -2,13 +2,17 @@
 import { content, routes, langs, langMeta, type Lang, type PageKey } from "../i18n";
 import Flag from "./Flag.astro";
 import Icon from "./Icon.astro";
-interface Props { lang: Lang; page: PageKey }
-const { lang, page } = Astro.props;
+import { resourcesHref, RESOURCES_FR } from "../i18n/resources";
+interface Props { lang: Lang; page?: PageKey; path?: string }
+const { lang, page, path } = Astro.props;
 const t = content[lang].nav;
 const r = routes[lang];
 // Menu de la maquette : Accueil, Services & solutions, Qui sommes-nous, Recrutement
 const items: PageKey[] = ["home", "services", "about", "compare", "jobs"];
 const more: PageKey[] = ["method", "why"];
+// « compare » = lien Ressources (page /ressources/ en français). Les articles du blog et /ressources/ l'activent aussi.
+const href = (k: PageKey) => (k === "compare" ? resourcesHref(lang) : r[k]);
+const isCurrent = (k: PageKey) => k === page || (k === "compare" && !!path && (path === RESOURCES_FR || path.startsWith("/blog/")));
 ---
 <a class="skip" href="#contenu">{t.skip}</a>
 <header class="m-nav">
@@ -18,14 +22,14 @@ const more: PageKey[] = ["method", "why"];
       <img src="/brand/logo-wordmark.png" alt="BestCall — Votre voix, notre force" width="177" height="44" />
     </a>
     <nav class="m-menu" aria-label="Navigation principale">
-      {items.map((k) => <a href={r[k]} aria-current={k === page ? "page" : undefined}>{t[k]}</a>)}
+      {items.map((k) => <a href={href(k)} aria-current={isCurrent(k) ? "page" : undefined}>{t[k]}</a>)}
     </nav>
     <div class="m-nav-actions">
       <details class="lang-switch">
         <summary aria-label={t.language}><Flag code={lang} /><span>{lang.toUpperCase()}</span><Icon name="chevron" size={16} /></summary>
         <ul>
           {langs.map((l) => (
-            <li><a href={routes[l][page]} hreflang={langMeta[l].html} lang={langMeta[l].html} aria-current={l === lang ? "true" : undefined}><Flag code={l} />{langMeta[l].label}</a></li>
+            <li><a href={routes[l][page ?? "home"]} hreflang={langMeta[l].html} lang={langMeta[l].html} aria-current={l === lang ? "true" : undefined}><Flag code={l} />{langMeta[l].label}</a></li>
           ))}
         </ul>
       </details>
@@ -34,7 +38,7 @@ const more: PageKey[] = ["method", "why"];
         <summary aria-label={t.menu}><span class="open"><Icon name="menu" /></span><span class="shut"><Icon name="close" /></span></summary>
         <div class="mobile-panel">
           <ul>
-            {[...items, ...more].map((k) => <li><a href={r[k]} aria-current={k === page ? "page" : undefined}>{t[k]}</a></li>)}
+            {[...items, ...more].map((k) => <li><a href={href(k)} aria-current={isCurrent(k) ? "page" : undefined}>{t[k]}</a></li>)}
           </ul>
           <a class="m-btn m-btn-navy" href={r.quote}>{t.quote}</a>
         </div>

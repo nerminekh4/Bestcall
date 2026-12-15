@@ -1,0 +1,52 @@
+---
+// Page Ressources (FR) : comparatif + articles du blog.
+import { getCollection } from "astro:content";
+import Base from "../layouts/Base.astro";
+import CtaBand from "../components/CtaBand.astro";
+import { routes } from "../i18n";
+import { RESOURCES_FR } from "../i18n/resources";
+
+const posts = (await getCollection("blog")).sort((a, b) => a.data.order - b.data.order);
+const items = [
+  { href: routes.fr.compare, title: "Centre d'appel interne ou externalisé : que choisir ?", text: "Coûts, délais, langues : l'essentiel pour choisir le bon modèle." },
+  ...posts.map((p) => ({ href: `/blog/${p.id}/`, title: p.data.h1, text: p.data.card })),
+];
+const site = Astro.site!;
+const jsonld = [
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: "Ressources BestCall",
+    url: new URL(RESOURCES_FR, site).href,
+    inLanguage: "fr",
+    hasPart: items.map((x) => ({ "@type": "WebPage", name: x.title, url: new URL(x.href, site).href })),
+  },
+];
+---
+<Base lang="fr" path={RESOURCES_FR} title="Ressources : externaliser son centre d'appel | BestCall" description="Guides pratiques pour externaliser votre centre d'appel : comparatif interne ou externalisé, coûts réels, Portugal, critères de choix." jsonld={jsonld}>
+  <section class="page-hero page-hero-plain">
+    <div class="container narrow-hero">
+      <p class="eyebrow">Ressources</p>
+      <h1>Bien externaliser son centre d'appel</h1>
+      <p class="lead">Des guides concrets pour comparer les modèles, estimer un budget et choisir le bon partenaire. Écrits par Marta Alves, fondatrice de BestCall, à partir de près de 25 ans d'expérience en centre d'appel.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <ul class="resource-grid">
+        {items.map((x) => (
+          <li>
+            <a href={x.href}>
+              <h2>{x.title}</h2>
+              <p>{x.text}</p>
+              <span class="resource-more">Lire le guide →</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <CtaBand lang="fr" />
+</Base>

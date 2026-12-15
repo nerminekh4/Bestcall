@@ -263,7 +263,7 @@ const fr = {
         ["Volume minimum", "Une équipe complète", "Dès un conseiller"],
         ["Flexibilité", "Lente : chaque hausse implique un recrutement", "Ajustement rapide, à la hausse comme à la baisse"],
         ["Engagement", "Contrats, baux, matériel", "Essai de 30 jours sans engagement"],
-        ["Données", "Sous votre responsabilité", "Prestataire basé dans l'UE, conforme au RGPD"],
+        ["Données", "Sous votre responsabilité", "Entreprise établie dans l'UE, soumise au RGPD"],
       ],
       chooseTitle: "Quel modèle vous correspond ?",
       tradTitle: "L'équipe interne, si…",
@@ -282,7 +282,7 @@ const fr = {
       both: "Les deux modèles peuvent aussi se compléter : votre équipe garde les dossiers sensibles, BestCall prend en charge les pics d'activité et les autres langues.",
       faqTitle: "Questions fréquentes",
       faq: [
-        { q: "L'externalisation est-elle conforme au RGPD ?", a: "Oui. BestCall est une entreprise portugaise, donc établie dans l'Union européenne et soumise au RGPD. Un contrat de sous-traitance encadre le traitement des données." },
+        { q: "L'externalisation est-elle conforme au RGPD ?", a: "BestCall est une entreprise portugaise, donc établie dans l'Union européenne et soumise au RGPD." },
         { q: "Combien de temps faut-il pour démarrer ?", a: "Une équipe est opérationnelle en 2 à 4 semaines, recrutement et formation compris." },
         { q: "Peut-on commencer petit ?", a: "Oui, dès un conseiller, avec un essai de 30 jours sans engagement." },
         { q: "Dans quelles langues travaillez-vous ?", a: "Français, portugais, anglais, espagnol, italien, allemand et turc." },
