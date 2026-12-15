@@ -8,9 +8,9 @@ datePublished: 2026-09-05
 dateModified: 2026-12-15
 ---
 
-**En bref**
-
-Le Portugal est une destination nearshore établie pour la relation client francophone. Des grands groupes de BPO comme Foundever, Armatis, Teleperformance ou Concentrix y opèrent des sites, aux côtés d’acteurs de plus petite taille. Ce qui rend le pays pertinent : l’appartenance à l’Union européenne, un accès à des conseillers francophones natifs, et une proximité horaire et culturelle avec la France.
+> **En bref**
+>
+> Le Portugal est une destination nearshore établie pour la relation client francophone. Des grands groupes de BPO comme Foundever, Armatis, Teleperformance ou Concentrix y opèrent des sites, aux côtés d’acteurs de plus petite taille. Ce qui rend le pays pertinent : l’appartenance à l’Union européenne, un accès à des conseillers francophones natifs, et une proximité horaire et culturelle avec la France.
 
 
 Face au Maghreb, l’option francophone nearshore la plus courante, le Portugal se distingue surtout sur la localisation des données et le niveau de qualité. Cette page explique pourquoi le Portugal fonctionne pour un centre d’appel francophone, ce que « francophone » recouvre concrètement en matière de recrutement, et où se situe un acteur de taille PME face aux géants.
@@ -22,7 +22,7 @@ Face au Maghreb, l’option francophone nearshore la plus courante, le Portugal 
 - **Proximité horaire et culturelle.** Une heure de décalage avec la France, des codes culturels proches, une habitude ancienne du service francophone.
 - **Dans l’Union européenne, sans être offshore.** Un prestataire établi au Portugal, à proximité de la France.
 
-**À retenir :** externaliser un centre d’appel francophone au Portugal permet de rester dans l’Union européenne, avec une heure de décalage avec la France.
+> **À retenir :** externaliser un centre d’appel francophone au Portugal permet de rester dans l’Union européenne, avec une heure de décalage avec la France.
 
 ## Francophone au Portugal : natifs, bilingues ou télétravail ?
 
@@ -36,7 +36,7 @@ Le bon choix dépend de l’activité : un support technique sensible ou une rel
 
 BestCall recrute des conseillers multilingues natifs, en télétravail, sur un poste fourni et sécurisé par BestCall.
 
-**À retenir :** un centre d’appel francophone au Portugal peut s’appuyer sur des conseillers natifs installés localement, des conseillers portugais bilingues, ou des conseillers natifs recrutés en télétravail ; le bon choix dépend du niveau d’exigence linguistique de l’activité.
+> **À retenir :** un centre d’appel francophone au Portugal peut s’appuyer sur des conseillers natifs installés localement, des conseillers portugais bilingues, ou des conseillers natifs recrutés en télétravail ; le bon choix dépend du niveau d’exigence linguistique de l’activité.
 
 ## Portugal, Maghreb, France : le comparatif
 
@@ -50,7 +50,7 @@ Le Portugal se compare le plus souvent au Maghreb, la destination francophone ne
 | Proximité culturelle | élevée | variable | maximale |
 | Point de vigilance | bassin francophone plus restreint qu’au Maghreb | transfert de données hors UE à encadrer | coût |
 
-**À retenir :** un agent offshore francophone hors UE revient à environ 15 à 25 € de l’heure tout compris, mais ce choix impose d’encadrer tout transfert de données hors UE ; le Portugal combine un coût de main-d’œuvre inférieur à celui de la France et la proximité de l’Union européenne.
+> **À retenir :** un agent offshore francophone hors UE revient à environ 15 à 25 € de l’heure tout compris, mais ce choix impose d’encadrer tout transfert de données hors UE ; le Portugal combine un coût de main-d’œuvre inférieur à celui de la France et la proximité de l’Union européenne.
 
 ## Qui propose des centres d’appel francophones au Portugal
 
@@ -62,7 +62,7 @@ Les **acteurs de taille moyenne et les spécialistes** s’adressent davantage a
 
 Le Portugal figure régulièrement parmi les destinations nearshore les plus citées par les annuaires spécialisés. L’annuaire [Call Of Success](https://www.callofsuccess.com/zone/pays/portugal) recense les centres d’appel du pays et sert de référence sur le sujet.
 
-**À retenir :** au Portugal, les centres d’appel francophones vont des grands groupes internationaux (Foundever, Armatis, Teleperformance, Concentrix) aux spécialistes de taille PME comme Yourvoice ou BestCall.
+> **À retenir :** au Portugal, les centres d’appel francophones vont des grands groupes internationaux (Foundever, Armatis, Teleperformance, Concentrix) aux spécialistes de taille PME comme Yourvoice ou BestCall.
 
 ## Combien coûte un centre d’appel francophone au Portugal
 
@@ -70,7 +70,7 @@ Le tarif se fixe sur devis. Chez BestCall, la facturation se fait à l’heure d
 
 Le détail des prix par modèle, du débordement d’appels à la couverture 24 heures sur 24, est dans notre [guide du coût d’un centre d’appel externalisé](/blog/cout-centre-appel-externalise/).
 
-**À retenir :** au Portugal, le tarif se fixe sur devis (chez BestCall, à l’heure de production ou à l’acte) ; dans les services administratifs et de soutien, dont relèvent notamment les centres d’appels, le coût de main-d’œuvre (coût employeur) y est inférieur à celui de la France (Eurostat, 2025).
+> **À retenir :** au Portugal, le tarif se fixe sur devis (chez BestCall, à l’heure de production ou à l’acte) ; dans les services administratifs et de soutien, dont relèvent notamment les centres d’appels, le coût de main-d’œuvre (coût employeur) y est inférieur à celui de la France (Eurostat, 2025).
 
 ## BestCall : un centre d’appel francophone nearshore au Portugal
 
