@@ -312,3 +312,10 @@ h2 { font-size: clamp(26px, 3vw, 31px); }
   .svc-hero-grid { grid-template-columns: 1fr 1fr; }
   .svc-hero h1 { white-space: nowrap; font-size: clamp(2.1rem, 3.3vw, 3rem); }
 }
+/* Photo des services : même hauteur que la colonne de texte (haut et bas alignés) */
+@media (min-width: 861px) {
+  .split:has(> .svc-photo) { align-items: stretch; }
+  .svc-photo { min-height: 420px; }
+  .svc-photo img { position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; object-position: 50% 30%; }
+  .svc-photo + div > :last-child { margin-bottom: 0; }
+}
