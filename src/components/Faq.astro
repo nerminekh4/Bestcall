@@ -7,7 +7,7 @@ import Icon from "./Icon.astro";
 <div class="faq">
   {items.map((it, i) => (
     <details open={openFirst && i === 0}>
-      <summary><span>{it.q}</span><Icon name="plus" size={20} class="faq-icon" /></summary>
+      <summary><span>{it.q}</span><Icon name="chevron" size={20} class="faq-icon" /></summary>
       <div class="faq-body">
         {(Array.isArray(it.a) ? it.a : [it.a]).map((p) => <p set:html={p} />)}
         {it.list && <ul class="tags">{it.list.map((l) => <li>{l}</li>)}</ul>}
