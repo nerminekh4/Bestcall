@@ -306,7 +306,5 @@ h2 { font-size: clamp(26px, 3vw, 31px); }
 
 /* Photo des services : cadre doré décalé, tons accordés au site */
 .svc-photo { position: relative; isolation: isolate; }
-.svc-photo::before { content: ""; position: absolute; inset: 22px -18px -18px 22px; border-radius: 24px 24px 24px 96px; background: #fbf3df; border: 1px solid #ecd9a6; z-index: -1; }
 .svc-photo img { position: relative; z-index: 1; }
-.svc-photo::before { z-index: 0; }
 .svc-photo + div > h2:first-child { margin-top: 0; }
