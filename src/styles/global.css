@@ -601,7 +601,7 @@ details > summary::-webkit-details-marker { display: none; }
 .page-hero { color: var(--ink); background: linear-gradient(180deg, #f3efe6 0%, var(--cream) 100%); padding: clamp(56px, 8vw, 100px) 0; }
 .page-hero::after {
   content: ""; position: absolute; top: 28px; right: max(var(--gutter), calc((100% - var(--container)) / 2)); bottom: 28px; width: min(38%, 440px);
-  background: var(--bg) center / cover no-repeat; border-radius: var(--radius-lg) var(--radius-lg) var(--radius-lg) 96px; box-shadow: var(--shadow);
+  background: var(--bg) center 30% / cover no-repeat; border-radius: var(--radius-lg) var(--radius-lg) var(--radius-lg) 96px; box-shadow: var(--shadow);
 }
 .page-hero .container { position: relative; z-index: 1; }
 .page-hero h1, .page-hero .lead { max-width: min(56%, 30ch); }
