@@ -308,3 +308,7 @@ h2 { font-size: clamp(26px, 3vw, 31px); }
 .svc-photo { position: relative; isolation: isolate; }
 .svc-photo img { position: relative; z-index: 1; }
 .svc-photo + div > h2:first-child { margin-top: 0; }
+@media (min-width: 861px) {
+  .svc-hero-grid { grid-template-columns: 1fr 1fr; }
+  .svc-hero h1 { white-space: nowrap; font-size: clamp(2.1rem, 3.3vw, 3rem); }
+}
