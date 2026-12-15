@@ -42,7 +42,7 @@ const origin = { lon: -9.14, lat: 38.72, hi: "Olá", lang: languages[1] };
       canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
       canvas.style.width = W + "px"; canvas.style.height = H + "px";
       // Globe volontairement grand : on voit l'Europe de près et la courbure de la Terre en haut.
-      K = Math.max(0.62, Math.min(1, W / 640)); R = W * 0.75; cx = W * 0.5; cy = H * 0.07 + R;
+      K = Math.max(0.62, Math.min(1, W / 640)); R = W * 0.8; cx = W * 0.5; cy = H * 0.07 + R;
     }
 
     // Projection orthographique
