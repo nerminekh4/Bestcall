@@ -267,3 +267,10 @@ h2 { font-size: clamp(26px, 3vw, 31px); }
 /* Badge « Équipe basée au Portugal » abaissé */
 .m-hero-photos .m-badge { bottom: -22px; }
 @media (max-width: 860px) { .m-hero-photos .m-badge { bottom: -18px; } }
+/* Logo Graam et réseaux sociaux */
+.m-graam { display: inline-block; margin-bottom: 16px; }
+.m-graam img { height: 35px; width: auto; }
+.m-social { list-style: none; margin: 14px 0 0; padding: 0; display: flex; justify-content: flex-end; gap: 10px; }
+.m-social a { width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, 0.25); color: #fff; display: flex; align-items: center; justify-content: center; transition: background 0.2s, color 0.2s, border-color 0.2s; }
+.m-social a:hover { background: #d4a017; border-color: #d4a017; color: #1b2c54; }
+@media (max-width: 860px) { .m-social { justify-content: flex-start; } }
