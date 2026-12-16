@@ -139,8 +139,8 @@ const pt: Content = {
         "A BestCall foi fundada por Marta Alves após quase 25 anos de experiência em call centers, em Portugal e em França. 16 conselheiros, uma equipa à escala humana.",
       eyebrow: "Quem somos",
       h1: "Uma empresa à escala humana, exigente com a qualidade",
-      sub: "A BestCall foi fundada por Marta Alves, com quase 25 anos de experiência em call centers.",
-      storyTitle: "O seu percurso",
+      sub: "Na origem da BestCall está a sua fundadora, Marta Alves, com quase 25 anos de experiência em call centers.",
+      storyTitle: "O percurso da Marta",
       story: [
         "Conselheira, supervisora, manager e depois responsável de serviço ao cliente: a Marta desempenhou todas as funções de um call center, em Portugal e em França. Criou a BestCall para propor outra abordagem: uma equipa à escala humana, em que cada conselheiro é formado e acompanhado de perto. A Wengo confiou nela desde o arranque e continua a ser cliente três anos depois.",
         "Ainda hoje, é ela que forma cada novo conselheiro e analisa os resultados.",

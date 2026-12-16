@@ -1,31 +1,33 @@
 ---
 import { content, routes, type Lang } from "../i18n";
 import Icon from "../components/Icon.astro";
-import Wave from "../components/Wave.astro";
 import CtaBand from "../components/CtaBand.astro";
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const a = content[lang].pages.about;
 const r = routes[lang];
 ---
-<section class="page-hero page-hero-plain">
-  <div class="container">
-    <p class="eyebrow eyebrow-light">{a.eyebrow}</p>
-    <h1 class="h1-quote">{a.h1}</h1>
-    <p class="lead">{a.sub}</p>
+<section class="page-hero page-hero-plain about-hero">
+  <div class="container about-hero-grid">
+    <div>
+      <p class="eyebrow eyebrow-light">{a.eyebrow}</p>
+      <h1 class="h1-quote">{a.h1}</h1>
+      <p class="lead">{a.sub}</p>
+    </div>
+    <figure class="m-about-marta about-hero-photo"><div class="m-photo"><img src="/images/marta.jpg" alt={`${a.signature}, ${a.signatureRole}`} width="400" height="400" /></div><figcaption><strong>{a.signature}</strong><span>{a.signatureRole}</span></figcaption></figure>
   </div>
-  <Wave bars={22} class="page-hero-wave" />
 </section>
 
-<section class="section">
-  <div class="container split split-top">
-    <figure class="m-about-photo m-about-marta sticky"><div class="m-photo m-photo-full"><img src="/images/marta.jpg" alt={`${a.signature}, ${a.signatureRole}`} width="400" height="400" loading="lazy" /></div><figcaption><strong>{a.signature}</strong><span>{a.signatureRole}</span></figcaption></figure>
-    <div>
-      <h2>{a.storyTitle}</h2>
-      {a.story.map((p) => <p class="lead">{p}</p>)}
-      <blockquote class="big-quote big-quote-light">{a.storyQuote}<cite>— {a.signature}</cite></blockquote>
-      <h2 class="h3 mt">{a.originsTitle}</h2>
-      {a.origins.map((p) => <p>{p}</p>)}
+<section class="section about-story">
+  <div class="container">
+    <h2>{a.storyTitle}</h2>
+    <div class="about-story-grid">
+      <div>{a.story.map((p) => <p class="lead">{p}</p>)}</div>
+      <div>
+        <blockquote class="big-quote big-quote-light">{a.storyQuote}<cite>— {a.signature}</cite></blockquote>
+        <h3 class="h3">{a.originsTitle}</h3>
+        {a.origins.map((p) => <p>{p}</p>)}
+      </div>
     </div>
   </div>
 </section>

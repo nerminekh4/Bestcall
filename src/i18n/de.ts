@@ -139,8 +139,8 @@ const de: Content = {
         "BestCall wurde von Marta Alves nach fast 25 Jahren Callcenter-Erfahrung in Portugal und Frankreich gegründet. 16 Berater, ein Team mit menschlichem Maß.",
       eyebrow: "Über uns",
       h1: "Ein Unternehmen mit menschlichem Maß und hohem Qualitätsanspruch",
-      sub: "BestCall wurde von Marta Alves gegründet, die fast 25 Jahre Callcenter-Erfahrung mitbringt.",
-      storyTitle: "Ihr Werdegang",
+      sub: "Hinter BestCall steht die Gründerin Marta Alves mit fast 25 Jahren Callcenter-Erfahrung.",
+      storyTitle: "Martas Werdegang",
       story: [
         "Beraterin, Supervisorin, Managerin und schließlich Leiterin eines Kundenservice: Marta kennt jede Rolle im Callcenter, in Portugal wie in Frankreich. Mit BestCall wollte sie einen anderen Weg gehen: ein Team mit menschlichem Maß, in dem jeder Berater geschult und eng begleitet wird. Wengo vertraute ihr von Anfang an und ist drei Jahre später noch immer Kunde.",
         "Bis heute schult sie jeden neuen Berater selbst und analysiert die Ergebnisse.",

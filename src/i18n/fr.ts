@@ -141,8 +141,8 @@ const fr = {
         "BestCall a été fondé par Marta Alves après près de 25 ans d'expérience en centre d'appel, au Portugal et en France. 16 conseillers, une équipe à taille humaine.",
       eyebrow: "Qui sommes-nous",
       h1: "Une entreprise à taille humaine, exigeante sur la qualité",
-      sub: "BestCall a été fondé par Marta Alves, forte de près de 25 ans d'expérience en centre d'appel.",
-      storyTitle: "Son parcours",
+      sub: "À l'origine de BestCall, il y a sa fondatrice, Marta Alves, et près de 25 ans de métier en centre d'appel.",
+      storyTitle: "Le parcours de Marta",
       story: [
         "Conseillère, superviseure, manager puis responsable de service client : Marta a exercé tous les métiers du centre d'appel, au Portugal comme en France. Elle a créé BestCall pour proposer une autre approche : une équipe à taille humaine, où chaque conseiller est formé et suivi de près. Wengo lui a fait confiance dès le lancement, et reste son client trois ans plus tard.",
         "Aujourd'hui encore, elle forme elle-même chaque nouveau conseiller et analyse les résultats.",

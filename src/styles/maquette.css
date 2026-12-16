@@ -335,3 +335,22 @@ h2 { font-size: clamp(26px, 3vw, 31px); }
   .svc-hero-grid { grid-template-columns: auto 1fr; gap: clamp(24px, 3vw, 48px); }
   .svc-hero .globe { width: 100%; aspect-ratio: 1.02 / 1; }
 }
+
+/* ——— Qui sommes-nous : titre + Marta côte à côte, sans vide ——— */
+.about-hero { padding: clamp(40px, 5vw, 64px) 0 clamp(36px, 4vw, 56px); }
+.about-hero-grid { display: grid; grid-template-columns: 1.4fr 0.6fr; gap: clamp(32px, 5vw, 72px); align-items: center; }
+.about-hero .lead { max-width: 46ch; margin-bottom: 0; }
+.about-hero-photo { max-width: 320px; justify-self: end; margin: 0; }
+.about-hero-photo .m-photo { position: relative; inset: auto; aspect-ratio: 1 / 1; height: auto; }
+.about-story { padding-top: clamp(40px, 5vw, 64px); }
+.about-story h2 { margin-top: 0; }
+.about-story-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: clamp(28px, 4vw, 64px); align-items: start; }
+.about-story-grid .lead:first-child { margin-top: 0; }
+.about-story-grid .big-quote { margin-top: 0; }
+@media (max-width: 860px) {
+  .about-hero-grid, .about-story-grid { grid-template-columns: 1fr; }
+  .about-hero-photo { justify-self: start; max-width: 260px; }
+}
+.page-hero.about-hero h1.h1-quote, .page-hero.about-hero .lead { max-width: 24ch !important; }
+.page-hero.about-hero .lead { max-width: 48ch !important; }
+@media (max-width: 860px) { .page-hero.about-hero h1.h1-quote { max-width: none !important; } }
