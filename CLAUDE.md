@@ -11,3 +11,5 @@ Objectif : site moderne, dynamique et authentique ; tout ce qui est affiché doi
 - Pousser chaque modification sur `main` du repo nerminekh4/Bestcall.
 
 Points ouverts : photos HD/authentiques. Hébergement : Netlify ; domaine chez Gandi (DNS : A @ → 75.2.60.5, CNAME www → site Netlify ; ne jamais toucher aux MX).
+
+Agents Jarvis (amélioration continue du site) : voir `.claude/jarvis/README.md`. Leurs règles communes (`.claude/jarvis/regles-communes.md`) s'appliquent à toute modification du site.
