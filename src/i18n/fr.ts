@@ -39,6 +39,8 @@ const fr = {
       "Vos données sont traitées afin de répondre à vos demandes d'information. Pour plus d'informations sur le traitement de vos données et l'exercice de vos droits, reportez-vous aux <a href=\"{legal}\">Conditions Générales d'Utilisation</a>.",
     sendQuote: "Envoyer votre demande",
     sendJob: "Envoyer votre candidature",
+    sentQuote: "Merci, votre demande est bien partie. Nous vous répondons sous 48 h.",
+    sentJob: "Merci, votre candidature est bien arrivée. Nous la lisons avec attention.",
   },
   pages: {
     home: {
@@ -378,7 +380,7 @@ const fr = {
           text: [
             "Le présent site, accessible à l’URL bestcall.pt (le « Site »), est édité par BestCall Unipessoal, domicilié à Rua 1º de Maio, nº 101 – 1º C, 2845-125 Amora – Seixal – Setúbal, Portugal.",
             "N° d’enregistrement au Portugal (NIPC) : PT517355817",
-            "Hébergement du site : Netlify, Inc., 101 2nd Street, San Francisco, CA 94105, États-Unis — www.netlify.com. Nom de domaine enregistré chez GANDI SAS, 63-65 boulevard Masséna, 75013 Paris, France.",
+            "Hébergement du site : Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, États-Unis — www.cloudflare.com. Nom de domaine enregistré chez GANDI SAS, 63-65 boulevard Masséna, 75013 Paris, France.",
             "Téléphone : (+33)6 20 17 54 31<br>E-mail : <a href=\"mailto:contacto@bestcall.pt\">contacto@bestcall.pt</a>",
           ],
         },

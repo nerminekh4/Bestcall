@@ -1,41 +1,88 @@
 ---
+// Formulaires envoyés par FormSubmit (formsubmit.co) vers contacto@bestcall.pt.
+// Après l'envoi, FormSubmit renvoie le visiteur sur la même page avec ?envoye=<kind>,
+// et le message de confirmation s'affiche au-dessus du formulaire.
+// La toute première demande déclenche un e-mail d'activation FormSubmit sur contacto@bestcall.pt :
+// il faut cliquer sur le lien une seule fois.
 import { content, linkify, type Lang } from "../i18n";
 interface Props { lang: Lang; kind: "devis" | "candidature" }
 const { lang, kind } = Astro.props;
 const f = content[lang].form;
+
+const TO = "contacto@bestcall.pt";
+// Copie des demandes de devis (adresses séparées par des virgules).
+const QUOTE_CC = "";
+
+const action = `https://formsubmit.co/${TO}`;
+const next = new URL(`${Astro.url.pathname}?envoye=${kind}#formulaire`, Astro.site).href;
+const subject = kind === "devis"
+  ? `Nouvelle demande de devis (${lang.toUpperCase()}) — bestcall.pt`
+  : `Nouvelle candidature (${lang.toUpperCase()}) — bestcall.pt`;
 ---
-{kind === "devis" ? (
-  <form class="form" name="devis" method="POST" data-netlify="true" netlify-honeypot="bot-field">
-    <input type="hidden" name="form-name" value="devis" />
-    <input type="hidden" name="langue" value={lang} />
-    <p class="hp"><label>Ne pas remplir <input name="bot-field" /></label></p>
-    <label>{f.name}<input name="nom" autocomplete="name" required /></label>
-    <label>{f.email}<input type="email" name="email" autocomplete="email" required /></label>
-    <div class="form-row">
-      <label>{f.phone} <span class="opt">{f.optional}</span><input type="tel" name="telephone" autocomplete="tel" /></label>
-      <label>{f.company} <span class="opt">{f.optional}</span><input name="societe" autocomplete="organization" /></label>
-    </div>
-    <label>{f.project}<textarea name="projet" rows="5" required></textarea></label>
-    <p class="consent" set:html={linkify(f.consent, lang)} />
-    <button class="btn btn-navy" type="submit">{f.sendQuote}</button>
-  </form>
-) : (
-  <form class="form" name="candidature" method="POST" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data">
-    <input type="hidden" name="form-name" value="candidature" />
-    <input type="hidden" name="langue" value={lang} />
-    <p class="hp"><label>Ne pas remplir <input name="bot-field" /></label></p>
-    <label>{f.name}<input name="nom" autocomplete="name" required /></label>
-    <div class="form-row">
+<div id="formulaire" class="form-anchor">
+  <p class="form-sent" data-sent={kind} role="status" hidden>{kind === "devis" ? f.sentQuote : f.sentJob}</p>
+  {kind === "devis" ? (
+    <form class="form" method="POST" action={action}>
+      <input type="hidden" name="_subject" value={subject} />
+      <input type="hidden" name="_next" value={next} />
+      <input type="hidden" name="_captcha" value="false" />
+      <input type="hidden" name="_template" value="table" />
+      {QUOTE_CC && <input type="hidden" name="_cc" value={QUOTE_CC} />}
+      <input type="hidden" name="langue" value={lang} />
+      <p class="hp"><label>Ne pas remplir <input name="_honey" tabindex="-1" autocomplete="off" /></label></p>
+      <label>{f.name}<input name="nom" autocomplete="name" required /></label>
       <label>{f.email}<input type="email" name="email" autocomplete="email" required /></label>
-      <label>{f.phone}<input type="tel" name="telephone" autocomplete="tel" required /></label>
-    </div>
-    <label>{f.job}<input name="poste" required /></label>
-    <div class="form-row">
-      <label class="file">{f.cv}<input type="file" name="cv" accept=".pdf,.doc,.docx,.odt" required /></label>
-      <label class="file">{f.cover} <span class="opt">{f.optional}</span><input type="file" name="lettre" accept=".pdf,.doc,.docx,.odt" /></label>
-    </div>
-    <label>{f.message}<textarea name="message" rows="4"></textarea></label>
-    <p class="consent" set:html={linkify(f.consent, lang)} />
-    <button class="btn btn-navy" type="submit">{f.sendJob}</button>
-  </form>
-)}
+      <div class="form-row">
+        <label>{f.phone} <span class="opt">{f.optional}</span><input type="tel" name="telephone" autocomplete="tel" /></label>
+        <label>{f.company} <span class="opt">{f.optional}</span><input name="societe" autocomplete="organization" /></label>
+      </div>
+      <label>{f.project}<textarea name="projet" rows="5" required></textarea></label>
+      <p class="consent" set:html={linkify(f.consent, lang)} />
+      <button class="btn btn-navy" type="submit">{f.sendQuote}</button>
+    </form>
+  ) : (
+    <form class="form" method="POST" action={action} enctype="multipart/form-data">
+      <input type="hidden" name="_subject" value={subject} />
+      <input type="hidden" name="_next" value={next} />
+      <input type="hidden" name="_captcha" value="false" />
+      <input type="hidden" name="_template" value="table" />
+      <input type="hidden" name="langue" value={lang} />
+      <p class="hp"><label>Ne pas remplir <input name="_honey" tabindex="-1" autocomplete="off" /></label></p>
+      <label>{f.name}<input name="nom" autocomplete="name" required /></label>
+      <div class="form-row">
+        <label>{f.email}<input type="email" name="email" autocomplete="email" required /></label>
+        <label>{f.phone}<input type="tel" name="telephone" autocomplete="tel" required /></label>
+      </div>
+      <label>{f.job}<input name="poste" required /></label>
+      <div class="form-row">
+        <label class="file">{f.cv}<input type="file" name="cv" accept=".pdf,.doc,.docx,.odt" required /></label>
+        <label class="file">{f.cover} <span class="opt">{f.optional}</span><input type="file" name="lettre" accept=".pdf,.doc,.docx,.odt" /></label>
+      </div>
+      <label>{f.message}<textarea name="message" rows="4"></textarea></label>
+      <p class="consent" set:html={linkify(f.consent, lang)} />
+      <button class="btn btn-navy" type="submit">{f.sendJob}</button>
+    </form>
+  )}
+</div>
+
+<script is:inline>
+  (function () {
+    var sent = new URLSearchParams(location.search).get("envoye");
+    if (!sent) return;
+    var msg = document.querySelector('.form-sent[data-sent="' + sent + '"]');
+    if (msg) msg.hidden = false;
+  })();
+</script>
+
+<style>
+  .form-anchor { scroll-margin-top: 110px; }
+  .form-sent {
+    margin: 0 0 1.25rem;
+    padding: 0.9rem 1.1rem;
+    border-radius: 14px;
+    background: #fbf3df;
+    border: 1px solid #e8b93a;
+    color: #1b2c54;
+    font-weight: 600;
+  }
+</style>
