@@ -41,6 +41,7 @@ const fr = {
     sendJob: "Envoyer votre candidature",
     sentQuote: "Merci, votre demande est bien partie. Nous vous répondons sous 48 h.",
     sentJob: "Merci, votre candidature est bien arrivée. Nous la lisons avec attention.",
+    sendError: "Désolé, l'envoi n'a pas fonctionné. Réessayez ou écrivez-nous à contacto@bestcall.pt.",
   },
   pages: {
     home: {

@@ -39,6 +39,7 @@ const en: Content = {
     sendJob: "Send your application",
     sentQuote: "Thank you, your request has been sent. We will reply within 48 hours.",
     sentJob: "Thank you, your application has been received. We will read it carefully.",
+    sendError: "Sorry, your message could not be sent. Please try again or email us at contacto@bestcall.pt.",
   },
   pages: {
     home: {

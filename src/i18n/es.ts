@@ -39,6 +39,7 @@ const es: Content = {
     sendJob: "Enviar su candidatura",
     sentQuote: "Gracias, su solicitud se ha enviado. Le respondemos en 48 h.",
     sentJob: "Gracias, hemos recibido su candidatura. La leeremos con atención.",
+    sendError: "Lo sentimos, el envío no ha funcionado. Inténtelo de nuevo o escríbanos a contacto@bestcall.pt.",
   },
   pages: {
     home: {

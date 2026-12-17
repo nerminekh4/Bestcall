@@ -39,6 +39,7 @@ const de: Content = {
     sendJob: "Bewerbung senden",
     sentQuote: "Vielen Dank, Ihre Anfrage wurde gesendet. Wir antworten innerhalb von 48 Stunden.",
     sentJob: "Vielen Dank, Ihre Bewerbung ist angekommen. Wir lesen sie aufmerksam.",
+    sendError: "Leider konnte Ihre Nachricht nicht gesendet werden. Bitte versuchen Sie es erneut oder schreiben Sie an contacto@bestcall.pt.",
   },
   pages: {
     home: {

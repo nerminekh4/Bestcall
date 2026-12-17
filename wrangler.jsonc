@@ -1,0 +1,16 @@
+// Configuration Cloudflare Workers du site BestCall.
+// Le site statique (npm run build → dist/) est servi tel quel ; seules les adresses /api/*
+// passent par worker/index.js (envoi des formulaires via Resend).
+{
+  "name": "bestcall",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*"]
+  },
+  "observability": { "enabled": true }
+}

@@ -1,35 +1,20 @@
 ---
-// Formulaires envoyés par FormSubmit (formsubmit.co) vers contacto@bestcall.pt.
-// Après l'envoi, FormSubmit renvoie le visiteur sur la même page avec ?envoye=<kind>,
-// et le message de confirmation s'affiche au-dessus du formulaire.
-// La toute première demande déclenche un e-mail d'activation FormSubmit sur contacto@bestcall.pt :
-// il faut cliquer sur le lien une seule fois.
+// Formulaires envoyés au site lui-même (worker/index.js), qui les transmet par e-mail via Resend :
+// devis → Marta ; candidature → contacto@bestcall.pt (CV en pièce jointe).
+// Après l'envoi, retour sur la même page avec ?envoye=<kind> (ou ?erreur=<kind>) et un message au-dessus du formulaire.
 import { content, linkify, type Lang } from "../i18n";
 interface Props { lang: Lang; kind: "devis" | "candidature" }
 const { lang, kind } = Astro.props;
 const f = content[lang].form;
-
-const TO = "contacto@bestcall.pt";
-// Copie des demandes de devis (adresses séparées par des virgules).
-const QUOTE_CC = "marta.alves@bestcall.pt";
-
-const action = `https://formsubmit.co/${TO}`;
-const next = new URL(`${Astro.url.pathname}?envoye=${kind}#formulaire`, Astro.site).href;
-const subject = kind === "devis"
-  ? `Nouvelle demande de devis (${lang.toUpperCase()}) — bestcall.pt`
-  : `Nouvelle candidature (${lang.toUpperCase()}) — bestcall.pt`;
+const action = `/api/${kind}`;
 ---
 <div id="formulaire" class="form-anchor">
-  <p class="form-sent" data-sent={kind} role="status" hidden>{kind === "devis" ? f.sentQuote : f.sentJob}</p>
+  <p class="form-msg form-sent" data-sent={kind} role="status" hidden>{kind === "devis" ? f.sentQuote : f.sentJob}</p>
+  <p class="form-msg form-error" data-error={kind} role="alert" hidden>{f.sendError}</p>
   {kind === "devis" ? (
     <form class="form" method="POST" action={action}>
-      <input type="hidden" name="_subject" value={subject} />
-      <input type="hidden" name="_next" value={next} />
-      <input type="hidden" name="_captcha" value="false" />
-      <input type="hidden" name="_template" value="table" />
-      {QUOTE_CC && <input type="hidden" name="_cc" value={QUOTE_CC} />}
       <input type="hidden" name="langue" value={lang} />
-      <p class="hp"><label>Ne pas remplir <input name="_honey" tabindex="-1" autocomplete="off" /></label></p>
+      <p class="hp"><label>Ne pas remplir <input name="website" tabindex="-1" autocomplete="off" /></label></p>
       <label>{f.name}<input name="nom" autocomplete="name" required /></label>
       <label>{f.email}<input type="email" name="email" autocomplete="email" required /></label>
       <div class="form-row">
@@ -42,12 +27,8 @@ const subject = kind === "devis"
     </form>
   ) : (
     <form class="form" method="POST" action={action} enctype="multipart/form-data">
-      <input type="hidden" name="_subject" value={subject} />
-      <input type="hidden" name="_next" value={next} />
-      <input type="hidden" name="_captcha" value="false" />
-      <input type="hidden" name="_template" value="table" />
       <input type="hidden" name="langue" value={lang} />
-      <p class="hp"><label>Ne pas remplir <input name="_honey" tabindex="-1" autocomplete="off" /></label></p>
+      <p class="hp"><label>Ne pas remplir <input name="website" tabindex="-1" autocomplete="off" /></label></p>
       <label>{f.name}<input name="nom" autocomplete="name" required /></label>
       <div class="form-row">
         <label>{f.email}<input type="email" name="email" autocomplete="email" required /></label>
@@ -67,22 +48,29 @@ const subject = kind === "devis"
 
 <script is:inline>
   (function () {
-    var sent = new URLSearchParams(location.search).get("envoye");
-    if (!sent) return;
-    var msg = document.querySelector('.form-sent[data-sent="' + sent + '"]');
-    if (msg) msg.hidden = false;
+    var p = new URLSearchParams(location.search);
+    var sent = p.get("envoye"), err = p.get("erreur");
+    var el = sent ? document.querySelector('.form-sent[data-sent="' + sent + '"]')
+      : err ? document.querySelector('.form-error[data-error="' + err + '"]') : null;
+    if (el) el.hidden = false;
+    document.querySelectorAll("form.form").forEach(function (form) {
+      form.addEventListener("submit", function () {
+        var b = form.querySelector('button[type="submit"]');
+        if (b) { b.disabled = true; b.style.opacity = "0.6"; }
+      });
+    });
   })();
 </script>
 
 <style>
   .form-anchor { scroll-margin-top: 110px; }
-  .form-sent {
+  .form-msg {
     margin: 0 0 1.25rem;
     padding: 0.9rem 1.1rem;
     border-radius: 14px;
-    background: #fbf3df;
-    border: 1px solid #e8b93a;
-    color: #1b2c54;
     font-weight: 600;
+    color: #1b2c54;
   }
+  .form-sent { background: #fbf3df; border: 1px solid #e8b93a; }
+  .form-error { background: #fdecea; border: 1px solid #e3a59d; }
 </style>
