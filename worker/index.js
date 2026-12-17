@@ -81,7 +81,7 @@ export default {
       if (!res.ok) throw new Error(`Resend ${res.status}: ${await res.text()}`);
       return redirect(back, `envoye=${kind}`);
     } catch (err) {
-      console.error("Formulaire", kind, err);
+      console.error(`Formulaire ${kind} : ${err && err.message ? err.message : String(err)}`);
       return redirect(back, `erreur=${kind}`);
     }
   },
