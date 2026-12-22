@@ -114,6 +114,8 @@ BestCall opère depuis le Portugal (Amora, Seixal), au sein de l’Union europé
 - **Démarrage dès un conseiller**, avec une équipe formée à votre marque et à vos procédures.
 - **Essai de 30 jours, sans engagement.**
 
+Côté commercial, nos conseillers prennent aussi en charge les relances de devis : nous détaillons la méthode dans notre guide pour [relancer un devis par téléphone](/blog/relancer-devis-telephone/).
+
 Parlez-nous de votre projet : devis gratuit, réponse sous 48 h.
 
 [Demander un devis](/demander-un-devis/)
