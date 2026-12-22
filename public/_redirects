@@ -16,7 +16,6 @@
 # Blog : les articles existent à /blog/<slug>/ (servis en priorité) ; le reste va vers /ressources/
 /blog/                                  /ressources/                    301
 /blog/cahier-des-charges-centre-appel/  /ressources/                    301
-/blog/*                                 /ressources/                    301
 /author/marta-alves/                    /qui-sommes-nous/               301
 # Anciennes adresses EN/ES/DE/PT de WordPress
 /es/nuestros-servicios-y-soluciones/    /es/servicios-soluciones/       301
