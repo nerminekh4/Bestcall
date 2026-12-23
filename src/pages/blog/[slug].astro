@@ -10,7 +10,9 @@ export async function getStaticPaths() {
   return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
 }
 const { post } = Astro.props;
-const { Content } = await render(post);
+const { Content, headings } = await render(post);
+// Sommaire : titres de niveau 2 de l'article.
+const toc = headings.filter((h) => h.depth === 2);
 const d = post.data;
 const site = Astro.site!;
 const path = `/blog/${post.id}/`;
@@ -47,23 +49,82 @@ const jsonld = [
     <div class="container narrow-hero">
       <nav class="crumbs" aria-label="Fil d'Ariane"><a href="/">Accueil</a> / <a href={RESOURCES_FR}>Ressources</a></nav>
       <h1>{d.h1}</h1>
-      <p class="article-meta">Par <a href="/qui-sommes-nous/">Marta Alves</a>, fondatrice de BestCall · Mis à jour le <time datetime={iso(d.dateModified)}>{fmt(d.dateModified)}</time></p>
+      <p class="article-meta"><img class="meta-avatar" src="/images/marta-avatar.jpg" alt="" width="44" height="44" /><span>Par <a href="/qui-sommes-nous/">Marta Alves</a>, fondatrice de BestCall · Mis à jour le <time datetime={iso(d.dateModified)}>{fmt(d.dateModified)}</time></span></p>
     </div>
   </section>
 
+  <div class="read-progress" aria-hidden="true"><span></span></div>
   <section class="section section-after-hero">
-    <article class="container narrow prose article-body">
-      <Content />
-      <aside class="author-box">
-        <img src="/images/marta.jpg" alt="Marta Alves, fondatrice de BestCall" width="96" height="96" loading="lazy" />
-        <div>
-          <p class="author-name">Marta Alves, fondatrice de BestCall</p>
-          <p>Près de 25 ans d'expérience en centre d'appel, au Portugal et en France. BestCall est un centre d'appel francophone au Portugal, opéré depuis Amora (Seixal), au sein de l'Union européenne.</p>
-          <p><a href="/qui-sommes-nous/">En savoir plus sur Marta et BestCall</a></p>
+    <div class="container article-layout">
+      <article class="prose article-body">
+        {toc.length > 2 && (
+          <details class="toc toc-inline">
+            <summary>Dans cet article</summary>
+            <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+          </details>
+        )}
+        <Content />
+        <aside class="author-box">
+          <img src="/images/marta-avatar.jpg" alt="Marta Alves, fondatrice de BestCall" width="96" height="96" loading="lazy" />
+          <div>
+            <p class="author-name">Marta Alves, fondatrice de BestCall</p>
+            <p>Près de 25 ans d'expérience en centre d'appel, au Portugal et en France. BestCall est un centre d'appel francophone au Portugal, opéré depuis Amora (Seixal), au sein de l'Union européenne.</p>
+            <p><a href="/qui-sommes-nous/">En savoir plus sur Marta et BestCall</a></p>
+          </div>
+        </aside>
+      </article>
+      <aside class="article-side" aria-label="Sommaire et devis">
+        <div class="side-sticky">
+          {toc.length > 2 && (
+            <nav class="side-toc" aria-label="Dans cet article">
+              <p class="side-label">Dans cet article</p>
+              <ol>{toc.map((h) => <li><a href={`#${h.slug}`} data-target={h.slug}>{h.text}</a></li>)}</ol>
+            </nav>
+          )}
+          <div class="side-cta">
+            <div class="side-cta-who"><img src="/images/marta-avatar.jpg" alt="Marta Alves, fondatrice de BestCall" width="52" height="52" loading="lazy" /><p><strong>Marta Alves</strong><br />Fondatrice de BestCall</p></div>
+            <p class="side-cta-title">Un projet de centre d'appel ?</p>
+            <p>Devis gratuit, réponse sous 48&nbsp;h. Essai de 30 jours, sans engagement.</p>
+            <a class="m-btn m-btn-gold" href="/demander-un-devis/">Demander un devis</a>
+          </div>
         </div>
       </aside>
-    </article>
+    </div>
   </section>
 
   <CtaBand lang="fr" />
+  <script is:inline>
+    // FAQ en accordéon : chaque question (h3) de la section FAQ devient un bloc dépliable.
+    (function () {
+      var body = document.querySelector(".article-body");
+      if (!body) return;
+      var h2 = Array.prototype.find.call(body.querySelectorAll("h2"), function (h) { return /Questions fréquentes|Vous vous demandez/i.test(h.textContent); });
+      if (!h2) return;
+      var wrap = document.createElement("div"); wrap.className = "faq";
+      var el = h2.nextElementSibling, current = null, first = true;
+      while (el && el.tagName !== "H2" && el.tagName !== "ASIDE") {
+        var next = el.nextElementSibling;
+        if (el.tagName === "H3") {
+          current = document.createElement("details");
+          if (first) { current.open = true; first = false; }
+          var s = document.createElement("summary"); s.appendChild(el);
+          var d = document.createElement("div"); d.className = "faq-body";
+          current.appendChild(s); current.appendChild(d); wrap.appendChild(current);
+        } else if (current) { current.lastChild.appendChild(el); }
+        el = next;
+      }
+      if (wrap.children.length) h2.after(wrap);
+    })();
+    (function () {
+      var bar = document.querySelector(".read-progress span"), art = document.querySelector(".article-body");
+      var links = Array.prototype.slice.call(document.querySelectorAll(".side-toc a"));
+      var heads = links.map(function (a) { return document.getElementById(a.dataset.target); }).filter(Boolean);
+      function onScroll() {
+        if (art && bar) { var r = art.getBoundingClientRect(); var p = Math.min(1, Math.max(0, -r.top / (r.height - window.innerHeight))); bar.style.width = (p * 100) + "%"; }
+        var current = null; heads.forEach(function (h) { if (h.getBoundingClientRect().top < 140) current = h.id; });
+        links.forEach(function (a) { a.classList.toggle("is-active", a.dataset.target === current); });
+      }
+      window.addEventListener("scroll", onScroll, { passive: true }); onScroll();
+    })();
+  </script>
 </Base>

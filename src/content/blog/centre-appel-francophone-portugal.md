@@ -22,7 +22,9 @@ Face au Maghreb, l’option francophone nearshore la plus courante, le Portugal 
 - **Proximité horaire et culturelle.** Une heure de décalage avec la France, des codes culturels proches, une habitude ancienne du service francophone.
 - **Dans l’Union européenne, sans être offshore.** Un prestataire établi au Portugal, à proximité de la France.
 
-> **À retenir :** externaliser un centre d’appel francophone au Portugal permet de rester dans l’Union européenne, avec une heure de décalage avec la France.
+> **À retenir**
+>
+> Externaliser un centre d’appel francophone au Portugal permet de rester dans l’Union européenne, avec une heure de décalage avec la France.
 
 ## Francophone au Portugal : natifs, bilingues ou télétravail ?
 
@@ -36,7 +38,9 @@ Le bon choix dépend de l’activité : un support technique sensible ou une rel
 
 BestCall recrute des conseillers multilingues natifs, en télétravail, sur un poste fourni et sécurisé par BestCall.
 
-> **À retenir :** un centre d’appel francophone au Portugal peut s’appuyer sur des conseillers natifs installés localement, des conseillers portugais bilingues, ou des conseillers natifs recrutés en télétravail ; le bon choix dépend du niveau d’exigence linguistique de l’activité.
+> **À retenir**
+>
+> Un centre d’appel francophone au Portugal peut s’appuyer sur des conseillers natifs installés localement, des conseillers portugais bilingues, ou des conseillers natifs recrutés en télétravail ; le bon choix dépend du niveau d’exigence linguistique de l’activité.
 
 ## Portugal, Maghreb, France : le comparatif
 
@@ -50,7 +54,11 @@ Le Portugal se compare le plus souvent au Maghreb, la destination francophone ne
 | Proximité culturelle | élevée | variable | maximale |
 | Point de vigilance | bassin francophone plus restreint qu’au Maghreb | transfert de données hors UE à encadrer | coût |
 
-> **À retenir :** un agent offshore francophone hors UE revient à environ 15 à 25 € de l’heure tout compris, mais ce choix impose d’encadrer tout transfert de données hors UE ; le Portugal combine un coût de main-d’œuvre inférieur à celui de la France et la proximité de l’Union européenne.
+> **À retenir**
+>
+> Un agent offshore francophone hors UE revient à environ 15 à 25 € de l’heure tout compris, mais ce choix impose d’encadrer tout transfert de données hors UE ; le Portugal combine un coût de main-d’œuvre inférieur à celui de la France et la proximité de l’Union européenne.
+
+<div class="bc-cta"><p>Vous hésitez entre le Portugal, le Maghreb et la France ? Parlons de votre projet : devis gratuit, réponse sous 48&nbsp;h.</p><a class="m-btn m-btn-gold" href="/demander-un-devis/">Demander un devis</a></div>
 
 ## Qui propose des centres d’appel francophones au Portugal
 
@@ -62,7 +70,9 @@ Les **acteurs de taille moyenne et les spécialistes** s’adressent davantage a
 
 Le Portugal figure régulièrement parmi les destinations nearshore les plus citées par les annuaires spécialisés. L’annuaire [Call Of Success](https://www.callofsuccess.com/zone/pays/portugal) recense les centres d’appel du pays et sert de référence sur le sujet.
 
-> **À retenir :** au Portugal, les centres d’appel francophones vont des grands groupes internationaux (Foundever, Armatis, Teleperformance, Concentrix) aux spécialistes de taille PME comme Yourvoice ou BestCall.
+> **À retenir**
+>
+> Au Portugal, les centres d’appel francophones vont des grands groupes internationaux (Foundever, Armatis, Teleperformance, Concentrix) aux spécialistes de taille PME comme Yourvoice ou BestCall.
 
 ## Combien coûte un centre d’appel francophone au Portugal
 
@@ -70,7 +80,9 @@ Le tarif se fixe sur devis. Chez BestCall, la facturation se fait à l’heure d
 
 Le détail des prix par modèle, du débordement d’appels à la couverture 24 heures sur 24, est dans notre [guide du coût d’un centre d’appel externalisé](/blog/cout-centre-appel-externalise/).
 
-> **À retenir :** au Portugal, le tarif se fixe sur devis (chez BestCall, à l’heure de production ou à l’acte) ; dans les services administratifs et de soutien, dont relèvent notamment les centres d’appels, le coût de main-d’œuvre (coût employeur) y est inférieur à celui de la France (Eurostat, 2025).
+> **À retenir**
+>
+> Au Portugal, le tarif se fixe sur devis (chez BestCall, à l’heure de production ou à l’acte) ; dans les services administratifs et de soutien, dont relèvent notamment les centres d’appels, le coût de main-d’œuvre (coût employeur) y est inférieur à celui de la France (Eurostat, 2025).
 
 ## BestCall : un centre d’appel francophone nearshore au Portugal
 
@@ -82,9 +94,7 @@ BestCall opère depuis le Portugal (Amora, Seixal), au sein de l’Union europé
 - **Démarrage dès un conseiller**, avec une équipe formée à votre marque et à vos procédures.
 - **Essai de 30 jours, sans engagement.**
 
-Votre projet de centre d’appel au Portugal ? Devis gratuit, réponse sous 48 h.
-
-[Demander un devis](/demander-un-devis/)
+<div class="bc-cta"><p>Votre projet de centre d’appel au Portugal ? Devis gratuit, réponse sous 48 h.</p><a class="m-btn m-btn-gold" href="/demander-un-devis/">Demander un devis</a></div>
 
 ## Questions fréquentes
 

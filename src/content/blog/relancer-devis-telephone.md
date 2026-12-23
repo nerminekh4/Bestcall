@@ -22,7 +22,9 @@ Un devis sans réponse ne veut pas dire un refus. Le plus souvent, le dossier at
 
 La meilleure relance combine pourtant les deux : l’e-mail prépare l’appel, l’appel fait avancer la décision.
 
-> **À retenir :** l’appel de relance sert à découvrir ce qui bloque la décision, pas à répéter l’offre.
+> **À retenir**
+>
+> L’appel de relance sert à découvrir ce qui bloque la décision, pas à répéter l’offre.
 
 ## Quand relancer un devis : le bon calendrier
 
@@ -39,7 +41,9 @@ Sans date convenue, rappelez quelques jours après l’envoi, le temps que le cl
 | Relance 3 | dernier contact | demander une décision claire, oui ou non |
 | Arrêt | après la relance 3 sans réponse | clore proprement et laisser la porte ouverte |
 
-> **À retenir :** la relance la plus efficace est celle que le client attend, parce que la date a été convenue à l’envoi du devis.
+> **À retenir**
+>
+> La relance la plus efficace est celle que le client attend, parce que la date a été convenue à l’envoi du devis.
 
 ## Préparer l’appel : les 4 informations à avoir sous les yeux
 
@@ -52,7 +56,9 @@ Avant de composer le numéro, ayez sous les yeux :
 3. **Le circuit de décision** : qui décide, qui valide, et pour quand, si vous le savez.
 4. **Un élément utile à ajouter** : une variante moins chère, la réponse à une question restée ouverte, une nouvelle disponibilité.
 
-> **À retenir :** préparez au moins un élément nouveau à apporter, sinon l’appel ne fait que rappeler l’attente.
+> **À retenir**
+>
+> Préparez au moins un élément nouveau à apporter, sinon l’appel ne fait que rappeler l’attente.
 
 ## Le déroulé d’un appel de relance
 
@@ -66,17 +72,19 @@ Un appel de relance efficace suit cinq étapes et dure rarement plus de quelques
 
 Exemple d’ouverture :
 
-> « Bonjour Madame Martin, Claire de la société X. Je vous appelle au sujet du devis que nous vous avons envoyé mardi pour l’accueil téléphonique de votre service client. Où en êtes-vous de votre réflexion ? »
-
+<p class="script-example">« Bonjour Madame Martin, Claire de la société X. Je vous appelle au sujet du devis que nous vous avons envoyé mardi pour l’accueil téléphonique de votre service client. Où en êtes-vous de votre réflexion ? »</p>
 ### Si personne ne décroche : la relance par créneau
 
 Quand un décideur très sollicité ne décroche pas, rappeler au hasard fonctionne mal. Chez BestCall, nous utilisons la relance par créneau : un e-mail court, sans argumentaire, qui propose un créneau précis pour se rappeler.
 
-> « Bonjour Madame Martin, j’ai essayé de vous joindre au sujet de notre devis. Je vous rappelle jeudi à 10 h, cela vous convient-il ? »
-
+<p class="script-example">« Bonjour Madame Martin, j’ai essayé de vous joindre au sujet de notre devis. Je vous rappelle jeudi à 10 h, cela vous convient-il ? »</p>
 Pourquoi ça marche : la personne choisit le moment, elle n’est plus interrompue, et l’appel suivant n’arrive plus à froid. Un « pas de réponse » devient un rendez-vous.
 
-> **À retenir :** cinq étapes (contexte, question ouverte, écoute, suite datée, confirmation écrite) et, sans réponse, un e-mail qui propose un créneau précis.
+> **À retenir**
+>
+> Cinq étapes (contexte, question ouverte, écoute, suite datée, confirmation écrite) et, sans réponse, un e-mail qui propose un créneau précis.
+
+<div class="bc-cta"><p>Vous voulez confier vos relances de devis à une équipe francophone ? Devis gratuit, réponse sous 48&nbsp;h.</p><a class="m-btn m-btn-gold" href="/demander-un-devis/">Demander un devis</a></div>
 
 ## Répondre aux objections les plus fréquentes
 
@@ -90,7 +98,9 @@ Une objection est une information : elle dit ce qui manque au client pour décid
 | « Ce n’est pas le moment. » | priorité ailleurs, ou budget pas encore ouvert | demander quand le sujet reviendra et fixer une date de rappel |
 | « Envoyez-moi un e-mail. » | souvent une façon polie d’écourter | accepter, puis proposer dans cet e-mail un créneau précis pour en reparler |
 
-> **À retenir :** derrière chaque objection, cherchez l’information qui manque au client, et proposez une suite datée.
+> **À retenir**
+>
+> Derrière chaque objection, cherchez l’information qui manque au client, et proposez une suite datée.
 
 ## Quand arrêter de relancer
 
@@ -100,7 +110,9 @@ Un dernier message suffit : « Sans retour de votre part, je classe le dossier. 
 
 Un « non » n’est pas un échec : demandez-en la raison. Prix, délai, concurrent, projet abandonné : cette information améliore vos prochains devis.
 
-> **À retenir :** clôturez par un message qui laisse la porte ouverte, et notez la raison de chaque refus.
+> **À retenir**
+>
+> Clôturez par un message qui laisse la porte ouverte, et notez la raison de chaque refus.
 
 ## Externaliser ses relances de devis : dans quels cas ?
 
@@ -110,7 +122,9 @@ Vérifiez alors que votre partenaire appelle en votre nom, avec votre script, et
 
 Pour aller plus loin : [combien coûte un centre d’appel externalisé](/blog/cout-centre-appel-externalise/), notre offre de [prise de rendez-vous](/prise-de-rendez-vous/) et nos [services](/nos-services-solutions/).
 
-> **À retenir :** externaliser les relances libère vos commerciaux, à condition que votre partenaire appelle avec votre script et vous rende compte de chaque appel.
+> **À retenir**
+>
+> Externaliser les relances libère vos commerciaux, à condition que votre partenaire appelle avec votre script et vous rende compte de chaque appel.
 
 ## Questions fréquentes
 

@@ -663,3 +663,76 @@ details > summary::-webkit-details-marker { display: none; }
 .article-body blockquote p { margin: 0; color: var(--ink); }
 .article-body blockquote p + p { margin-top: 0.6em; }
 .article-body > blockquote:first-child { margin-top: 0; background: var(--paper); }
+
+/* Articles : encadrés et CTA (décembre 2026, retour aux blocs de l'ancien site) */
+.article-body blockquote { margin: 1.8em 0; padding: 22px 26px; background: var(--paper); border: 0; border-radius: var(--radius); }
+.article-body blockquote p:first-child > strong:first-child { display: block; margin-bottom: 6px; font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold-ink); }
+.article-body > blockquote:first-child { margin-top: 0; }
+.bc-cta { margin: 2.2em 0; padding: clamp(24px, 4vw, 34px); background: var(--navy); color: var(--white); border-radius: var(--radius); }
+.bc-cta p { margin: 0 0 18px; font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; line-height: 1.45; color: var(--white); }
+.article-body .bc-cta a.m-btn { display: inline-block; text-decoration: none; font-weight: 800; padding: 14px 28px; }
+.toc { margin: 0 0 2em; padding: 22px 26px; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); }
+.toc summary { cursor: pointer; font-family: var(--font-display); font-weight: 700; font-size: 0.85rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold-ink); list-style: none; display: flex; justify-content: space-between; align-items: center; }
+.toc summary::-webkit-details-marker { display: none; }
+.toc summary::after { content: "+"; font-size: 1.3rem; color: var(--navy); }
+.toc[open] summary::after { content: "−"; }
+.toc ol { margin: 14px 0 0; padding-left: 1.2em; }
+.toc li { margin: 0.35em 0; }
+.toc a { color: var(--navy); text-decoration: none; }
+.toc a:hover { text-decoration: underline; }
+.article-body .faq h3 { margin: 0; }
+.article-body .faq summary { cursor: pointer; list-style: none; }
+.article-body .faq summary::-webkit-details-marker { display: none; }
+.article-body .faq summary::after { content: "+"; flex: none; font-size: 1.4rem; font-weight: 400; color: var(--gold-ink); }
+.article-body .faq details[open] summary::after { content: "−"; }
+.article-body .faq h3 { font-size: 1.08rem; }
+.article-body .faq-body { padding-bottom: 14px; }
+/* Articles : mise en page 2 colonnes (texte + sommaire collant) */
+.article-layout { display: grid; grid-template-columns: minmax(0, 720px) 280px; gap: 64px; justify-content: center; align-items: start; }
+.article-layout .article-body { max-width: 720px; }
+.article-side { position: relative; height: 100%; }
+.side-sticky { position: sticky; top: 112px; display: grid; gap: 20px; }
+.side-label { margin: 0 0 10px; font-family: var(--font-display); font-weight: 700; font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold-ink); }
+.side-toc ol { list-style: none; margin: 0; padding: 0; border-left: 1px solid var(--line); }
+.side-toc li { margin: 0; }
+.side-toc a { display: block; padding: 7px 0 7px 16px; margin-left: -1px; border-left: 2px solid transparent; color: var(--muted); font-size: 0.9rem; line-height: 1.4; text-decoration: none; transition: color .15s, border-color .15s; }
+.side-toc a:hover { color: var(--navy); }
+.side-toc a.is-active { color: var(--navy); font-weight: 600; border-left-color: var(--gold); }
+.side-cta { padding: 22px; background: var(--navy); color: var(--white); border-radius: var(--radius); }
+.side-cta p { margin: 0 0 14px; font-size: 0.92rem; color: rgba(255,255,255,.82); }
+.side-cta .side-cta-title { margin-bottom: 6px; font-family: var(--font-display); font-weight: 700; font-size: 1.05rem; color: var(--white); }
+.side-cta .m-btn { display: block; text-align: center; padding: 12px 18px; font-size: 0.92rem; text-decoration: none; }
+.toc-inline { display: none; }
+.read-progress { position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 60; pointer-events: none; }
+.read-progress span { display: block; height: 100%; width: 0; background: var(--gold); }
+@media (max-width: 1080px) {
+  .article-layout { grid-template-columns: minmax(0, 720px); }
+  .article-side { display: none; }
+  .toc-inline { display: block; }
+}
+/* Encadrés : À retenir (papier), En bref (blanc), exemples de script (citation) */
+.article-body blockquote p:first-child > strong:first-child { margin-bottom: 4px; }
+.article-body > blockquote:first-of-type { background: var(--white); border: 1px solid var(--line); }
+.article-body .script-example { margin: 1.4em 0; padding: 4px 0 4px 22px; border-left: 0; font-family: var(--font-display); font-weight: 600; font-size: 1.12rem; line-height: 1.5; color: var(--navy); position: relative; }
+.article-body .script-example::before { content: "“"; position: absolute; left: -6px; top: -14px; font-size: 3rem; line-height: 1; color: var(--gold); font-family: Georgia, serif; }
+/* Tableaux */
+.article-body table { display: table; border-collapse: separate; border-spacing: 0; border: 1px solid var(--line); border-radius: var(--radius-sm); overflow: hidden; background: var(--white); }
+.article-body th, .article-body td { border: 0; border-bottom: 1px solid var(--line); }
+.article-body tr:last-child td { border-bottom: 0; }
+.article-body thead th { background: var(--navy); color: var(--white); font-family: var(--font-display); font-weight: 700; }
+.article-body tbody tr:nth-child(even) td { background: var(--cream); }
+@media (max-width: 720px) { .article-body table { display: block; overflow-x: auto; } }
+.article-meta { display: flex; align-items: center; gap: 12px; }
+.meta-avatar { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 3px var(--white); flex: none; }
+.side-cta-who { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; padding-bottom: 16px; border-bottom: 1px solid rgba(255,255,255,.15); }
+.side-cta-who img { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; object-position: center 20%; flex: none; }
+.side-cta-who p { margin: 0; font-size: 0.85rem; line-height: 1.35; color: rgba(255,255,255,.75); }
+.side-cta-who strong { color: var(--white); font-size: 0.95rem; }
+.author-box img { object-position: center 20%; }
+/* Grille de critères (article « choisir un prestataire ») */
+.article-body .criteria ul { list-style: none; padding: 0; margin: 1.6em 0; counter-reset: crit; display: grid; gap: 14px; }
+.article-body .criteria li { counter-increment: crit; position: relative; margin: 0; padding: 22px 24px 20px 74px; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); }
+.article-body .criteria li::before { content: counter(crit); position: absolute; left: 22px; top: 20px; width: 36px; height: 36px; display: grid; place-items: center; border-radius: 50%; background: var(--navy); color: var(--gold); font-family: var(--font-display); font-weight: 800; }
+.article-body .criteria li > strong:first-child { display: block; margin-bottom: 6px; font-family: var(--font-display); font-size: 1.08rem; }
+.article-body .criteria li em { display: block; margin-top: 12px; padding-top: 12px; border-top: 1px dashed var(--line); font-style: normal; font-size: 0.93rem; color: var(--gold-ink); }
+@media (max-width: 600px) { .article-body .criteria li { padding: 64px 18px 18px; } .article-body .criteria li::before { left: 18px; top: 18px; } }
