@@ -108,7 +108,7 @@ const fr = {
       servicesTitle: "Nos services",
       items: [
         { title: "Service client", text: "Appels entrants et e-mails. Un accueil personnalisé, à l'image de votre marque." },
-        { title: "Appels sortants et prise de rendez-vous", text: "Relances, finalisation d'inscriptions, prise de rendez-vous : des appels utiles, sur des contacts qualifiés." },
+        { title: "Appels sortants et prise de rendez-vous", text: "Relances, finalisation d'inscriptions, prise de rendez-vous : des appels utiles, sur des contacts qualifiés." , href: "/prise-de-rendez-vous/", more: "Notre offre de prise de rendez-vous" },
         { title: "Recouvrement amiable", text: "Une approche amiable en priorité, ferme lorsque c'est nécessaire, toujours professionnelle." },
         { title: "Fidélisation", text: "Écouter, identifier le besoin réel et proposer la solution adaptée." },
       ],

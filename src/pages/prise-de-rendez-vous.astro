@@ -1,0 +1,109 @@
+---
+// Page service FR : prise de rendez-vous (brief du 23/12/2026, journal Ece).
+// Faits repris uniquement du site (page services, accueil, articles). Aucun chiffre inventé.
+// À compléter quand Marta aura donné un exemple de mission anonymisé.
+import Base from "../layouts/Base.astro";
+import CtaBand from "../components/CtaBand.astro";
+import Faq from "../components/Faq.astro";
+
+const site = Astro.site!;
+const path = "/prise-de-rendez-vous/";
+const url = new URL(path, site).href;
+const title = "Prise de rendez-vous par un centre d'appel francophone | BestCall";
+const description = "Prise de rendez-vous par des conseillers dédiés, sur vos contacts qualifiés : en 7 langues, depuis le Portugal. Essai 30 jours sans engagement.";
+const h1 = "Prise de rendez-vous : vos contacts rappelés par une équipe dédiée";
+
+const faq = [
+  { q: "Appelez-vous des fichiers achetés ?", a: "Non. Nous ne pratiquons ni la vente forcée, ni les appels sur fichiers achetés. Nous appelons les contacts que vous nous confiez : demandes entrantes, devis envoyés, inscriptions à finaliser, clients existants." },
+  { q: "En quelles langues pouvez-vous appeler ?", a: "En 7 langues : français, portugais, anglais, espagnol, italien, allemand et turc.." },
+  { q: "Combien de temps faut-il pour démarrer ?", a: "Nous répondons à votre demande sous 48 h. L'équipe est ensuite opérationnelle en 2 à 4 semaines, après un test de langue que vous validez. Vous pouvez démarrer dès un conseiller." },
+  { q: "Peut-on tester avant de s'engager ?", a: "Oui. Vous commencez par un essai de 30 jours, sans engagement." },
+  { q: "Comment la prise de rendez-vous est-elle facturée ?", a: "À l'heure de production, ou à l'acte lorsque la mission s'y prête." },
+];
+
+const jsonld = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: "Prise de rendez-vous téléphonique",
+    serviceType: "Prise de rendez-vous téléphonique",
+    description,
+    url,
+    inLanguage: "fr",
+    provider: { "@id": new URL("/#organization", site).href },
+    availableLanguage: ["fr", "pt", "en", "es", "it", "de", "tr"],
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Accueil", item: new URL("/", site).href },
+      { "@type": "ListItem", position: 2, name: "Services & solutions", item: new URL("/nos-services-solutions/", site).href },
+      { "@type": "ListItem", position: 3, name: "Prise de rendez-vous", item: url },
+    ],
+  },
+];
+---
+<Base lang="fr" path={path} title={title} description={description} jsonld={jsonld}>
+  <section class="page-hero page-hero-plain">
+    <div class="container narrow-hero">
+      <nav class="crumbs" aria-label="Fil d'Ariane"><a href="/">Accueil</a> / <a href="/nos-services-solutions/">Services & solutions</a></nav>
+      <h1>{h1}</h1>
+    </div>
+  </section>
+
+  <section class="section section-after-hero">
+    <article class="container narrow prose article-body">
+      <p class="lead">BestCall rappelle vos contacts qualifiés pour poser des rendez-vous avec vos équipes : demandes entrantes, devis restés sans réponse, inscriptions à finaliser. Nos conseillers dédiés appellent en votre nom, en français et dans 6 autres langues, depuis le Portugal.</p>
+      <p>Nous ne pratiquons ni la vente forcée, ni les appels sur fichiers achetés. Chaque appel part d'un contact qui vous connaît déjà.</p>
+
+      <h2>Ce que nous prenons en charge</h2>
+      <p>Nos conseillers transforment vos contacts en rendez-vous, sans que vos commerciaux aient à décrocher eux-mêmes.</p>
+      <ul>
+        <li><strong>Relance des demandes entrantes</strong> : un formulaire rempli, une demande d'information.</li>
+        <li><strong>Relance des devis</strong> envoyés et restés sans réponse.</li>
+        <li><strong>Finalisation d'inscriptions</strong> commencées et jamais terminées.</li>
+        <li><strong>Prise de rendez-vous</strong> pour vos commerciaux, vos experts ou vos conseillers.</li>
+      </ul>
+      <blockquote><p><strong>À retenir :</strong> BestCall appelle uniquement des contacts qualifiés fournis par le client, pour poser des rendez-vous utiles, jamais pour forcer une vente.</p></blockquote>
+
+      <h2>Pour qui ?</h2>
+      <p>La prise de rendez-vous externalisée sert les entreprises qui reçoivent plus de demandes qu'elles ne peuvent en rappeler : une équipe commerciale occupée par ses clients, un réseau d'experts qui doit remplir ses agendas, une activité qui s'adresse à des clients dans plusieurs pays.</p>
+      <p>Le bon moment pour confier ces appels : quand des contacts intéressés attendent plusieurs jours avant d'être rappelés, ou ne le sont jamais.</p>
+
+      <h2>Comment se déroule un appel</h2>
+      <p>Un appel de prise de rendez-vous suit cinq étapes et dure rarement plus de quelques minutes.</p>
+      <ol>
+        <li><strong>Situer le contexte</strong> : rappeler la demande ou le devis précis, pour que la personne s'y retrouve tout de suite.</li>
+        <li><strong>Poser une question ouverte</strong> pour comprendre où elle en est.</li>
+        <li><strong>Écouter et qualifier</strong> le besoin réel.</li>
+        <li><strong>Proposer un créneau précis</strong> avec la bonne personne de votre équipe.</li>
+        <li><strong>Confirmer par écrit</strong> ce qui a été convenu.</li>
+      </ol>
+      <p>Quand personne ne décroche, nous proposons un créneau précis par un e-mail court. Nous détaillons cette méthode dans notre guide pour <a href="/blog/relancer-devis-telephone/">relancer un devis par téléphone</a>.</p>
+
+      <h2>Comment nous démarrons</h2>
+      <ol>
+        <li><strong>Votre besoin</strong> : une réponse sous 48 h.</li>
+        <li><strong>Le recrutement</strong> : un test de langue que vous validez.</li>
+        <li><strong>La formation</strong> : une équipe opérationnelle en 2 à 4 semaines.</li>
+        <li><strong>L'essai</strong> : 30 jours, sans engagement.</li>
+      </ol>
+      <p>Vous pouvez démarrer dès un conseiller, et votre équipe évolue avec votre activité. Nos 16 conseillers travaillent en télétravail, depuis le Portugal, dans l'Union européenne.</p>
+      <blockquote><p><strong>À retenir :</strong> une équipe opérationnelle en 2 à 4 semaines, après un test de langue validé par le client, puis un essai de 30 jours sans engagement.</p></blockquote>
+
+      <h2>En 7 langues</h2>
+      <p>Nos conseillers appellent en français, portugais, anglais, espagnol, italien, allemand et turc.</p>
+
+      <h2>Tarifs</h2>
+      <p>La prise de rendez-vous est facturée à l'heure de production, ou à l'acte lorsque la mission s'y prête. Pour comparer les modèles de prix du marché, voir notre article sur le <a href="/blog/cout-centre-appel-externalise/">coût d'un centre d'appel externalisé</a>.</p>
+
+      <h2>Questions fréquentes</h2>
+      <Faq items={faq} />
+
+      <p>BestCall a été fondé par <a href="/qui-sommes-nous/">Marta Alves</a>, forte de près de 25 ans d'expérience en centre d'appel. Découvrez aussi l'ensemble de <a href="/nos-services-solutions/">nos services</a> et <a href="/notre-methode/">notre méthode</a>.</p>
+    </article>
+  </section>
+
+  <CtaBand lang="fr" />
+</Base>

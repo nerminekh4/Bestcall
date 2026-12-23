@@ -108,7 +108,7 @@ Confier ses relances à un partenaire a du sens dans trois situations : un volum
 
 Vérifiez alors que votre partenaire appelle en votre nom, avec votre script, et qu’il vous remonte l’issue de chaque appel. Chez BestCall, la facturation se fait à l’heure de production, ou à l’acte lorsque la mission s’y prête. Vous commencez par un essai de 30 jours, sans engagement, et l’équipe est opérationnelle en 2 à 4 semaines. Nous sommes compatibles avec la plupart des outils du marché : Salesforce, Zendesk, HubSpot, Freshdesk, Odoo, Zoho CRM.
 
-Pour aller plus loin : [combien coûte un centre d’appel externalisé](/blog/cout-centre-appel-externalise/) et nos [services](/nos-services-solutions/).
+Pour aller plus loin : [combien coûte un centre d’appel externalisé](/blog/cout-centre-appel-externalise/), notre offre de [prise de rendez-vous](/prise-de-rendez-vous/) et nos [services](/nos-services-solutions/).
 
 > **À retenir :** externaliser les relances libère vos commerciaux, à condition que votre partenaire appelle avec votre script et vous rende compte de chaque appel.
 

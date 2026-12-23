@@ -29,7 +29,7 @@ const icons = ["headset", "target", "handshake", "heart"];
       <h2>{s.servicesTitle}</h2>
       <ol class="service-list">
         {s.items.map((it, i) => (
-          <li><span class="ico"><Icon name={icons[i]} /></span><div><h3>{it.title}</h3><p>{it.text}</p></div></li>
+          <li><span class="ico"><Icon name={icons[i]} /></span><div><h3>{it.title}</h3><p>{it.text}</p>{"href" in it && it.href && <p><a href={it.href}>{it.more} →</a></p>}</div></li>
         ))}
       </ol>
       <p class="note mt">{s.refuse}</p>
