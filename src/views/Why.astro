@@ -7,6 +7,14 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const w = content[lang].pages.why;
 const r = routes[lang];
+// Texte alternatif de la photo (photo d'illustration).
+const photoAlt: Record<Lang, string> = {
+  fr: "Un conseiller au téléphone, casque sur les oreilles",
+  pt: "Um conselheiro ao telefone, com auscultadores",
+  en: "An advisor on the phone, wearing a headset",
+  es: "Un asesor al teléfono, con auriculares",
+  de: "Ein Berater am Telefon, mit Headset",
+};
 const icons = ["people", "headset", "growth", "handshake", "spark", "clock"];
 ---
 <section class="page-hero" style="--bg:url(/images/equipe-bestcall.jpg)">
@@ -35,7 +43,7 @@ const icons = ["people", "headset", "growth", "handshake", "spark", "clock"];
       <p class="compare-note" set:html={linkify(w.compareText, lang)} />
       <p><a class="btn btn-gold" href={r.quote}>{w.quoteBtn}</a></p>
     </div>
-    <figure class="photo photo-tall"><img src="/images/conseiller.jpg" alt="" width="630" height="744" loading="lazy" /></figure>
+    <figure class="photo photo-tall"><img src="/images/conseiller.jpg" alt={photoAlt[lang]} width="630" height="744" loading="lazy" /></figure>
   </div>
 </section>
 

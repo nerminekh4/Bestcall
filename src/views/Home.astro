@@ -8,6 +8,14 @@ const { lang } = Astro.props;
 const t = content[lang];
 const h = t.pages.home;
 const r = routes[lang];
+// Texte alternatif de la photo d'accueil (photo d'illustration : ne pas la présenter comme l'équipe BestCall).
+const heroAlt: Record<Lang, string> = {
+  fr: "Une conseillère au casque, accompagnée par un superviseur",
+  pt: "Uma conselheira com auscultadores, acompanhada por um supervisor",
+  en: "An advisor wearing a headset, supported by a supervisor",
+  es: "Una asesora con auriculares, acompañada por un supervisor",
+  de: "Eine Beraterin mit Headset, begleitet von einem Supervisor",
+};
 const flags = ["pt", "fr", "en", "es", "it", "de", "tr"];
 const langNames = ["Português", "Français", "English", "Español", "Italiano", "Deutsch", "Türkçe"];
 const serviceIcons = [
@@ -36,7 +44,7 @@ const logos = [
       </div>
     </div>
     <div class="m-hero-photos m-fade-right">
-      <div class="m-photo m-photo-solo"><img src="/images/equipe-bestcall.jpg" alt="" width="816" height="1069" fetchpriority="high" /></div>
+      <div class="m-photo m-photo-solo"><img src="/images/equipe-bestcall.jpg" alt={heroAlt[lang]} width="816" height="1069" fetchpriority="high" /></div>
       <div class="m-badge">
         <span class="m-badge-ico"><img src="/icons/headset.png" alt="" width="20" height="18" /></span>
         <span><strong>{h.badgeTitle}</strong><small>{h.badgeText}</small></span>

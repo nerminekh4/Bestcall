@@ -45,7 +45,7 @@ const pt: Content = {
     home: {
       title: "BestCall | Call center francófono em Portugal",
       description:
-        "Conselheiros dedicados à sua empresa, a partir de Portugal, em 7 idiomas. Arranque a partir de um conselheiro, teste de 30 dias sem compromisso, resposta em 48 horas.",
+        "Conselheiros dedicados à sua empresa, a partir de Portugal, em 7 idiomas. Arranque com um conselheiro, teste de 30 dias sem compromisso, resposta em 48 h.",
       h1Seo: "BestCall, call center francófono em Portugal:",
       pill: "Call center francófono · Portugal",
       heroA: "A sua voz,",
